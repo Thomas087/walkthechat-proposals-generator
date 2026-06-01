@@ -1,0 +1,268 @@
+[
+  {
+    "id": "p3i218",
+    "brand": "De'Longhi",
+    "type": "product",
+    "description": "De'Longhi EC9255 semi-automatic espresso machine on a styled white kitchen counter beside a yellow electric kettle and citrus fruit.",
+    "tags": ["espresso-machine", "kitchen-appliance", "coffee", "white", "yellow-kettle"]
+  },
+  {
+    "id": "p3i219",
+    "brand": "Le Creuset",
+    "type": "content-cover",
+    "description": "Halloween promo cover for the Le Creuset pumpkin-shaped enamel cocotte in yellow-orange with Chinese festive copy on a dark candlelit scene.",
+    "tags": ["cookware", "pumpkin-pot", "halloween", "enamel-cast-iron", "orange"]
+  },
+  {
+    "id": "p3i221",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Le Creuset red and blue enameled cast-iron cookware filled with stew dishes arranged on a draped table against a deep red backdrop.",
+    "tags": ["cookware", "cast-iron", "red", "food-styling", "tableware"]
+  },
+  {
+    "id": "p3i222",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Le Creuset red braiser, plate and a red Chinese lantern styled in a festive red still life with the brand logo at top.",
+    "tags": ["cookware", "red", "chinese-new-year", "lantern", "enamel"]
+  },
+  {
+    "id": "p3i223",
+    "brand": "Le Creuset",
+    "type": "content-cover",
+    "description": "Le Creuset banner showing a red tea set on a table by a Chinese lattice window with festive red interior and the brand logo.",
+    "tags": ["cookware", "red", "chinese-new-year", "tea-set", "interior"]
+  },
+  {
+    "id": "p3i224",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Le Creuset red round Dutch oven held in a hand among festive red ingredients and a plated dish on a red surface with the brand logo.",
+    "tags": ["cookware", "cast-iron", "red", "dutch-oven", "food-styling"]
+  },
+  {
+    "id": "p3i225",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Single red Le Creuset oval enameled cast-iron casserole with lid open on a plain white background.",
+    "tags": ["cookware", "cast-iron", "red", "casserole", "studio"]
+  },
+  {
+    "id": "p3i226",
+    "brand": "Le Creuset",
+    "type": "content-cover",
+    "description": "Halloween promo cover with the yellow-orange Le Creuset pumpkin cocotte centered on a dark candlelit table with autumn leaves and Chinese copy.",
+    "tags": ["cookware", "pumpkin-pot", "halloween", "orange", "enamel"]
+  },
+  {
+    "id": "p3i227",
+    "brand": "Allbirds",
+    "type": "product",
+    "description": "Pair of pale Allbirds running sneakers floating amid swirling smoke on a blue background with the Allbirds wordmark.",
+    "tags": ["sneakers", "footwear", "blue", "smoke", "studio"]
+  },
+  {
+    "id": "p3i228",
+    "brand": "Allbirds",
+    "type": "product",
+    "description": "Grey Allbirds trail hiking shoe placed on a mossy rock with snowy mountains behind and the Allbirds wordmark.",
+    "tags": ["hiking-shoe", "footwear", "grey", "mountains", "outdoor"]
+  },
+  {
+    "id": "p3i229",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Le Creuset orange-red Dutch oven and blue braiser holding stew dishes styled with bread and tomatoes on a draped table against a red wall.",
+    "tags": ["cookware", "cast-iron", "red", "food-styling", "tableware"]
+  },
+  {
+    "id": "p4i015",
+    "brand": "Dior",
+    "type": "product",
+    "description": "Dior Prestige skincare lineup including La Micro-Huile de Rose serum, La Creme jar and three Le Ceremonial vials lit warmly against a rose backdrop.",
+    "tags": ["skincare", "serum", "cream", "gold", "beauty"]
+  },
+  {
+    "id": "p4i016",
+    "brand": "WalktheChat",
+    "type": "brand-logo",
+    "description": "Round black WalktheChat logo badge with the words WALK THE CHAT stacked in white.",
+    "tags": ["logo", "walkthechat", "black", "badge"]
+  },
+  {
+    "id": "p4i018",
+    "brand": "generic",
+    "type": "editorial",
+    "description": "Stylized fashion editorial of a woman in a pale blazer and round sunglasses leaning against a sunlit pink-red wall.",
+    "tags": ["fashion", "sunglasses", "blazer", "pink", "editorial"]
+  },
+  {
+    "id": "p4i019",
+    "brand": "generic",
+    "type": "team-office",
+    "description": "Headshot of a smiling man with short brown hair and stubble in front of a blurred interior.",
+    "tags": ["headshot", "portrait", "man", "team"]
+  },
+  {
+    "id": "p4i020",
+    "brand": "generic",
+    "type": "team-office",
+    "description": "Headshot of a smiling woman with shoulder-length dark hair in a black top.",
+    "tags": ["headshot", "portrait", "woman", "team"]
+  },
+  {
+    "id": "p4i021",
+    "brand": "generic",
+    "type": "team-office",
+    "description": "Studio headshot of a man with glasses in a light blue shirt with arms crossed against a grey backdrop.",
+    "tags": ["headshot", "portrait", "man", "team"]
+  },
+  {
+    "id": "p4i022",
+    "brand": "generic",
+    "type": "diagram",
+    "description": "Line-art icon of a browser window containing a bar chart, used as a dashboard/analytics symbol.",
+    "tags": ["icon", "line-art", "dashboard", "bar-chart", "analytics"]
+  },
+  {
+    "id": "p4i024",
+    "brand": "generic",
+    "type": "diagram",
+    "description": "Line-art icon of a person on a monitor screen with a speech bubble, symbolizing online communication or webinar.",
+    "tags": ["icon", "line-art", "communication", "speech-bubble", "monitor"]
+  },
+  {
+    "id": "p4i026",
+    "brand": "Xigua Video",
+    "type": "brand-logo",
+    "description": "App icon for Xigua Video (西瓜视频) showing a red watermelon-slice play symbol above the Chinese name.",
+    "tags": ["logo", "app-icon", "xigua-video", "red", "douyin"]
+  },
+  {
+    "id": "p4i028",
+    "brand": "Fortnum & Mason",
+    "type": "brand-logo",
+    "description": "Black Fortnum & Mason wordmark with EST 1707 underneath on a white background.",
+    "tags": ["logo", "wordmark", "fortnum-mason", "black", "retail"]
+  },
+  {
+    "id": "p4i031",
+    "brand": "Louis Vuitton",
+    "type": "brand-logo",
+    "description": "Louis Vuitton LV monogram mark above the LOUIS VUITTON wordmark in black.",
+    "tags": ["logo", "louis-vuitton", "monogram", "black", "luxury"]
+  },
+  {
+    "id": "p4i032",
+    "brand": "Chaumet",
+    "type": "brand-logo",
+    "description": "Navy Chaumet Paris logo with decorative crest above the wordmark.",
+    "tags": ["logo", "chaumet", "navy", "jewelry", "paris"]
+  },
+  {
+    "id": "p4i036",
+    "brand": "Bauerfeind",
+    "type": "brand-logo",
+    "description": "Blue Bauerfeind wordmark with stylized B mark on a white background.",
+    "tags": ["logo", "bauerfeind", "blue", "wordmark", "medical"]
+  },
+  {
+    "id": "p4i040",
+    "brand": "Galbani",
+    "type": "brand-logo",
+    "description": "Galbani cheese logo in a red oval with green swoosh and DAL 1882 text.",
+    "tags": ["logo", "galbani", "red", "green", "food"]
+  },
+  {
+    "id": "p4i042",
+    "brand": "Google",
+    "type": "brand-logo",
+    "description": "Multicolor Google wordmark on a white background.",
+    "tags": ["logo", "google", "wordmark", "multicolor"]
+  },
+  {
+    "id": "p4i043",
+    "brand": "Dior",
+    "type": "product-on-model",
+    "description": "Young woman applying Dior monogram-print blush stick to her cheek in a close-up beauty shot on a white background.",
+    "tags": ["beauty", "blush", "makeup", "model", "monogram"]
+  },
+  {
+    "id": "p4i044",
+    "brand": "Chanel",
+    "type": "brand-logo",
+    "description": "Black CHANEL BEAUTE wordmark on a white background.",
+    "tags": ["logo", "chanel", "beaute", "black", "wordmark"]
+  },
+  {
+    "id": "p4i045",
+    "brand": "Chanel",
+    "type": "platform-ui",
+    "description": "Social video app screenshot of a KOL holding a Chanel Les Beiges Water Fresh Blush with caption and engagement icons.",
+    "tags": ["social-video", "kol", "chanel", "blush", "ui-screenshot"]
+  },
+  {
+    "id": "p4i046",
+    "brand": "Chanel",
+    "type": "platform-ui",
+    "description": "Social video app screenshot of a KOL holding a Chanel foundation bottle with Chinese on-screen text and engagement icons.",
+    "tags": ["social-video", "kol", "chanel", "foundation", "ui-screenshot"]
+  },
+  {
+    "id": "p4i047",
+    "brand": "generic",
+    "type": "diagram",
+    "description": "Line-art icon of two people seated at a table talking with a speech bubble, symbolizing a meeting or consultation.",
+    "tags": ["icon", "line-art", "meeting", "consultation", "speech-bubble"]
+  },
+  {
+    "id": "p4i049",
+    "brand": "generic",
+    "type": "editorial",
+    "description": "Runway-style editorial of three models in minimalist beige and olive trench coats and a bucket hat in a bare gallery space.",
+    "tags": ["fashion", "trench-coat", "beige", "runway", "editorial"]
+  },
+  {
+    "id": "p4i050",
+    "brand": "Louis Vuitton",
+    "type": "product",
+    "description": "Louis Vuitton monogram-canvas Alma BB handbag with decorative patches against an orange-red gradient background.",
+    "tags": ["handbag", "louis-vuitton", "monogram", "leather", "luxury"]
+  },
+  {
+    "id": "p4i051",
+    "brand": "Polene",
+    "type": "product-on-model",
+    "description": "Woman in beige outerwear holding a tan Polene leather handbag against a windswept desert landscape.",
+    "tags": ["handbag", "polene", "tan", "leather", "model"]
+  },
+  {
+    "id": "p4i052",
+    "brand": "Giorgio Armani",
+    "type": "product",
+    "description": "Giorgio Armani red lipstick bullet with the GA logo standing on a swatch of black against a red background.",
+    "tags": ["lipstick", "armani", "red", "makeup", "beauty"]
+  },
+  {
+    "id": "p4i053",
+    "brand": "Maison Kitsune",
+    "type": "product",
+    "description": "Hands stretching a white Maison Kitsune t-shirt printed with the watercolor fox logo.",
+    "tags": ["t-shirt", "maison-kitsune", "white", "fox-logo", "apparel"]
+  },
+  {
+    "id": "p4i054",
+    "brand": "generic",
+    "type": "other",
+    "description": "Dimly lit luxury retail or spa interior with backlit blue ceiling, padded ottomans and a glowing lounge beyond.",
+    "tags": ["interior", "retail", "blue", "lighting", "luxury"]
+  },
+  {
+    "id": "p4i055",
+    "brand": "Google",
+    "type": "platform-ui",
+    "description": "Hands holding a smartphone displaying the Google Ads logo with the tagline Grow Business Fast over a keyboard.",
+    "tags": ["google-ads", "smartphone", "app", "advertising", "ui-screenshot"]
+  }
+]

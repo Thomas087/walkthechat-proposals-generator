@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>WalktheChat — Our approach slide template</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet" />
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "background": "#f9f9fb",
+          "surface": "#f9f9fb",
+          "surface-dim": "#d9dadc",
+          "surface-container-low": "#f3f3f5",
+          "on-surface": "#1a1c1d",
+          "outline-variant": "#c3c5d8",
+          "primary": "#003cc1",
+          "on-primary": "#ffffff",
+          "primary-fixed-dim": "#b7c4ff",
+          "ink-subtle": "#1C1C1E",
+          "ink": "#0A0A0A",
+          "border-light": "#E8E8EC",
+          "text-secondary": "#4A4A4F",
+          "text-metadata": "#8E8E93"
+        },
+        borderRadius: { DEFAULT: "0px", none: "0px" },
+        spacing: {
+          "gutter-y": "40px", "gutter-x": "56px", "section-gap": "48px",
+          "stack-sm": "8px", "stack-md": "16px", "stack-lg": "28px", "unit": "8px"
+        }
+      }
+    }
+  };
+</script>
+<style>
+  body {
+    font-family: "Geist", -apple-system, system-ui, sans-serif;
+    background: #d9dadc;
+    margin: 0;
+    padding: 24px 0;
+  }
+  .slide {
+    width: 100%; max-width: 1600px; aspect-ratio: 16 / 9;
+    margin: 24px auto; padding: 36px 56px;
+    position: relative; display: flex; flex-direction: column;
+    border: 1px solid #E8E8EC; overflow: hidden; background: #ffffff;
+  }
+  .slide.tonal { background: #f3f3f5; }
+  .slide-inner {
+    position: relative; z-index: 2; flex: 1;
+    display: flex; flex-direction: column;
+    width: 100%; margin: 0 auto; min-height: 0;
+  }
+  .slide-meta {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    border-bottom: 2px solid #0A0A0A; padding-bottom: 14px; margin-bottom: 20px;
+    font-family: "Geist Mono"; font-size: 13px; letter-spacing: 0.05em; text-transform: uppercase;
+    font-weight: 600;
+  }
+  .slide-meta .num { color: #003cc1; }
+  .accent-rule { width: 48px; height: 3px; background: #003cc1; margin-bottom: 16px; }
+  .stat-card { background: #ffffff; border: 1px solid #E8E8EC; padding: 20px; display: flex; flex-direction: column; }
+  /* Editorial side rail: a full-height image bleeding to the slide edges on the
+     right, with content and steps reflowing into the left column. The case proof
+     lives in a caption overlay at the base of the image. Swap .placeholder-img for
+     a real <img class="rail-img">, or delete the .rail block for a text-only slide. */
+  .has-rail .slide-meta, .has-rail > .slide-inner { width: 60%; margin: 0; }
+  .rail { position: absolute; top: 0; right: 0; bottom: 0; width: 38%; z-index: 3; display: flex; }
+  .rail .placeholder-img, .rail .rail-img { width: 100%; height: 100%; object-fit: cover; }
+  .placeholder-img {
+    background: repeating-linear-gradient(45deg, #e9eaf2, #e9eaf2 18px, #dfe1ee 18px, #dfe1ee 36px);
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    color: #5b5e7a; font-family: "Geist Mono"; font-size: 12px; letter-spacing: 0.08em;
+    text-transform: uppercase; padding: 0 16px;
+  }
+  .rail-caption {
+    position: absolute; left: 0; right: 0; bottom: 0; z-index: 4; color: #fff; padding: 60px 28px 24px;
+    background: linear-gradient(180deg, rgba(10,10,10,0) 0%, rgba(10,10,10,0.92) 58%);
+  }
+  .rail-caption .case-tag {
+    font-family: "Geist Mono"; font-size: 10px; font-weight: 600; letter-spacing: 0.12em;
+    text-transform: uppercase; color: #b7c4ff; display: inline-flex; gap: 6px; margin-bottom: 8px;
+  }
+  .rail-caption .case-tag::before { content: "→"; display: inline-block; }
+  .rail-caption h4 { font-size: 18px; font-weight: 700; line-height: 1.25; margin-bottom: 12px; }
+  .rail-caption .case-stats { display: flex; gap: 18px; }
+  .rail-caption .v { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; line-height: 1; color: #b7c4ff; }
+  .rail-caption .l { font-family: "Geist Mono"; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: #c3c5d8; margin-top: 4px; }
+  .balance { text-wrap: balance; }
+</style>
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- TEMPLATE 04 — OUR APPROACH (4-STEP PROCESS + EDITORIAL SIDE RAIL)
+     Use for: social-operation 4 steps, hero-product workflow,
+     onboarding cadence, any "this is how we run it" slide.
+     Pattern: tonal background, hero h2, supporting paragraph and a
+     2×2 step grid in the left 60%, with a full-height brand/content
+     image on the right (the .rail). The inline case proof sits in a
+     caption overlay at the base of the image. Swap the placeholder for
+     a real <img class="rail-img"> — portrait orientation reads best. -->
+<!-- ============================================================ -->
+<section class="slide tonal has-rail">
+  <!-- Full-height image rail. Swap the placeholder for the <img>, or delete
+       the whole .rail block to fall back to a text-only slide (widen the
+       left column by removing the has-rail class). -->
+  <div class="rail">
+    <div class="placeholder-img">Brand / content image<br>portrait · full height</div>
+    <!-- <img src="../../walkthechat_proposal_library/images/by-slide/p2/sNN/image.jpeg" alt="[Brand] content" class="rail-img" /> -->
+    <div class="rail-caption">
+      <span class="case-tag">Case · [Brand name from library]</span>
+      <h4>How a controlled brand-moment campaign hit 2.6M impressions and 160% of goal.</h4>
+      <div class="case-stats">
+        <div><div class="v">2.6M</div><div class="l">Impressions</div></div>
+        <div><div class="v">13K</div><div class="l">Engagement</div></div>
+        <div><div class="v">+3.2K</div><div class="l">New followers</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="slide-meta">
+    <span><span class="num">05·B</span> · Our approach</span>
+    <span>Four-step content process</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[42px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance">
+      Twelve localised posts per month. Briefed in Paris. Published from Shanghai.
+    </h2>
+    <p class="text-[19px] text-text-secondary mb-stack-md">
+      One supporting paragraph explaining the cadence. Each handshake with the client team is calendar-driven, not ad-hoc.
+    </p>
+    <div class="grid grid-cols-2 gap-stack-md">
+      <div class="stat-card border-t-4 !border-t-primary">
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-primary mb-stack-sm">Step 01</div>
+        <h4 class="font-bold text-[19px] mb-stack-sm">Planning</h4>
+        <p class="text-[15px] text-text-secondary">Content plan submitted on the 25th. Aligned with the global calendar, drops, and brand moments.</p>
+      </div>
+      <div class="stat-card border-t-4 !border-t-primary">
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-primary mb-stack-sm">Step 02</div>
+        <h4 class="font-bold text-[19px] mb-stack-sm">Generation</h4>
+        <p class="text-[15px] text-text-secondary">Mandarin-native copy. Visual templates aligned with brand guidelines. Preview 1 to 2 days before publish.</p>
+      </div>
+      <div class="stat-card border-t-4 !border-t-primary">
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-primary mb-stack-sm">Step 03</div>
+        <h4 class="font-bold text-[19px] mb-stack-sm">Daily operation</h4>
+        <p class="text-[15px] text-text-secondary">Publishing, community replies, comment moderation. Paid ads boost the top organic posts each week.</p>
+      </div>
+      <div class="stat-card border-t-4 !border-t-primary">
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-primary mb-stack-sm">Step 04</div>
+        <h4 class="font-bold text-[19px] mb-stack-sm">Improvement</h4>
+        <p class="text-[15px] text-text-secondary">Monthly performance report. Quarterly competitive review. What worked feeds next month's plan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

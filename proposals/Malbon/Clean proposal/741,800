@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>WalktheChat × Malbon — China Marketing Proposal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet" />
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "background": "#f9f9f7",
+          "surface": "#f9f9f7",
+          "surface-dim": "#dad9d4",
+          "surface-container-low": "#f3f3f0",
+          "surface-container": "#eeeeea",
+          "on-surface": "#1a1c1a",
+          "on-surface-variant": "#434a44",
+          "outline": "#747b74",
+          "outline-variant": "#c5ccc6",
+          "primary": "#17492f",
+          "on-primary": "#ffffff",
+          "primary-container": "#2e7d52",
+          "primary-fixed": "#dbeae1",
+          "primary-fixed-dim": "#a7c4b5",
+          "tertiary": "#8a5a1a",
+          "ink-subtle": "#1C1C1A",
+          "ink": "#0A0A08",
+          "border-light": "#E8E8E2",
+          "text-secondary": "#4A4A45",
+          "text-metadata": "#8E8E88"
+        },
+        borderRadius: { DEFAULT: "0px", none: "0px" },
+        spacing: {
+          "gutter-y": "40px",
+          "gutter-x": "56px",
+          "section-gap": "48px",
+          "stack-sm": "8px",
+          "stack-md": "16px",
+          "stack-lg": "28px",
+          "unit": "8px"
+        }
+      }
+    }
+  };
+</script>
+<style>
+  /* ============================================================
+     WALKTHECHAT × MALBON — KINETIC BLUEPRINT (heritage-green)
+     Fixed 16:9 canvas, 1600×900 design size. Never responsive.
+     Structure follows the WalktheChat design system; the accent
+     palette is tuned to Malbon's forest-green / cream identity.
+     ============================================================ */
+  body {
+    font-family: "Geist", "Noto Sans SC", -apple-system, system-ui, sans-serif;
+    background: #dad9d4;
+    margin: 0;
+    padding: 24px 0;
+    counter-reset: slide-counter;
+  }
+  .slide {
+    width: 100%;
+    max-width: 1600px;
+    aspect-ratio: 16 / 9;
+    margin: 24px auto;
+    padding: 36px 56px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #E8E8E2;
+    overflow: hidden;
+    background: #ffffff;
+    counter-increment: slide-counter;
+  }
+  .slide.tonal { background: #f3f3f0; }
+  .slide.dark { background: #0A0A08; color: #ffffff; border-color: #1C1C1A; }
+  .slide.primary-bg { background: #17492f; color: #ffffff; border-color: #123c27; }
+
+  /* Auto slide number, bottom-right. Skipped on the cover. */
+  .slide::after {
+    content: counter(slide-counter, decimal-leading-zero);
+    position: absolute; bottom: 18px; right: 56px; z-index: 6;
+    font-family: "Geist Mono"; font-size: 11px; letter-spacing: 0.08em;
+    color: #8E8E88;
+  }
+  .slide:first-of-type::after { content: none; }
+  .slide.dark::after, .slide.primary-bg::after { color: #a7c4b5; }
+
+  .hanzi-bg {
+    position: absolute;
+    font-family: "Noto Sans SC"; font-weight: 900; line-height: 1;
+    pointer-events: none; user-select: none; z-index: 0;
+  }
+  .slide-inner {
+    position: relative; z-index: 2; flex: 1;
+    display: flex; flex-direction: column;
+    width: 100%; margin: 0 auto; min-height: 0;
+  }
+  .logo-mark { display: inline-flex; align-items: center; gap: 8px; }
+  .logo-mark .dot { width: 8px; height: 8px; background: #a7c4b5; }
+
+  /* Slide meta strip */
+  .slide-meta {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    border-bottom: 2px solid #0A0A08; padding-bottom: 14px; margin-bottom: 20px;
+    font-family: "Geist Mono"; font-size: 13px; letter-spacing: 0.05em; text-transform: uppercase;
+    font-weight: 600;
+  }
+  .slide-meta .num { color: #17492f; }
+  .slide.dark .slide-meta, .slide.primary-bg .slide-meta { border-bottom-color: #c5ccc6; color: #c5ccc6; }
+  .slide.dark .slide-meta .num { color: #a7c4b5; }
+  .slide.primary-bg .slide-meta { border-bottom-color: #a7c4b5; color: #dbeae1; }
+  .slide.primary-bg .slide-meta .num { color: #ffffff; }
+
+  .accent-rule { width: 48px; height: 3px; background: #17492f; margin-bottom: 16px; }
+  .accent-rule.centered { margin-left: auto; margin-right: auto; }
+  .slide.dark .accent-rule, .slide.primary-bg .accent-rule { background: #a7c4b5; }
+  .slide.primary-bg .accent-rule { background: #ffffff; }
+
+  /* Cards, pills, tables */
+  .stat-card { background: #ffffff; border: 1px solid #E8E8E2; padding: 20px; display: flex; flex-direction: column; }
+  .slide.dark .stat-card { background: #1C1C1A; border-color: #2a2a26; }
+  .pill {
+    display: inline-block; font-family: "Geist Mono"; font-size: 11px; font-weight: 600;
+    letter-spacing: 0.1em; text-transform: uppercase; padding: 6px 12px; background: #17492f; color: #ffffff;
+  }
+  .pill.red { background: #8a2018; color: #ffffff; }
+  .pill.green { background: #2e7d52; color: #ffffff; }
+  .data-table { width: 100%; border-collapse: collapse; font-size: 16px; }
+  .data-table th, .data-table td { text-align: left; padding: 11px 14px; border-bottom: 1px solid #E8E8E2; vertical-align: top; }
+  .data-table th {
+    font-family: "Geist Mono"; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase;
+    font-weight: 600; background: #f3f3f0; color: #17492f; border-bottom: 2px solid #17492f;
+  }
+  .data-table tr:nth-child(even) td { background: rgba(0,0,0,0.015); }
+
+  /* Section separator numeral */
+  .sep-num { font-size: 200px; line-height: 0.8; font-weight: 900; letter-spacing: -0.06em; color: #a7c4b5; }
+  .slide.primary-bg .sep-num { color: #ffffff; }
+
+  /* Standard image placeholder */
+  .placeholder-img {
+    width: 100%; height: 100%;
+    background: repeating-linear-gradient(45deg, #f3f3f0, #f3f3f0 16px, #eeeeea 16px, #eeeeea 32px);
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    color: #8E8E88; font-family: "Geist Mono"; font-size: 12px; letter-spacing: 0.08em;
+    text-transform: uppercase; padding: 0 16px;
+  }
+
+  /* ---- Cover ---- */
+  .cover-rail { position: absolute; top: 0; right: 0; bottom: 0; width: 42%; z-index: 1; }
+  .cover-rail img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
+  .cover-rail::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,10,8,0.95) 0%, rgba(10,10,8,0.0) 32%); }
+
+  /* ---- Editorial side rail ---- */
+  .has-rail .slide-meta, .has-rail > .slide-inner { width: 60%; margin: 0; }
+  .rail { position: absolute; top: 0; right: 0; bottom: 0; width: 38%; z-index: 3; display: flex; }
+  .rail .rail-img, .rail .placeholder-img { width: 100%; height: 100%; object-fit: cover; }
+  .rail-caption {
+    position: absolute; left: 0; right: 0; bottom: 0; z-index: 4; color: #fff; padding: 60px 28px 24px;
+    background: linear-gradient(180deg, rgba(10,10,8,0) 0%, rgba(10,10,8,0.92) 58%);
+  }
+  .rail-caption .case-tag {
+    font-family: "Geist Mono"; font-size: 10px; font-weight: 600; letter-spacing: 0.12em;
+    text-transform: uppercase; color: #a7c4b5; display: inline-flex; gap: 6px; margin-bottom: 8px;
+  }
+  .rail-caption .case-tag::before { content: "→"; display: inline-block; }
+  .rail-caption h4 { font-size: 18px; font-weight: 700; line-height: 1.25; margin-bottom: 12px; }
+  .rail-caption .case-stats { display: flex; gap: 18px; }
+  .rail-caption .v { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; line-height: 1; color: #a7c4b5; }
+  .rail-caption .l { font-family: "Geist Mono"; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: #c5ccc6; margin-top: 4px; }
+
+  /* ---- Numbered funnel list ---- */
+  .step-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid #c5ccc6; }
+  .step-list li { display: flex; gap: 16px; padding: 13px 0; border-bottom: 1px solid #c5ccc6; }
+  .step-list .n { font-family: "Geist Mono"; font-weight: 700; font-size: 16px; color: #17492f; flex: 0 0 26px; line-height: 1.2; }
+  .step-list h4 { font-size: 19px; font-weight: 700; line-height: 1.1; }
+  .step-list p { font-size: 15px; color: #4A4A45; margin-top: 3px; line-height: 1.3; }
+
+  /* ---- Content showcase gallery ---- */
+  .showcase { display: flex; gap: 28px; flex: 1; min-height: 0; }
+  .showcase-text { flex: 0 0 30%; display: flex; flex-direction: column; }
+  .showcase-grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; min-height: 0; }
+  .shot { display: flex; flex-direction: column; border: 1px solid #E8E8E2; background: #fff; overflow: hidden; }
+  .shot .shot-img, .shot .placeholder-img { flex: 1; min-height: 0; width: 100%; object-fit: cover; }
+  .shot figcaption { border-top: 1px solid #E8E8E2; padding: 13px 16px; }
+  .shot .metric { font-size: 28px; font-weight: 800; letter-spacing: -0.02em; line-height: 1; color: #17492f; }
+  .shot .cap-label { font-family: "Geist Mono"; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4A45; margin-top: 6px; line-height: 1.3; }
+
+  /* ---- Creator (KOL) profile cards ---- */
+  .kol-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .kol-card { display: flex; flex-direction: row; align-items: stretch; border: 1px solid #E8E8E2; background: #fff; border-top: 4px solid #17492f; overflow: hidden; height: 260px; }
+  .kol-card .frame { position: relative; flex: 0 0 195px; overflow: hidden; background: #f3f3f0; }
+  .kol-card .frame img { width: 100%; height: 100%; object-fit: cover; object-position: center 18%; }
+  .kol-card .body { padding: 18px 20px; display: flex; flex-direction: column; justify-content: center; flex: 1; }
+  .kol-card .handle { font-size: 20px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.05; }
+  .kol-card .followers { font-size: 40px; font-weight: 800; letter-spacing: -0.03em; line-height: 1; color: #17492f; margin-top: 10px; }
+  .kol-card .foll-label { font-family: "Geist Mono"; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8E8E88; margin-top: 4px; }
+  .kol-card .tag { margin-top: 14px; padding-top: 12px; font-family: "Geist Mono"; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4A45; border-top: 1px solid #E8E8E2; }
+
+  /* ---- Horizontal bar chart ---- */
+  .bar-track { flex: 1; background: #e8e8e2; height: 38px; position: relative; }
+  .bar-fill { background: #17492f; height: 100%; }
+  .bar-fill.dim { background: #c5ccc6; }
+  .bar-fill.mid { background: #2e7d52; }
+
+  /* ---- Logo cells ---- */
+  .logo-cell { display: flex; align-items: center; justify-content: center; border: 1px solid #E8E8E2; background: #ffffff; padding: 14px 16px; min-height: 92px; }
+  .logo-cell img { max-height: 60px; max-width: 88%; object-fit: contain; }
+
+  /* ---- Aspect-preserving galleries ---- */
+  /* Fixed-height filmstrip: each image keeps its natural aspect ratio (width auto). */
+  .filmstrip { display: flex; gap: 12px; align-items: stretch; min-height: 0; }
+  .filmstrip img { height: 100%; width: auto; object-fit: contain; border: 1px solid #E8E8E2; background: #fff; display: block; flex: 0 0 auto; }
+  .slide.tonal .filmstrip img { background: #fff; }
+  .filmstrip figure { height: 100%; display: flex; flex-direction: column; border: 1px solid #E8E8E2; background: #fff; overflow: hidden; flex: 0 0 auto; }
+  .filmstrip figure img { border: none; flex: 1; min-height: 0; width: auto; }
+  .filmstrip figcaption { border-top: 1px solid #E8E8E2; padding: 8px 10px; font-family: "Geist Mono"; font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; color: #4A4A45; line-height: 1.3; flex: 0 0 auto; }
+  /* Aspect-locked cell: container AR is set inline to match the source image. */
+  .af-cell { border: 1px solid #E8E8E2; background: #fff; overflow: hidden; }
+  .af-cell img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  .balance { text-wrap: balance; }
+
+  /* Print to PDF: one 16:9 slide per page. */
+  @page { size: 1600px 900px; margin: 0; }
+  @media print {
+    body { background: #ffffff; margin: 0; padding: 0; }
+    .slide {
+      margin: 0; max-width: none; width: 1600px; height: 900px;
+      aspect-ratio: auto; border: none;
+      break-after: page; page-break-after: always;
+    }
+    .slide:last-child { break-after: auto; page-break-after: auto; }
+  }
+</style>
+</head>
+<body>
+
+</body>
+</html>

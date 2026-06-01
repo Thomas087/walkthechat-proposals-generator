@@ -1,0 +1,3115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>WalktheChat × Tom Wood — China Digital Proposal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet" />
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "background": "#f9f9fb",
+          "surface": "#f9f9fb",
+          "surface-dim": "#d9dadc",
+          "surface-container-low": "#f3f3f5",
+          "surface-container": "#eeeef0",
+          "on-surface": "#1a1c1d",
+          "on-surface-variant": "#434656",
+          "outline": "#747687",
+          "outline-variant": "#c3c5d8",
+          "primary": "#003cc1",
+          "on-primary": "#ffffff",
+          "primary-container": "#1652f0",
+          "primary-fixed": "#dde1ff",
+          "primary-fixed-dim": "#b7c4ff",
+          "tertiary": "#9c0006",
+          "ink-subtle": "#1C1C1E",
+          "ink": "#0A0A0A",
+          "border-light": "#E8E8EC",
+          "text-secondary": "#4A4A4F",
+          "text-metadata": "#8E8E93"
+        },
+        borderRadius: { DEFAULT: "0px", none: "0px" },
+        spacing: {
+          "gutter-y": "40px",
+          "gutter-x": "56px",
+          "section-gap": "48px",
+          "stack-sm": "8px",
+          "stack-md": "16px",
+          "stack-lg": "28px",
+          "unit": "8px"
+        }
+      }
+    }
+  };
+</script>
+<style>
+  /* ============================================================
+     WALKTHECHAT — KINETIC BLUEPRINT  (combined deck stylesheet)
+     Fixed 16:9 canvas, 1600×900 design size. Never responsive.
+     CSS is reproduced from the design-system templates verbatim,
+     merged into one sheet so every slide type works in one file.
+     ============================================================ */
+  body {
+    font-family: "Geist", -apple-system, system-ui, sans-serif;
+    background: #d9dadc;
+    margin: 0;
+    padding: 24px 0;
+    counter-reset: slide-counter;
+  }
+  .slide {
+    width: 100%;
+    max-width: 1600px;
+    aspect-ratio: 16 / 9;
+    margin: 24px auto;
+    padding: 36px 56px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #E8E8EC;
+    overflow: hidden;
+    background: #ffffff;
+    counter-increment: slide-counter;
+  }
+  .slide.tonal { background: #f3f3f5; }
+  .slide.dark { background: #0A0A0A; color: #ffffff; border-color: #1C1C1E; }
+  .slide.primary-bg { background: #003cc1; color: #ffffff; border-color: #0038b6; }
+
+  /* Auto slide number, bottom-right. Skipped on the cover. */
+  .slide::after {
+    content: counter(slide-counter, decimal-leading-zero);
+    position: absolute; bottom: 18px; right: 56px; z-index: 6;
+    font-family: "Geist Mono"; font-size: 11px; letter-spacing: 0.08em;
+    color: #8E8E93;
+  }
+  .slide:first-of-type::after { content: none; }
+  .slide.dark::after, .slide.primary-bg::after { color: #b7c4ff; }
+
+  .hanzi-bg {
+    position: absolute;
+    font-family: "Noto Sans SC"; font-weight: 900; line-height: 1;
+    pointer-events: none; user-select: none; z-index: 0;
+  }
+  .slide-inner {
+    position: relative; z-index: 2; flex: 1;
+    display: flex; flex-direction: column;
+    width: 100%; margin: 0 auto; min-height: 0;
+  }
+  .logo-mark { display: inline-flex; align-items: center; gap: 8px; }
+  .logo-mark .dot { width: 8px; height: 8px; background: #b7c4ff; }
+
+  /* Slide meta strip */
+  .slide-meta {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    border-bottom: 2px solid #0A0A0A; padding-bottom: 14px; margin-bottom: 20px;
+    font-family: "Geist Mono"; font-size: 13px; letter-spacing: 0.05em; text-transform: uppercase;
+    font-weight: 600;
+  }
+  .slide-meta .num { color: #003cc1; }
+  .slide.dark .slide-meta, .slide.primary-bg .slide-meta { border-bottom-color: #c3c5d8; color: #c3c5d8; }
+  .slide.dark .slide-meta .num { color: #b7c4ff; }
+  .slide.primary-bg .slide-meta { border-bottom-color: #b7c4ff; color: #dde1ff; }
+  .slide.primary-bg .slide-meta .num { color: #ffffff; }
+
+  .accent-rule { width: 48px; height: 3px; background: #003cc1; margin-bottom: 16px; }
+  .accent-rule.centered { margin-left: auto; margin-right: auto; }
+  .slide.dark .accent-rule, .slide.primary-bg .accent-rule { background: #b7c4ff; }
+  .slide.primary-bg .accent-rule { background: #ffffff; }
+
+  /* Cards, pills, tables */
+  .stat-card { background: #ffffff; border: 1px solid #E8E8EC; padding: 20px; display: flex; flex-direction: column; }
+  .slide.dark .stat-card { background: #1C1C1E; border-color: #2a2a2e; }
+  .pill {
+    display: inline-block; font-family: "Geist Mono"; font-size: 11px; font-weight: 600;
+    letter-spacing: 0.1em; text-transform: uppercase; padding: 6px 12px; background: #003cc1; color: #ffffff;
+  }
+  .pill.red { background: #9c0006; color: #ffffff; }
+  .pill.green { background: #00855a; color: #ffffff; }
+  .data-table { width: 100%; border-collapse: collapse; font-size: 16px; }
+  .data-table th, .data-table td { text-align: left; padding: 11px 14px; border-bottom: 1px solid #E8E8EC; vertical-align: top; }
+  .data-table th {
+    font-family: "Geist Mono"; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase;
+    font-weight: 600; background: #f3f3f5; color: #003cc1; border-bottom: 2px solid #003cc1;
+  }
+  .data-table tr:nth-child(even) td { background: rgba(0,0,0,0.015); }
+
+  /* Section separator numeral */
+  .sep-num { font-size: 200px; line-height: 0.8; font-weight: 900; letter-spacing: -0.06em; color: #b7c4ff; }
+  .slide.primary-bg .sep-num { color: #ffffff; }
+
+  /* Standard image placeholder */
+  .placeholder-img {
+    width: 100%; height: 100%;
+    background: repeating-linear-gradient(45deg, #f3f3f5, #f3f3f5 16px, #eeeef0 16px, #eeeef0 32px);
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    color: #8E8E93; font-family: "Geist Mono"; font-size: 12px; letter-spacing: 0.08em;
+    text-transform: uppercase; padding: 0 16px;
+  }
+
+  /* ---- Cover ---- */
+  .cover-media { position: absolute; inset: 0; z-index: 0; }
+  .cover-media .cover-img { width: 100%; height: 100%; object-fit: cover; }
+  .cover-overlay { position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(10,10,10,0.62) 0%, rgba(10,10,10,0.80) 100%); }
+  /* Editorial split cover: portrait brand image on the right rail */
+  .cover-rail { position: absolute; top: 0; right: 0; bottom: 0; width: 38%; z-index: 1; }
+  .cover-rail img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+  .cover-rail::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0.0) 30%); }
+
+  /* ---- Editorial side rail (approach / plan slides) ---- */
+  .has-rail .slide-meta, .has-rail > .slide-inner { width: 60%; margin: 0; }
+  .rail { position: absolute; top: 0; right: 0; bottom: 0; width: 38%; z-index: 3; display: flex; }
+  .rail .rail-img, .rail .placeholder-img { width: 100%; height: 100%; object-fit: cover; }
+  .rail-caption {
+    position: absolute; left: 0; right: 0; bottom: 0; z-index: 4; color: #fff; padding: 60px 28px 24px;
+    background: linear-gradient(180deg, rgba(10,10,10,0) 0%, rgba(10,10,10,0.92) 58%);
+  }
+  .rail-caption .case-tag {
+    font-family: "Geist Mono"; font-size: 10px; font-weight: 600; letter-spacing: 0.12em;
+    text-transform: uppercase; color: #b7c4ff; display: inline-flex; gap: 6px; margin-bottom: 8px;
+  }
+  .rail-caption .case-tag::before { content: "→"; display: inline-block; }
+  .rail-caption h4 { font-size: 18px; font-weight: 700; line-height: 1.25; margin-bottom: 12px; }
+  .rail-caption .case-stats { display: flex; gap: 18px; }
+  .rail-caption .v { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; line-height: 1; color: #b7c4ff; }
+  .rail-caption .l { font-family: "Geist Mono"; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: #c3c5d8; margin-top: 4px; }
+
+  /* ---- Numbered funnel list (the plan) ---- */
+  .step-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid #c3c5d8; }
+  .step-list li { display: flex; gap: 16px; padding: 13px 0; border-bottom: 1px solid #c3c5d8; }
+  .step-list .n { font-family: "Geist Mono"; font-weight: 700; font-size: 16px; color: #003cc1; flex: 0 0 26px; line-height: 1.2; }
+  .step-list h4 { font-size: 19px; font-weight: 700; line-height: 1.1; }
+  .step-list p { font-size: 15px; color: #4A4A4F; margin-top: 3px; line-height: 1.3; }
+
+  /* ---- Content showcase gallery ---- */
+  .showcase { display: flex; gap: 28px; flex: 1; min-height: 0; }
+  .showcase-text { flex: 0 0 30%; display: flex; flex-direction: column; }
+  .showcase-grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; min-height: 0; }
+  .shot { display: flex; flex-direction: column; border: 1px solid #E8E8EC; background: #fff; overflow: hidden; }
+  .shot .shot-img, .shot .placeholder-img { flex: 1; min-height: 0; width: 100%; object-fit: cover; }
+  .shot figcaption { border-top: 1px solid #E8E8EC; padding: 13px 16px; }
+  .shot .metric { font-size: 28px; font-weight: 800; letter-spacing: -0.02em; line-height: 1; color: #003cc1; }
+  .shot .cap-label { font-family: "Geist Mono"; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4A4F; margin-top: 6px; line-height: 1.3; }
+
+  /* ---- Creator (KOL) profile cards — custom layout ---- */
+  .kol-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .kol-card { display: flex; flex-direction: row; align-items: stretch; border: 1px solid #E8E8EC; background: #fff; border-top: 4px solid #003cc1; overflow: hidden; height: 260px; }
+  .kol-card .frame { position: relative; flex: 0 0 195px; overflow: hidden; background: #f3f3f5; }
+  .kol-card .frame img { width: 100%; height: 100%; object-fit: cover; object-position: center 18%; }
+  .kol-card .body { padding: 18px 20px; display: flex; flex-direction: column; justify-content: center; flex: 1; }
+  .kol-card .handle { font-size: 20px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.05; }
+  .kol-card .followers { font-size: 40px; font-weight: 800; letter-spacing: -0.03em; line-height: 1; color: #003cc1; margin-top: 10px; }
+  .kol-card .foll-label { font-family: "Geist Mono"; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8E8E93; margin-top: 4px; }
+  .kol-card .tag { margin-top: 14px; padding-top: 12px; font-family: "Geist Mono"; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: #4A4A4F; border-top: 1px solid #E8E8EC; }
+
+  /* ---- Meet our team (template 06) ---- */
+  .team-card {
+    position: relative; background: #ffffff; border: 1px solid #E8E8EC;
+    border-top: 4px solid #003cc1; padding: 14px 14px 16px; text-align: center;
+    width: 100%; max-width: 230px; margin: 0 auto;
+  }
+  .team-card::before {
+    content: ""; position: absolute; top: 10px; left: 10px; right: -10px; bottom: -10px;
+    background: #dde1ff; z-index: -1; pointer-events: none;
+  }
+  .team-card .frame {
+    position: relative; width: 100%; aspect-ratio: 1 / 1;
+    background: #f3f3f5; border: 1px solid #E8E8EC; overflow: hidden;
+  }
+  .team-card .headshot { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .team-card .role-eyebrow {
+    font-family: "Geist Mono"; font-size: 11px; font-weight: 600; letter-spacing: 0.18em;
+    text-transform: uppercase; color: #003cc1; margin-top: 12px;
+  }
+  .team-card .role-name {
+    font-family: "Geist"; font-size: 22px; font-weight: 800; letter-spacing: -0.01em;
+    line-height: 1; margin-top: 4px; color: #0A0A0A;
+  }
+  .team-block { background: #ffffff; border: 1px solid #E8E8EC; padding: 20px 24px; }
+  .team-block h4 { font-family: "Geist"; font-size: 22px; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 10px; }
+  .team-block ul { list-style: none; padding: 0; margin: 0; }
+  .team-block li {
+    font-size: 16px; color: #4A4A4F; line-height: 1.4; padding: 6px 0;
+    border-top: 1px solid #E8E8EC; display: flex; gap: 10px;
+  }
+  .team-block li:first-child { border-top: none; }
+  .team-block li::before { content: "→"; font-family: "Geist Mono"; color: #003cc1; flex-shrink: 0; }
+
+  /* Client logo wall */
+  .logo-cell { display: flex; align-items: center; justify-content: center; border: 1px solid #E8E8EC; background: #ffffff; padding: 14px 16px; min-height: 92px; }
+  .logo-cell img { max-height: 44px; max-width: 82%; object-fit: contain; }
+
+  .balance { text-wrap: balance; }
+
+  /* Print to PDF: one 16:9 slide per page, no page chrome. */
+  @page { size: 1600px 900px; margin: 0; }
+  @media print {
+    body { background: #ffffff; margin: 0; padding: 0; }
+    .slide {
+      margin: 0; max-width: none; width: 1600px; height: 900px;
+      aspect-ratio: auto; border: none;
+      break-after: page; page-break-after: always;
+    }
+    .slide:last-child { break-after: auto; page-break-after: auto; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- SAMPLE 1 — COVER (editorial split: portrait brand image rail)  -->
+<!-- Original slide 1. -->
+<!-- ============================================================ -->
+<section class="slide dark">
+  <div class="cover-rail">
+    <img src="assets/s01/image23.png" alt="Tom Wood beaded jewellery editorial" />
+  </div>
+  <div class="hanzi-bg" aria-hidden="true" style="left: -4%; top: -12%; font-size: 720px; color: #1652f0; opacity: 0.10;">行</div>
+
+  <header class="slide-inner !flex-row !flex-none justify-between items-start" style="max-width: 58%; margin-left: 0; margin-right: auto;">
+    <div class="logo-mark">
+      <span class="dot"></span>
+      <span class="font-bold text-[20px] tracking-tight">WalktheChat<span class="text-primary-fixed-dim">.</span></span>
+    </div>
+    <div class="font-[Geist_Mono] text-[11px] tracking-widest uppercase text-outline-variant">
+      Confidential · For Tom Wood
+    </div>
+  </header>
+
+  <div class="slide-inner flex-1 justify-center" style="max-width: 58%; margin-left: 0; margin-right: auto;">
+    <span class="font-[Geist_Mono] text-[16px] tracking-[0.15em] uppercase text-primary-fixed-dim mb-stack-md inline-block">Tom Wood × WalktheChat · China Digital Proposal</span>
+    <h1 class="text-[88px] leading-[0.95] tracking-tighter font-extrabold mb-stack-md balance">
+      RED marketing &amp; store proposal for Tom Wood.
+    </h1>
+    <p class="text-[26px] leading-snug text-outline-variant max-w-xl border-l-2 border-primary-fixed-dim pl-stack-md">
+      A year-one plan to build Tom Wood's official presence on RED, run creator-led campaigns, and open a Red Store for in-app sales.
+    </p>
+  </div>
+
+  <footer class="slide-inner !flex-row !flex-none border-t-2 border-ink-subtle pt-stack-md" style="max-width: 58%; margin-left: 0; margin-right: auto;">
+    <div class="grid grid-cols-3 gap-stack-md w-full">
+      <div>
+        <div class="font-[Geist_Mono] text-[11px] tracking-widest uppercase text-text-metadata mb-1">Prepared for</div>
+        <div class="font-[Geist_Mono] text-[14px] font-medium">Tom Wood Project</div>
+        <div class="font-[Geist_Mono] text-[12px] text-outline-variant">Oslo · Norway</div>
+      </div>
+      <div>
+        <div class="font-[Geist_Mono] text-[11px] tracking-widest uppercase text-text-metadata mb-1">Prepared by</div>
+        <div class="font-[Geist_Mono] text-[14px] font-medium">WalktheChat</div>
+        <div class="font-[Geist_Mono] text-[12px] text-outline-variant">Paris · Shanghai · Hangzhou</div>
+      </div>
+      <div>
+        <div class="font-[Geist_Mono] text-[11px] tracking-widest uppercase text-text-metadata mb-1">Authored</div>
+        <div class="font-[Geist_Mono] text-[14px] font-medium">August 2025</div>
+        <div class="font-[Geist_Mono] text-[12px] text-outline-variant">v1 · valid until 1 Sep 2025</div>
+      </div>
+    </div>
+  </footer>
+</section>
+
+<!-- ===== SECTION FRAGMENT: 01_intro ===== -->
+<!-- ============================================================ -->
+<!-- SLIDE 1 — AGENDA (orig slide 2)                              -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">AGENDA</span> · WalktheChat × Tom Wood</span>
+    <span>Sections 01–07</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h1 class="text-[60px] leading-[1] tracking-tighter font-extrabold mb-stack-lg">Agenda.</h1>
+    <div style="border-top: 1px solid #E8E8EC;">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0;">
+
+        <div style="display: flex; gap: 16px; padding: 14px 24px 14px 0; border-bottom: 1px solid #E8E8EC; border-right: 1px solid #E8E8EC;">
+          <span class="font-[Geist_Mono] text-[18px] font-bold text-primary" style="flex: 0 0 36px;">01</span>
+          <div>
+            <div class="text-[18px] font-bold leading-tight">About us</div>
+            <div class="text-[15px] text-text-secondary mt-1">Who WalktheChat is and the brands we serve.</div>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 16px; padding: 14px 0 14px 24px; border-bottom: 1px solid #E8E8EC;">
+          <span class="font-[Geist_Mono] text-[18px] font-bold text-primary" style="flex: 0 0 36px;">02</span>
+          <div>
+            <div class="text-[18px] font-bold leading-tight">Market overview</div>
+            <div class="text-[15px] text-text-secondary mt-1">Why RED is the channel to lean on, and who the audience is.</div>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 16px; padding: 14px 24px 14px 0; border-bottom: 1px solid #E8E8EC; border-right: 1px solid #E8E8EC;">
+          <span class="font-[Geist_Mono] text-[18px] font-bold text-primary" style="flex: 0 0 36px;">03</span>
+          <div>
+            <div class="text-[18px] font-bold leading-tight">Current assessment</div>
+            <div class="text-[15px] text-text-secondary mt-1">Where Tom Wood stands on RED today.</div>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 16px; padding: 14px 0 14px 24px; border-bottom: 1px solid #E8E8EC;">
+          <span class="font-[Geist_Mono] text-[18px] font-bold text-primary" style="flex: 0 0 36px;">04</span>
+          <div>
+            <div class="text-[18px] font-bold leading-tight">Marketing strategy</div>
+            <div class="text-[15px] text-text-secondary mt-1">Social operation, creator influence, and advertising.</div>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 16px; padding: 14px 24px 14px 0; border-bottom: 1px solid #E8E8EC; border-right: 1px solid #E8E8EC;">
+          <span class="font-[Geist_Mono] text-[18px] font-bold text-primary" style="flex: 0 0 36px;">05</span>
+          <div>
+            <div class="text-[18px] font-bold leading-tight">RED Store</div>
+            <div class="text-[15px] text-text-secondary mt-1">Opening an in-app sales channel.</div>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 16px; padding: 14px 0 14px 24px; border-bottom: 1px solid #E8E8EC;">
+          <span class="font-[Geist_Mono] text-[18px] font-bold text-primary" style="flex: 0 0 36px;">06</span>
+          <div>
+            <div class="text-[18px] font-bold leading-tight">Service &amp; quotation</div>
+            <div class="text-[15px] text-text-secondary mt-1">Scope and year-one fees.</div>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 16px; padding: 14px 24px 14px 0; border-right: 1px solid #E8E8EC;">
+          <span class="font-[Geist_Mono] text-[18px] font-bold text-primary" style="flex: 0 0 36px;">07</span>
+          <div>
+            <div class="text-[18px] font-bold leading-tight">Case study</div>
+            <div class="text-[15px] text-text-secondary mt-1">Comparable brands we have launched in China.</div>
+          </div>
+        </div>
+
+        <div style="padding: 14px 0 14px 24px;"></div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 2 — ABOUT US (orig slide 3)                            -->
+<!-- ============================================================ -->
+<section class="slide tonal">
+  <div class="slide-meta">
+    <span><span class="num">01·A</span> · About us</span>
+    <span>Company</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[54px] leading-[1.0] tracking-tighter font-extrabold mb-stack-sm balance max-w-5xl">
+      We help brands enter and thrive in China.
+    </h2>
+    <p class="text-[22px] text-text-secondary max-w-4xl mb-stack-lg">
+      A tailored, step-by-step solution across the full China marketing funnel.
+    </p>
+    <div class="grid grid-cols-3 gap-stack-md" style="margin-top: auto; margin-bottom: auto;">
+      <div class="stat-card border-t-4 !border-t-primary" style="border-top-color: #003cc1; padding: 36px 30px;">
+        <span class="font-[Geist_Mono] text-[14px] font-bold tracking-[0.18em] uppercase text-primary mb-stack-md inline-block">Pillar 01</span>
+        <h4 class="text-[34px] font-bold leading-tight tracking-tight mb-stack-md">Social operation</h4>
+        <p class="text-[22px] text-text-secondary leading-snug">Localized content creation and community management on RED and WeChat.</p>
+      </div>
+      <div class="stat-card border-t-4 !border-t-primary" style="border-top-color: #003cc1; padding: 36px 30px;">
+        <span class="font-[Geist_Mono] text-[14px] font-bold tracking-[0.18em] uppercase text-primary mb-stack-md inline-block">Pillar 02</span>
+        <h4 class="text-[34px] font-bold leading-tight tracking-tight mb-stack-md">Influence &amp; advertising</h4>
+        <p class="text-[22px] text-text-secondary leading-snug">Creator seeding, paid campaigns, and social ads to drive reach and conversion.</p>
+      </div>
+      <div class="stat-card border-t-4 !border-t-primary" style="border-top-color: #003cc1; padding: 36px 30px;">
+        <span class="font-[Geist_Mono] text-[14px] font-bold tracking-[0.18em] uppercase text-primary mb-stack-md inline-block">Pillar 03</span>
+        <h4 class="text-[34px] font-bold leading-tight tracking-tight mb-stack-md">Social listening &amp; consulting</h4>
+        <p class="text-[22px] text-text-secondary leading-snug">Data-driven strategy, performance tracking, and quarterly brand audits.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 3 — 200+ BRANDS (orig slide 4)                         -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="hanzi-bg" aria-hidden="true" style="right: -6%; top: -5%; font-size: 560px; color: #1a1c1d; opacity: 0.03;">信</div>
+  <div class="slide-meta">
+    <span><span class="num">01·B</span> · About us</span>
+    <span>Track record</span>
+  </div>
+  <div class="slide-inner">
+    <div class="grid grid-cols-12 gap-stack-md" style="flex: 1; min-height: 0;">
+      <div class="col-span-5 flex flex-col justify-center">
+        <div class="accent-rule"></div>
+        <div class="text-[140px] font-extrabold tracking-tighter leading-none text-primary" style="line-height: 0.85;">200+</div>
+        <div class="font-[Geist_Mono] text-[28px] font-bold tracking-[0.18em] uppercase text-ink mt-stack-sm">BRANDS</div>
+        <p class="text-[22px] text-text-secondary mt-stack-md max-w-sm leading-snug">
+          From luxury and fashion to beauty and lifestyle, brands across industries trust us as their partner in China.
+        </p>
+      </div>
+      <div class="col-span-7 flex flex-col justify-center gap-stack-lg">
+        <div>
+          <div class="font-[Geist_Mono] text-[12px] uppercase tracking-[0.18em] text-text-metadata mb-stack-md">Selected clients</div>
+          <div class="grid grid-cols-4 gap-stack-sm">
+            <div class="logo-cell"><img src="assets/logos/agatha.jpeg" alt="Agatha Paris" /></div>
+            <div class="logo-cell"><img src="assets/logos/louis-vuitton.png" alt="Louis Vuitton" /></div>
+            <div class="logo-cell"><img src="assets/logos/chanel.jpeg" alt="Chanel Beauté" /></div>
+            <div class="logo-cell"><img src="assets/logos/chaumet.png" alt="Chaumet Paris" /></div>
+            <div class="logo-cell"><img src="assets/logos/missoma.png" alt="Missoma" /></div>
+            <div class="logo-cell"><img src="assets/logos/mackage.png" alt="Mackage" /></div>
+            <div class="logo-cell"><img src="assets/logos/fortnum-mason.png" alt="Fortnum &amp; Mason" /></div>
+            <div class="logo-cell"><img src="assets/logos/thisisneverthat.png" alt="thisisneverthat" /></div>
+            <div class="logo-cell"><img src="assets/logos/bauerfeind.png" alt="Bauerfeind" /></div>
+            <div class="logo-cell"><img src="assets/logos/bosch.png" alt="Bosch" /></div>
+            <div class="logo-cell"><img src="assets/logos/andros.png" alt="Andros Asia" /></div>
+            <div class="logo-cell"><img src="assets/logos/galbani.png" alt="Galbani" /></div>
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-stack-md">
+          <div class="stat-card">
+            <div class="text-[52px] font-extrabold tracking-tighter leading-none text-primary">8+</div>
+            <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-stack-sm">Years in market</div>
+          </div>
+          <div class="stat-card">
+            <div class="text-[52px] font-extrabold tracking-tighter leading-none text-primary">30+</div>
+            <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-stack-sm">Team members</div>
+          </div>
+          <div class="stat-card">
+            <div class="text-[52px] font-extrabold tracking-tighter leading-none text-primary">3</div>
+            <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-stack-sm">Offices: Paris, Shanghai, Hangzhou</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 4 — MEET OUR TEAM (refinement; template 06)            -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">01·C</span> · About us</span>
+    <span>Meet our team</span>
+  </div>
+  <div class="slide-inner">
+    <div class="text-center mb-stack-lg">
+      <div class="accent-rule centered mb-stack-md"></div>
+      <span class="font-[Geist_Mono] text-[13px] tracking-[0.2em] uppercase text-primary block mb-stack-sm">About us</span>
+      <h2 class="text-[76px] leading-[0.95] tracking-tighter font-extrabold balance">
+        Meet our team.
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-3 gap-stack-lg w-full mb-stack-lg">
+      <figure class="team-card">
+        <div class="frame">
+          <img src="assets/team/thomas.jpeg" alt="Thomas, CPO of WalktheChat" class="headshot" />
+        </div>
+        <div class="role-eyebrow">CPO</div>
+        <div class="role-name">THOMAS</div>
+      </figure>
+      <figure class="team-card">
+        <div class="frame">
+          <img src="assets/team/jenny.jpeg" alt="Jenny, CEO of WalktheChat" class="headshot" />
+        </div>
+        <div class="role-eyebrow">CEO</div>
+        <div class="role-name">JENNY</div>
+      </figure>
+      <figure class="team-card">
+        <div class="frame">
+          <img src="assets/team/yang_qian.jpeg" alt="Yang Qian, CTO of WalktheChat" class="headshot" />
+        </div>
+        <div class="role-eyebrow">CTO</div>
+        <div class="role-name">YANG QIAN</div>
+      </figure>
+    </div>
+
+    <div class="grid grid-cols-2 gap-stack-md mt-auto">
+      <div class="team-block">
+        <h4>Management team</h4>
+        <ul>
+          <li>Multiple serial entrepreneurs.</li>
+          <li>Graduated from Cambridge, École Polytechnique, NYU, and other prestigious overseas schools.</li>
+          <li>Worked at BCG, Fortune 500 multinationals, and startups.</li>
+        </ul>
+      </div>
+      <div class="team-block">
+        <h4>Operations team</h4>
+        <ul>
+          <li>30+ people, 60% with overseas background.</li>
+          <li>Hired from Baidu, Weibo, LemonBox, LOOK, HereinUK, and other Chinese internet companies.</li>
+          <li>Result-oriented service. Briefed in Paris, operated from Shanghai.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION FRAGMENT: 02_market ===== -->
+<!-- ============================================================ -->
+<!-- SECTION 02, SLIDE 1 — SEPARATOR (Market overview)           -->
+<!-- Verbatim copy of Sample 2 from deck.html                    -->
+<!-- ============================================================ -->
+<section class="slide dark">
+  <div class="hanzi-bg" aria-hidden="true" style="right: -10%; top: -10%; font-size: 800px; color: #b7c4ff; opacity: 0.07;">场</div>
+  <div class="slide-meta">
+    <span><span class="num">SEC</span> · Section divider</span>
+    <span>Section 02 of 07</span>
+  </div>
+  <div class="slide-inner justify-center">
+    <div class="accent-rule"></div>
+    <span class="font-[Geist_Mono] text-[16px] tracking-[0.2em] uppercase text-primary-fixed-dim mb-stack-md inline-block">Section 02</span>
+    <div class="flex items-end gap-stack-lg flex-wrap">
+      <div class="sep-num">02</div>
+      <div class="min-w-[300px]">
+        <h2 class="text-[76px] leading-[0.95] tracking-tighter font-extrabold mb-stack-md balance">
+          Market overview.
+        </h2>
+        <p class="text-[22px] text-outline-variant max-w-2xl">
+          Why RED is the channel to lean on for brand building and performance, and who the accessories audience is.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 02, SLIDE 2 — CHANNEL STRATEGY (orig slide 6)       -->
+<!-- White bg. Four-column data table, RED column highlighted.   -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">02·A</span> · Market overview</span>
+    <span>Channel strategy</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[42px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance max-w-5xl">
+      We suggest leaning more resources on RED for brand building and performance.
+    </h2>
+    <table class="data-table" style="margin-top: auto; margin-bottom: auto;">
+      <thead>
+        <tr>
+          <th style="width:14%;">Dimension</th>
+          <th style="width:21.5%;">
+            <div style="display:flex; align-items:center; gap:8px;">
+              <img src="assets/logos/wechat.svg" alt="WeChat" style="height:20px; width:auto;" />
+              <span>WeChat</span>
+              <span style="color:#747687; font-weight:700; font-size:15px;">→</span>
+            </div>
+          </th>
+          <th style="width:21.5%; background:#eef1ff; color:#003cc1; border-bottom-color:#003cc1;">
+            <div style="display:flex; align-items:center; gap:8px;">
+              <img src="assets/logos/red.svg" alt="RED" style="height:20px; width:auto;" />
+              <span>RED</span>
+              <span style="color:#00855a; font-weight:700; font-size:15px;">↑</span>
+            </div>
+          </th>
+          <th style="width:21.5%;">
+            <div style="display:flex; align-items:center; gap:8px;">
+              <img src="assets/logos/weibo.svg" alt="Weibo" style="height:20px; width:auto;" />
+              <span>Weibo</span>
+              <span style="color:#9c0006; font-weight:700; font-size:15px;">↓</span>
+            </div>
+          </th>
+          <th style="width:21.5%;">
+            <div style="display:flex; align-items:center; gap:8px;">
+              <img src="assets/logos/douyin.svg" alt="Douyin" style="height:20px; width:auto;" />
+              <span>Douyin</span>
+              <span style="color:#00855a; font-weight:700; font-size:15px;">↑</span>
+            </div>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="font-[Geist_Mono] text-[12px] uppercase tracking-wider text-text-metadata font-semibold">Role</td>
+          <td>Brand hub, loyalty, PR</td>
+          <td style="background:#f5f7ff;" class="font-semibold">Product and brand discovery and review. Used as a dynamic info search engine.</td>
+          <td>Buzz and events</td>
+          <td>Mass awareness</td>
+        </tr>
+        <tr>
+          <td class="font-[Geist_Mono] text-[12px] uppercase tracking-wider text-text-metadata font-semibold">Strength</td>
+          <td>CRM and loyalty management</td>
+          <td style="background:#f5f7ff;" class="font-semibold">"She-economy": 70% active female users. No.1 platform for creator marketing. High purchasing power.</td>
+          <td>Good for celebrity collaboration, but engagement is declining.</td>
+          <td>Good for mass targeting to grow awareness. Requires frequent livestreaming to perform.</td>
+        </tr>
+        <tr>
+          <td class="font-[Geist_Mono] text-[12px] uppercase tracking-wider text-text-metadata font-semibold">Our suggestion</td>
+          <td>Maintain</td>
+          <td style="background:#f5f7ff;"><span class="pill" style="font-size:10px; padding:4px 10px;">Focus</span> <span class="font-semibold text-primary"> Active</span></td>
+          <td>Later stage</td>
+          <td>Later stage</td>
+        </tr>
+        <tr>
+          <td class="font-[Geist_Mono] text-[12px] uppercase tracking-wider text-text-metadata font-semibold">Posts / month</td>
+          <td>2–4</td>
+          <td style="background:#f5f7ff;" class="font-semibold text-primary">10–12</td>
+          <td>Ad-hoc</td>
+          <td>10–12</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- ============================================================ -->
+<!-- SECTION 02, SLIDE 3 — RED PLATFORM & AUDIENCE                 -->
+<!-- Merged from orig slides 7, 9, 10 (audience, platform, intent)-->
+<!-- ============================================================ -->
+<section class="slide tonal">
+  <div class="hanzi-bg" aria-hidden="true" style="right: -6%; top: -6%; font-size: 520px; color: #1a1c1d; opacity: 0.04;">书</div>
+  <div class="slide-meta">
+    <span><span class="num">02·B</span> · Market overview</span>
+    <span>RED platform &amp; audience</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[46px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance max-w-5xl">
+      300 million users. The exact audience Tom Wood needs. Ready to buy.
+    </h2>
+    <p class="text-[21px] text-text-secondary max-w-4xl mb-stack-md">
+      RED sits between Instagram, TripAdvisor, and Quora. People open it to research products and decide what to buy, which is exactly where an accessories brand needs to be discovered.
+    </p>
+    <div style="margin-top: auto; margin-bottom: auto; width: 100%;">
+      <div class="grid grid-cols-3 gap-stack-md">
+        <div class="stat-card border-t-4 !border-t-primary" style="border-top-color: #003cc1;">
+          <div class="font-[Geist_Mono] text-[13px] font-bold tracking-[0.18em] uppercase text-primary mb-stack-md">Platform scale</div>
+          <div class="space-y-stack-md">
+            <div><div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary">300M</div><div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-1">Monthly active users</div></div>
+            <div><div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary">70%</div><div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-1">Female audience</div></div>
+            <div><div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary">71%</div><div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-1">Bachelor's degree or above</div></div>
+          </div>
+        </div>
+        <div class="stat-card border-t-4 !border-t-primary" style="border-top-color: #003cc1;">
+          <div class="font-[Geist_Mono] text-[13px] font-bold tracking-[0.18em] uppercase text-primary mb-stack-md">The audience</div>
+          <div class="space-y-stack-md">
+            <div><div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary">83%</div><div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-1">Aged 18 to 35</div></div>
+            <div><div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary">62%</div><div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-1">From top-tier cities</div></div>
+            <div><div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary">No.1</div><div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-1">Platform for creator marketing</div></div>
+          </div>
+        </div>
+        <div class="stat-card border-t-4 !border-t-primary" style="border-top-color: #003cc1;">
+          <div class="font-[Geist_Mono] text-[13px] font-bold tracking-[0.18em] uppercase text-primary mb-stack-md">Ready to buy</div>
+          <div class="space-y-stack-md">
+            <div><div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary">81%</div><div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-1">Buy after seeing content</div></div>
+            <div><div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary">69%</div><div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-1">Open RED to find products</div></div>
+            <div><div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary">40%</div><div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-1">Search brand names directly</div></div>
+          </div>
+        </div>
+      </div>
+      <p class="text-[16px] text-text-metadata mt-stack-md font-[Geist_Mono]">Source: RED internal database; Nielsen research, 2024.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 02, SLIDE 6 — PURCHASING POWER (orig slide 11)      -->
+<!-- White bg. Hero stat + data table, Bags/Jewelry highlighted. -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">02·C</span> · Market overview</span>
+    <span>Purchasing power</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[42px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance max-w-5xl">
+      RED users have purchasing power and buy regularly.
+    </h2>
+    <div class="grid grid-cols-12 gap-stack-md">
+      <div class="col-span-3 flex flex-col gap-stack-md">
+        <div class="stat-card flex-1">
+          <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mb-stack-sm">Average spend per user per month</div>
+          <div class="text-[64px] font-extrabold tracking-tighter leading-none text-primary">~4.1K</div>
+          <div class="font-[Geist_Mono] text-[18px] font-semibold text-on-surface mt-1">RMB</div>
+          <div class="font-[Geist_Mono] text-[14px] text-text-metadata mt-stack-sm">~620 USD</div>
+        </div>
+        <p class="text-[15px] text-text-secondary">Sales happen in-app or on third-party channels (Tmall, WeChat).</p>
+        <p class="font-[Geist_Mono] text-[12px] text-text-metadata">Source: RED internal database; Nielsen research (N=3,188).</p>
+      </div>
+      <div class="col-span-9">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Buy at least once per quarter</th>
+              <th>Average basket</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Clothing and shoes</td>
+              <td>91%</td>
+              <td>~2,045 RMB</td>
+            </tr>
+            <tr>
+              <td>Skincare</td>
+              <td>87%</td>
+              <td>~700 RMB</td>
+            </tr>
+            <tr>
+              <td>Cosmetics</td>
+              <td>85%</td>
+              <td>~567 RMB</td>
+            </tr>
+            <tr>
+              <td>Perfume</td>
+              <td>65%</td>
+              <td>~589 RMB</td>
+            </tr>
+            <tr style="background:#eef1ff;">
+              <td class="font-semibold text-primary">Bags</td>
+              <td class="font-semibold text-primary">63%</td>
+              <td class="font-semibold text-primary">~2,036 RMB <span class="pill" style="font-size:10px; padding:3px 8px; margin-left:6px;">Tom Wood category</span></td>
+            </tr>
+            <tr style="background:#eef1ff;">
+              <td class="font-semibold text-primary">Jewelry</td>
+              <td class="font-semibold text-primary">50%</td>
+              <td class="font-semibold text-primary">~5,228 RMB <span class="pill" style="font-size:10px; padding:3px 8px; margin-left:6px;">Tom Wood category</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 02, SLIDE 7 — AD EFFICIENCY / CPC (orig slide 12)   -->
+<!-- Tonal bg. CSS horizontal bar chart.                         -->
+<!-- ============================================================ -->
+<section class="slide tonal">
+  <div class="slide-meta">
+    <span><span class="num">02·D</span> · Market overview</span>
+    <span>Ad efficiency</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[46px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance max-w-5xl">
+      RED delivers efficient, high-intent clicks. WeChat is the premium platform.
+    </h2>
+    <div class="grid grid-cols-12 gap-stack-lg" style="margin-top: auto; margin-bottom: auto;">
+      <div class="col-span-7">
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mb-stack-lg">Cost per click, fashion category (2025 estimate, RMB)</div>
+        <div style="display:flex; flex-direction:column; gap:22px;">
+          <div style="display:flex; align-items:center; gap:16px;">
+            <div style="width:130px; flex-shrink:0; display:flex; align-items:center; gap:8px;">
+              <img src="assets/logos/wechat.svg" alt="WeChat" style="height:20px; width:auto;" />
+              <span class="font-[Geist_Mono] text-[13px] font-semibold">WeChat</span>
+            </div>
+            <div style="flex:1; background:#e8e8ec; height:40px;"><div style="width:100%; background:#c3c5d8; height:100%;"></div></div>
+            <div class="font-[Geist_Mono] text-[15px] font-bold" style="width:78px; flex-shrink:0; text-align:right; color:#1a1c1d;">¥15–40</div>
+          </div>
+          <div style="display:flex; align-items:center; gap:16px;">
+            <div style="width:130px; flex-shrink:0; display:flex; align-items:center; gap:8px;">
+              <img src="assets/logos/red.svg" alt="RED" style="height:20px; width:auto;" />
+              <span class="font-[Geist_Mono] text-[13px] font-semibold text-primary">RED</span>
+            </div>
+            <div style="flex:1; background:#e8e8ec; height:40px;"><div style="width:38%; background:#003cc1; height:100%;"></div></div>
+            <div class="font-[Geist_Mono] text-[15px] font-bold text-primary" style="width:78px; flex-shrink:0; text-align:right;">¥6–15</div>
+          </div>
+          <div style="display:flex; align-items:center; gap:16px;">
+            <div style="width:130px; flex-shrink:0; display:flex; align-items:center; gap:8px;">
+              <img src="assets/logos/douyin.svg" alt="Douyin" style="height:20px; width:auto;" />
+              <span class="font-[Geist_Mono] text-[13px] font-semibold">Douyin</span>
+            </div>
+            <div style="flex:1; background:#e8e8ec; height:40px;"><div style="width:18%; background:#c3c5d8; height:100%;"></div></div>
+            <div class="font-[Geist_Mono] text-[15px] font-bold" style="width:78px; flex-shrink:0; text-align:right; color:#1a1c1d;">¥2–8</div>
+          </div>
+        </div>
+        <p class="font-[Geist_Mono] text-[13px] text-text-metadata mt-stack-lg">2025 market estimates, fashion category. WeChat is priced as a premium reach buy (Moments CPM ¥50–150, ~¥10 per follower). Source: industry benchmarks, 2025.</p>
+      </div>
+      <div class="col-span-5 flex flex-col justify-center gap-stack-md">
+        <div class="stat-card">
+          <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mb-stack-sm">Why RED wins on value</div>
+          <p class="text-[18px] text-text-secondary leading-snug">RED clicks cost less than WeChat and carry the strongest purchase intent of any major platform. People open RED to research products and decide what to buy, so the spend converts.</p>
+        </div>
+        <div class="stat-card border-l-4 !border-l-primary">
+          <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary">¥6–15</div>
+          <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-stack-sm">RED cost per click — efficient, and the highest-intent click in China marketing</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION FRAGMENT: 03_assessment ===== -->
+<!-- ============================================================ -->
+<!-- SLIDE 03-1 — SECTION SEPARATOR (Current Assessment)          -->
+<!-- ============================================================ -->
+<section class="slide dark">
+  <div class="hanzi-bg" aria-hidden="true" style="right: -10%; top: -10%; font-size: 800px; color: #b7c4ff; opacity: 0.07;">评</div>
+  <div class="slide-meta">
+    <span><span class="num">SEC</span> · Section divider</span>
+    <span>Section 03 of 07</span>
+  </div>
+  <div class="slide-inner justify-center">
+    <div class="accent-rule"></div>
+    <span class="font-[Geist_Mono] text-[16px] tracking-[0.2em] uppercase text-primary-fixed-dim mb-stack-md inline-block">Section 03</span>
+    <div class="flex items-end gap-stack-lg flex-wrap">
+      <div class="sep-num">03</div>
+      <div class="min-w-[300px]">
+        <h2 class="text-[76px] leading-[0.95] tracking-tighter font-extrabold mb-stack-md balance">
+          Current assessment.
+        </h2>
+        <p class="text-[22px] text-outline-variant max-w-2xl">
+          Where Tom Wood stands on RED today, and what is missing.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 03-2 — BRAND PRESENCE (orig 14)                        -->
+<!-- White bg. Portrait RED screenshot gallery on right.          -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">03·A</span> · Current assessment</span>
+    <span>Brand presence</span>
+  </div>
+  <div class="slide-inner">
+    <div class="showcase">
+      <div class="showcase-text" style="flex: 0 0 38%;">
+        <div class="accent-rule"></div>
+        <h2 class="text-[38px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance">
+          Tom Wood already has visibility on RED, with room to grow.
+        </h2>
+        <p class="text-[18px] text-text-secondary mb-stack-lg">
+          Mentions come from both customers and creators who have discovered the brand organically. To stay consistently active on RED, the brand needs frequent, stable creator exposure.
+        </p>
+        <div class="grid grid-cols-2 gap-stack-md mt-auto">
+          <div class="stat-card">
+            <div class="text-[64px] font-extrabold tracking-tighter leading-none text-primary">300+</div>
+            <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-stack-sm">Mentions on RED in the past year</div>
+          </div>
+          <div class="stat-card">
+            <div class="text-[64px] font-extrabold tracking-tighter leading-none text-primary">1,986</div>
+            <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-stack-sm">Engagements on the top mention</div>
+          </div>
+        </div>
+      </div>
+      <div class="showcase-grid" style="grid-template-columns: repeat(3, 1fr); gap: 12px;">
+        <figure class="shot" style="height: 100%;">
+          <img src="assets/s14/image69.jpeg" alt="RED mention — Maison Muguet x Tom Wood earring" class="shot-img" style="min-height: 0; flex: 1;" />
+          <figcaption>
+            <div class="cap-label">Creator mention · Maison Muguet</div>
+          </figcaption>
+        </figure>
+        <figure class="shot" style="height: 100%;">
+          <img src="assets/s14/image70.png" alt="RED mention — brand share post featuring Tom Wood rings" class="shot-img" style="min-height: 0; flex: 1;" />
+          <figcaption>
+            <div class="metric">25</div>
+            <div class="cap-label">Likes · Brand share</div>
+          </figcaption>
+        </figure>
+        <figure class="shot" style="height: 100%;">
+          <img src="assets/s14/image71.jpeg" alt="RED mention — customer jewellery collection post" class="shot-img" style="min-height: 0; flex: 1;" />
+          <figcaption>
+            <div class="metric">1,163</div>
+            <div class="cap-label">Likes · Top customer post</div>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 03-3 — CONSUMER QUESTIONS (orig 15)                    -->
+<!-- Tonal bg. Three large quote cards; proof strip below.        -->
+<!-- ============================================================ -->
+<section class="slide tonal">
+  <div class="slide-meta">
+    <span><span class="num">03·B</span> · Current assessment</span>
+    <span>Consumer questions</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[44px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance max-w-5xl">
+      "How can I buy Tom Wood?" is the question Chinese consumers ask most.
+    </h2>
+    <p class="text-[19px] text-text-secondary mb-stack-lg max-w-4xl">
+      Across RED posts and comment sections, three purchase-intent questions surface repeatedly. They signal strong demand with no clear path to conversion.
+    </p>
+    <div class="grid grid-cols-3 gap-stack-md" style="margin-top: auto; margin-bottom: auto;">
+      <div class="stat-card flex flex-col" style="border-top: 4px solid #003cc1; padding: 32px 32px 26px;">
+        <div class="leading-none mb-stack-md" style="font-family: Georgia, 'Times New Roman', serif; font-size: 100px; color: #b7c4ff; height: 50px;">&ldquo;</div>
+        <p class="text-[28px] font-semibold italic leading-snug">How can I buy Tom Wood products in mainland China?</p>
+        <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata mt-auto pt-stack-lg border-t border-border-light">Question 01 · Purchase access</div>
+      </div>
+      <div class="stat-card flex flex-col" style="border-top: 4px solid #003cc1; padding: 32px 32px 26px;">
+        <div class="leading-none mb-stack-md" style="font-family: Georgia, 'Times New Roman', serif; font-size: 100px; color: #b7c4ff; height: 50px;">&ldquo;</div>
+        <p class="text-[28px] font-semibold italic leading-snug">Can you share the e-commerce link?</p>
+        <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata mt-auto pt-stack-lg border-t border-border-light">Question 02 · Direct purchase path</div>
+      </div>
+      <div class="stat-card flex flex-col" style="border-top: 4px solid #003cc1; padding: 32px 32px 26px;">
+        <div class="leading-none mb-stack-md" style="font-family: Georgia, 'Times New Roman', serif; font-size: 100px; color: #b7c4ff; height: 50px;">&ldquo;</div>
+        <p class="text-[28px] font-semibold italic leading-snug">How much does a Tom Wood product cost?</p>
+        <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata mt-auto pt-stack-lg border-t border-border-light">Question 03 · Pricing clarity</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 03-4 — PROBLEM AND SOLUTION (orig 16)                  -->
+<!-- White bg. TEMPLATE 03 pattern exactly.                       -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">03·C</span> · Current assessment</span>
+    <span>Problem and solution</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[50px] leading-[1.1] tracking-tighter font-bold mb-stack-md balance max-w-5xl">
+      Tom Wood needs an official presence to engage Chinese customers.
+    </h2>
+    <p class="text-[22px] text-text-secondary max-w-4xl mb-stack-lg">
+      The demand is already there: 300+ organic mentions and clear purchase intent in the comments. Three structural gaps prevent the brand from capturing it.
+    </p>
+    <div class="grid grid-cols-3 gap-stack-md">
+      <div class="stat-card">
+        <span class="pill red mb-stack-sm">Gap 01</span>
+        <h3 class="text-[22px] font-bold leading-tight mb-stack-sm">No verified account</h3>
+        <p class="text-[17px] text-text-secondary mb-stack-md">Tom Wood's RED official account is not yet verified, limiting trust and reach with Chinese consumers.</p>
+        <div class="border-t border-border-light pt-stack-sm">
+          <span class="font-[Geist_Mono] text-[12px] tracking-widest uppercase text-primary">Fix</span>
+          <p class="text-[18px] font-bold mt-1">Create verified RED and WeChat official accounts using the foreign business license.</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <span class="pill red mb-stack-sm">Gap 02</span>
+        <h3 class="text-[22px] font-bold leading-tight mb-stack-sm">No brand channel</h3>
+        <p class="text-[17px] text-text-secondary mb-stack-md">No official WeChat channel exists to deliver the right brand message and build an owned audience.</p>
+        <div class="border-t border-border-light pt-stack-sm">
+          <span class="font-[Geist_Mono] text-[12px] tracking-widest uppercase text-primary">Fix</span>
+          <p class="text-[18px] font-bold mt-1">Define a structured marketing strategy to promote the brand and engage customers consistently.</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <span class="pill red mb-stack-sm">Gap 03</span>
+        <h3 class="text-[22px] font-bold leading-tight mb-stack-sm">Low engagement</h3>
+        <p class="text-[17px] text-text-secondary mb-stack-md">The brand is not yet actively engaging with Chinese customers who ask about products and pricing.</p>
+        <div class="border-t border-border-light pt-stack-sm">
+          <span class="font-[Geist_Mono] text-[12px] tracking-widest uppercase text-primary">Fix</span>
+          <p class="text-[18px] font-bold mt-1">Run quality campaigns to build awareness, grow engagement, and generate sales.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 03-5 — PRIORITIES (orig 17)                            -->
+<!-- Tonal bg. has-rail with brand portrait on right.             -->
+<!-- ============================================================ -->
+<section class="slide tonal has-rail">
+  <div class="rail">
+    <img src="assets/s17/image85.jpeg" alt="Tom Wood brand portrait" class="rail-img" />
+  </div>
+  <div class="slide-meta">
+    <span><span class="num">03·D</span> · Current assessment</span>
+    <span>Priorities</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[46px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance">
+      Our priorities for Tom Wood.
+    </h2>
+    <ul class="step-list mb-stack-lg">
+      <li>
+        <span class="n">→</span>
+        <div>
+          <h4>Heightened focus on hero products and their unique selling points</h4>
+        </div>
+      </li>
+      <li>
+        <span class="n">→</span>
+        <div>
+          <h4>Foster authentic discussion and engagement</h4>
+        </div>
+      </li>
+      <li>
+        <span class="n">→</span>
+        <div>
+          <h4>Strengthen social operations and creator campaigns</h4>
+        </div>
+      </li>
+      <li>
+        <span class="n">→</span>
+        <div>
+          <h4>Adapt locally to RED, the key channel for seeding and traffic</h4>
+        </div>
+      </li>
+    </ul>
+    <div class="grid grid-cols-2 gap-stack-md">
+      <div class="stat-card">
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-primary mb-stack-sm">Short term</div>
+        <p class="text-[18px] font-semibold leading-snug">Increase high-quality, brand-relevant content and exposure.</p>
+      </div>
+      <div class="stat-card">
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-primary mb-stack-sm">Long term</div>
+        <p class="text-[18px] font-semibold leading-snug">Drive retargeting and sales conversion through ads and campaigns.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION FRAGMENT: 04_social ===== -->
+<!-- ============================================================ -->
+<!-- SLIDE 1 — SECTION SEPARATOR (Social operation)               -->
+<!-- ============================================================ -->
+<section class="slide dark">
+  <div class="hanzi-bg" aria-hidden="true" style="right: -10%; top: -10%; font-size: 800px; color: #b7c4ff; opacity: 0.07;">营</div>
+  <div class="slide-meta">
+    <span><span class="num">SEC</span> · Section divider</span>
+    <span>Section 04 of 07</span>
+  </div>
+  <div class="slide-inner justify-center">
+    <div class="accent-rule"></div>
+    <span class="font-[Geist_Mono] text-[16px] tracking-[0.2em] uppercase text-primary-fixed-dim mb-stack-md inline-block">Section 04</span>
+    <div class="flex items-end gap-stack-lg flex-wrap">
+      <div class="sep-num">04</div>
+      <div class="min-w-[300px]">
+        <h2 class="text-[76px] leading-[0.95] tracking-tighter font-extrabold mb-stack-md balance">
+          Social operation.
+        </h2>
+        <p class="text-[22px] text-outline-variant max-w-2xl">
+          Create localized content and boost engagement.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 2 — CONTENT PROCESS (orig 19, Template 04)             -->
+<!-- ============================================================ -->
+<section class="slide tonal has-rail">
+  <div class="rail">
+    <img src="assets/s17/image85.jpeg" alt="Tom Wood editorial — model wearing beaded necklace" class="rail-img" />
+    <div class="rail-caption">
+      <span class="case-tag">Case · Marimekko</span>
+      <h4>A controlled brand-moment campaign reached 2.6M impressions.</h4>
+      <div class="case-stats">
+        <div><div class="v">2.6M</div><div class="l">Impressions</div></div>
+        <div><div class="v">13K</div><div class="l">Engagement</div></div>
+        <div><div class="v">+3.2K</div><div class="l">New followers</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="slide-meta">
+    <span><span class="num">04·A</span> · Marketing strategy</span>
+    <span>Content process</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[40px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance">
+      Our content process runs in four steps.
+    </h2>
+    <p class="text-[19px] text-text-secondary mb-stack-md">
+      Each handshake with the global team is calendar-driven, not ad-hoc.
+    </p>
+    <div class="grid grid-cols-2 gap-stack-md">
+      <div class="stat-card border-t-4 !border-t-primary">
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-primary mb-stack-sm">Step 01</div>
+        <h4 class="font-bold text-[19px] mb-stack-sm">Planning</h4>
+        <p class="text-[15px] text-text-secondary">Content plan confirmed 1–2 weeks ahead with the global team, based on the social calendar, promo events, and brand moments.</p>
+      </div>
+      <div class="stat-card border-t-4 !border-t-primary">
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-primary mb-stack-sm">Step 02</div>
+        <h4 class="font-bold text-[19px] mb-stack-sm">Content generation</h4>
+        <p class="text-[15px] text-text-secondary">Copywriting and localization, plus design-template suggestions for cohesive visuals across the account.</p>
+      </div>
+      <div class="stat-card border-t-4 !border-t-primary">
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-primary mb-stack-sm">Step 03</div>
+        <h4 class="font-bold text-[19px] mb-stack-sm">Daily operation</h4>
+        <p class="text-[15px] text-text-secondary">Publish per plan, run engagement, use paid media to boost impressions and performance on the strongest posts.</p>
+      </div>
+      <div class="stat-card border-t-4 !border-t-primary">
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-primary mb-stack-sm">Step 04</div>
+        <h4 class="font-bold text-[19px] mb-stack-sm">Improvement</h4>
+        <p class="text-[15px] text-text-secondary">Monthly performance report. Global-team feedback feeds directly into the following month's plan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 3 — THREE TACTICS (orig 20)                            -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">04·B</span> · Marketing strategy</span>
+    <span>Content tactics</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[50px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance max-w-5xl">
+      Three tactics drive Tom Wood's content.
+    </h2>
+    <p class="text-[22px] text-text-secondary max-w-4xl mb-stack-lg">
+      Each tactic reinforces the next: a stronger editorial mix gives the visual system something to show, and a unified visual system makes engagement campaigns land.
+    </p>
+    <div class="grid grid-cols-3 gap-stack-md">
+      <div class="stat-card border-t-4 !border-t-primary">
+        <div class="font-[Geist_Mono] text-[32px] font-bold tracking-tight text-primary-fixed-dim mb-stack-sm" style="color: #c3c5d8;">01</div>
+        <h4 class="font-bold text-[22px] mb-stack-sm leading-tight">Improve editorial strategy</h4>
+        <p class="text-[16px] text-text-secondary">Build a stronger content mix that balances product education, branding, and creator exposure so every post serves a clear objective.</p>
+      </div>
+      <div class="stat-card border-t-4 !border-t-primary">
+        <div class="font-[Geist_Mono] text-[32px] font-bold tracking-tight text-primary-fixed-dim mb-stack-sm" style="color: #c3c5d8;">02</div>
+        <h4 class="font-bold text-[22px] mb-stack-sm leading-tight">Create a cohesive visual design</h4>
+        <p class="text-[16px] text-text-secondary">Develop and refine design templates across all content types so the account reads as a unified, premium brand at a glance.</p>
+      </div>
+      <div class="stat-card border-t-4 !border-t-primary">
+        <div class="font-[Geist_Mono] text-[32px] font-bold tracking-tight text-primary-fixed-dim mb-stack-sm" style="color: #c3c5d8;">03</div>
+        <h4 class="font-bold text-[22px] mb-stack-sm leading-tight">Use engagement campaigns</h4>
+        <p class="text-[16px] text-text-secondary">Launch online giveaways and interactive moments during key calendar dates to spark social buzz and grow the follower base.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 4 — EDITORIAL MIX (orig 21)                            -->
+<!-- ============================================================ -->
+<section class="slide tonal">
+  <div class="slide-meta">
+    <span><span class="num">04·C</span> · Marketing strategy</span>
+    <span>Editorial mix</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[44px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance max-w-5xl">
+      A balanced content mix builds awareness while maximizing engagement.
+    </h2>
+
+    <!-- Stacked bar -->
+    <div class="mb-stack-md" style="margin-bottom: 12px; margin-top: auto;">
+      <div class="flex w-full" style="height: 40px;">
+        <div style="width: 35%; background: #003cc1;" class="flex items-center justify-center">
+          <span class="font-[Geist_Mono] text-[14px] font-bold text-white tracking-wide">35%</span>
+        </div>
+        <div style="width: 35%; background: #0A0A0A;" class="flex items-center justify-center">
+          <span class="font-[Geist_Mono] text-[14px] font-bold text-white tracking-wide">35%</span>
+        </div>
+        <div style="width: 20%; background: #1652f0;" class="flex items-center justify-center">
+          <span class="font-[Geist_Mono] text-[14px] font-bold text-white tracking-wide">20%</span>
+        </div>
+        <div style="width: 10%; background: #c3c5d8;" class="flex items-center justify-center">
+          <span class="font-[Geist_Mono] text-[12px] font-bold text-on-surface tracking-wide">10%</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Four cards -->
+    <div class="grid grid-cols-4 gap-stack-md" style="margin-bottom: auto;">
+      <div class="stat-card border-t-4" style="border-top-color: #003cc1;">
+        <div class="text-[40px] font-extrabold tracking-tighter leading-none text-primary mb-stack-sm">35%</div>
+        <h4 class="font-bold text-[17px] mb-stack-sm">Product education</h4>
+        <p class="text-[14px] text-text-secondary">Help customers make purchasing decisions. New launches, trend-setting OOTDs, styling combinations.</p>
+      </div>
+      <div class="stat-card border-t-4" style="border-top-color: #0A0A0A;">
+        <div class="text-[40px] font-extrabold tracking-tighter leading-none mb-stack-sm" style="color: #0A0A0A;">35%</div>
+        <h4 class="font-bold text-[17px] mb-stack-sm">PR &amp; creator exposure</h4>
+        <p class="text-[14px] text-text-secondary">Drive direct traffic via creator reviews and discount activities. Leverage creator credibility to reach new audiences.</p>
+      </div>
+      <div class="stat-card border-t-4" style="border-top-color: #1652f0;">
+        <div class="text-[40px] font-extrabold tracking-tighter leading-none mb-stack-sm" style="color: #1652f0;">20%</div>
+        <h4 class="font-bold text-[17px] mb-stack-sm">Branding</h4>
+        <p class="text-[14px] text-text-secondary">Build authority and market recognition. Brand events, behind-the-scenes, re-edited heritage content.</p>
+      </div>
+      <div class="stat-card border-t-4" style="border-top-color: #c3c5d8;">
+        <div class="text-[40px] font-extrabold tracking-tighter leading-none mb-stack-sm" style="color: #747687;">10%</div>
+        <h4 class="font-bold text-[17px] mb-stack-sm">Community engagement</h4>
+        <p class="text-[14px] text-text-secondary">UGC activities to promote loyalty and word-of-mouth. Fan lucky draws and interactive campaigns.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 5 — VISUAL IDENTITY (orig 22, Template 12 showcase)    -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">04·D</span> · Marketing strategy</span>
+    <span>Visual identity</span>
+  </div>
+  <div class="slide-inner">
+    <div class="showcase">
+      <div class="showcase-text">
+        <div class="accent-rule"></div>
+        <span class="font-[Geist_Mono] text-[13px] tracking-[0.2em] uppercase text-primary block mb-stack-sm">Template system</span>
+        <h2 class="text-[34px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance">
+          Asset templates that elevate the account's visual identity.
+        </h2>
+        <p class="text-[17px] text-text-secondary">
+          We develop and refine templates aligned with each content column, ensuring the account reads as a unified, premium brand at every scroll.
+        </p>
+        <div class="mt-auto border-t border-border-light pt-stack-md">
+          <div class="text-[56px] font-extrabold tracking-tighter leading-none text-primary">2</div>
+          <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-stack-sm">Core template systems developed</div>
+        </div>
+      </div>
+      <div class="showcase-grid">
+        <figure class="shot">
+          <img src="assets/s22/image104.jpeg" alt="New arrivals content template — editorial portrait" class="shot-img" style="object-fit: contain;" />
+          <figcaption>
+            <div class="cap-label">New arrivals · striking visual impact</div>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/s22/image109.jpeg" alt="Product collection template — Missoma jewelry layout" class="shot-img" style="object-fit: contain;" />
+          <figcaption>
+            <div class="cap-label">Product collection · category and styling</div>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/s22/image108.jpeg" alt="Brand editorial content — Rouje phone screenshot post" class="shot-img" style="object-fit: contain;" />
+          <figcaption>
+            <div class="cap-label">Brand editorial · immersive in-app experience</div>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 6 — ENGAGEMENT CAMPAIGNS (orig 23)                     -->
+<!-- ============================================================ -->
+<section class="slide tonal">
+  <div class="slide-meta">
+    <span><span class="num">04·E</span> · Marketing strategy</span>
+    <span>Engagement campaigns</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[44px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance max-w-5xl">
+      Online giveaways and games during key moments spark buzz.
+    </h2>
+    <div class="grid grid-cols-2 gap-stack-md" style="margin-top: auto; margin-bottom: auto;">
+      <!-- Card 1: Missoma Valentine's Day -->
+      <div class="stat-card border-t-4 !border-t-primary" style="display: flex; flex-direction: row; align-items: stretch; padding: 0; overflow: hidden; height: 320px;">
+        <div style="flex: 0 0 52%; background: #f3f3f5; display: flex; align-items: center; justify-content: center; padding: 12px;">
+          <img src="assets/s23/image111.png" alt="Missoma Chinese Valentine's Day giveaway post" style="max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain;" />
+        </div>
+        <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 22px 26px;">
+          <div class="text-[40px] font-extrabold tracking-tighter leading-none text-primary mb-stack-sm">1K+</div>
+          <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata mb-stack-sm">Engagement</div>
+          <h4 class="font-bold text-[18px] mb-stack-sm">Chinese Valentine's Day Online Giveaway @Missoma</h4>
+          <p class="text-[15px] text-text-secondary">Tag your special someone and comment to win, timed to the peak gifting moment.</p>
+        </div>
+      </div>
+      <!-- Card 2: Marimekko CNY Draw-One-Line -->
+      <div class="stat-card border-t-4 !border-t-primary" style="display: flex; flex-direction: row; align-items: stretch; padding: 0; overflow: hidden; height: 320px;">
+        <div style="flex: 0 0 52%; background: #f3f3f5; display: flex; align-items: center; justify-content: center; padding: 12px;">
+          <img src="assets/s23/image110.png" alt="Marimekko CNY Draw-One-Line campaign post" style="max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain;" />
+        </div>
+        <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 22px 26px;">
+          <div class="text-[40px] font-extrabold tracking-tighter leading-none text-primary mb-stack-sm">200+</div>
+          <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata mb-stack-sm">Engagement</div>
+          <h4 class="font-bold text-[18px] mb-stack-sm">CNY 'Draw-One-Line' Campaign @MARIMEKKO</h4>
+          <p class="text-[15px] text-text-secondary">A drawing game on the CNY capsule collection that reinforces product memory through play.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION FRAGMENT: 05_influence ===== -->
+<!-- ============================================================ -->
+<!-- SLIDE 1 — SEPARATOR (Influence / Section 04)                  -->
+<!-- ============================================================ -->
+<section class="slide dark">
+  <div class="hanzi-bg" aria-hidden="true" style="right: -10%; top: -10%; font-size: 800px; color: #b7c4ff; opacity: 0.07;">红</div>
+  <div class="slide-meta">
+    <span><span class="num">SEC</span> · Section divider</span>
+    <span>Section 04 of 07</span>
+  </div>
+  <div class="slide-inner justify-center">
+    <div class="accent-rule"></div>
+    <span class="font-[Geist_Mono] text-[16px] tracking-[0.2em] uppercase text-primary-fixed-dim mb-stack-md inline-block">Section 04</span>
+    <div class="flex items-end gap-stack-lg flex-wrap">
+      <div class="sep-num">04</div>
+      <div class="min-w-[300px]">
+        <h2 class="text-[76px] leading-[0.95] tracking-tighter font-extrabold mb-stack-md balance">
+          Influence.
+        </h2>
+        <p class="text-[22px] text-outline-variant max-w-2xl">
+          Collaborate with creators to reach prospective customers.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 2 — CREATOR STRATEGY (orig 26)                          -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">04·F</span> · Marketing strategy</span>
+    <span>Creator strategy</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[46px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance max-w-5xl">
+      Creator influence is the second engine of the strategy.
+    </h2>
+    <p class="text-[21px] text-text-secondary max-w-4xl mb-stack-lg">
+      It mixes education, product showcase, creative campaigns, and social ads.
+    </p>
+    <div class="grid grid-cols-4 gap-stack-md" style="margin-top:auto; margin-bottom:auto; align-items:stretch;">
+      <div class="stat-card border-t-4 !border-t-primary">
+        <div class="text-[22px] font-bold leading-tight mb-2">Improve the brand's gifting strategy</div>
+        <p class="text-[16px] text-text-secondary mt-auto">Build a structured product-seeding programme to generate quality, authentic exposure at scale.</p>
+      </div>
+      <div class="stat-card border-t-4 !border-t-primary">
+        <div class="text-[22px] font-bold leading-tight mb-2">Use influence to educate followers about the brand</div>
+        <p class="text-[16px] text-text-secondary mt-auto">Let creators explain Tom Wood's craft and heritage in their own voice, the most credible channel for product education.</p>
+      </div>
+      <div class="stat-card border-t-4 !border-t-primary">
+        <div class="text-[22px] font-bold leading-tight mb-2">Elevate the brand with strong social campaigns</div>
+        <p class="text-[16px] text-text-secondary mt-auto">Tier campaigns around key collection moments and Chinese seasonal events to build brand prestige.</p>
+      </div>
+      <div class="stat-card border-t-4 !border-t-primary">
+        <div class="text-[22px] font-bold leading-tight mb-2">Boost performance via social ads</div>
+        <p class="text-[16px] text-text-secondary mt-auto">Amplify the strongest creator posts with paid media to extend reach and drive measurable conversion.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 3 — CREATOR FUNNEL (orig 27)                            -->
+<!-- ============================================================ -->
+<section class="slide tonal has-rail">
+  <div class="rail">
+    <img src="assets/s32/image150.jpeg" alt="WalktheChat social listening dashboard" class="rail-img" />
+    <div class="rail-caption">
+      <span class="case-tag">Case · PDPAOLA</span>
+      <h4>The same funnel built a No.1 Tmall global jewelry brand.</h4>
+      <div class="case-stats">
+        <div><div class="v">3.5M RMB</div><div class="l">Tmall sales</div></div>
+        <div><div class="v">No.1</div><div class="l">Global jewelry</div></div>
+        <div><div class="v">24K</div><div class="l">Monthly engagement</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="slide-meta">
+    <span><span class="num">04·G</span> · Marketing strategy</span>
+    <span>Creator funnel</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[38px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance">
+      Collaboration starts with gifting, then paid campaigns, then ads.
+    </h2>
+    <p class="text-[18px] text-text-secondary mb-stack-md">
+      Each step qualifies the next.
+    </p>
+    <ul class="step-list">
+      <li>
+        <span class="n">01</span>
+        <div><h4>Identify</h4><p>Find the right creators for the brand: brand fit, audience overlap, conversion track record.</p></div>
+      </li>
+      <li>
+        <span class="n">02</span>
+        <div><h4>Gift products</h4><p>Ship products to each creator. No payment at this stage.</p></div>
+      </li>
+      <li>
+        <span class="n">03</span>
+        <div><h4>Free exposure</h4><p>Receive authentic exposure and gather feedback. Track which creators move SKUs.</p></div>
+      </li>
+      <li>
+        <span class="n">04</span>
+        <div><h4>Paid campaigns</h4><p>Arrange paid work with creators who delivered strong results.</p></div>
+      </li>
+      <li>
+        <span class="n">05</span>
+        <div><h4>Encourage reposts</h4><p>Keep exposure going after campaigns. Build lasting creator relationships.</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 4 — SEEDING & PAID (orig 28)                            -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">04·H</span> · Marketing strategy</span>
+    <span>Seeding and paid</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[46px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance max-w-5xl">
+      We suggest a mix of seeding and paid campaigns.
+    </h2>
+    <p class="text-[20px] text-text-secondary max-w-4xl mb-stack-lg">
+      The two formats are complementary: seeding builds credibility at low cost; paid campaigns lock in guaranteed exposure and conversion.
+    </p>
+    <div class="grid grid-cols-2 gap-stack-md" style="margin-top:auto; margin-bottom:auto;">
+      <div class="stat-card border-t-4 !border-t-primary" style="display: flex; flex-direction: row; align-items: stretch; padding: 0; overflow: hidden; height: 372px;">
+        <div style="flex: 0 0 172px; overflow: hidden; background: #f3f3f5;">
+          <img src="assets/s28/image125.jpeg" alt="Chinese creator wearing layered necklaces on RED" style="width: 100%; height: 100%; object-fit: cover; object-position: center 22%;" />
+        </div>
+        <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 26px 30px;">
+          <div class="font-[Geist_Mono] text-[13px] uppercase tracking-widest text-primary mb-stack-sm">Seeding</div>
+          <h3 class="text-[26px] font-bold tracking-tight leading-tight mb-stack-md">Earn organic reach from top Chinese creators.</h3>
+          <ul class="space-y-2 text-[17px] text-text-secondary">
+            <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Leverage the reach of high-profile Chinese creators</li>
+            <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Improve brand value through authentic endorsement</li>
+            <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Boost same-style sales through creator influence</li>
+          </ul>
+        </div>
+      </div>
+      <div class="stat-card border-t-4 !border-t-primary" style="display: flex; flex-direction: row; align-items: stretch; padding: 0; overflow: hidden; height: 372px;">
+        <div style="flex: 0 0 172px; overflow: hidden; background: #f3f3f5;">
+          <img src="assets/s28/image127.jpeg" alt="Chinese creator featuring jewellery on RED" style="width: 100%; height: 100%; object-fit: cover; object-position: center 18%;" />
+        </div>
+        <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 26px 30px;">
+          <div class="font-[Geist_Mono] text-[13px] uppercase tracking-widest text-primary mb-stack-sm">Paid campaigns</div>
+          <h3 class="text-[26px] font-bold tracking-tight leading-tight mb-stack-md">Lock in guaranteed exposure and conversion.</h3>
+          <ul class="space-y-2 text-[17px] text-text-secondary">
+            <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Leverage top creators' credibility and fan loyalty</li>
+            <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Better short-term sales results</li>
+            <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Guaranteed exposure with detailed product explanation</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 5 — SEEDING CREATORS (orig 29) — VERBATIM SAMPLE 4     -->
+<!-- Meta number updated from 04·C to 04·I                        -->
+<!-- ============================================================ -->
+<section class="slide tonal">
+  <div class="slide-meta">
+    <span><span class="num">04·I</span> · Marketing strategy</span>
+    <span>Creator seeding</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[42px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance max-w-5xl">
+      Seed high-potential creators. Amplify the winners with reposts and ads.
+    </h2>
+    <p class="text-[20px] text-text-secondary max-w-4xl mb-stack-lg">
+      We gift product to small and mid-sized fashion creators to earn free, authentic exposure, then amplify the strongest posts through the brand and store accounts, supported by RED ads. No paid buy at this stage.
+    </p>
+    <div class="kol-grid" style="margin-top: auto;">
+      <figure class="kol-card">
+        <div class="frame"><img src="assets/s29/image128.jpeg" alt="Fashion creator content" /></div>
+        <div class="body">
+          <div class="handle">@艾力</div>
+          <div class="followers">33K+</div>
+          <div class="foll-label">Followers</div>
+          <div class="tag">Fashion creator · Model</div>
+        </div>
+      </figure>
+      <figure class="kol-card">
+        <div class="frame"><img src="assets/s29/image129.jpeg" alt="Fashion creator content" /></div>
+        <div class="body">
+          <div class="handle">@就是欧阳小枝</div>
+          <div class="followers">185K+</div>
+          <div class="foll-label">Followers</div>
+          <div class="tag">Fashion creator</div>
+        </div>
+      </figure>
+      <figure class="kol-card">
+        <div class="frame"><img src="assets/s29/image130.jpeg" alt="Fashion creator content" /></div>
+        <div class="body">
+          <div class="handle">@zozo.</div>
+          <div class="followers">54K+</div>
+          <div class="foll-label">Followers</div>
+          <div class="tag">Fashion creator · Lifestyle</div>
+        </div>
+      </figure>
+    </div>
+    <div class="grid grid-cols-3 gap-stack-md mt-stack-lg" style="margin-bottom: auto;">
+      <div class="flex gap-2 text-[16px] text-text-secondary"><span class="text-primary font-[Geist_Mono]">→</span>Increase visibility of hero products</div>
+      <div class="flex gap-2 text-[16px] text-text-secondary"><span class="text-primary font-[Geist_Mono]">→</span>Add sales touchpoints across feeds</div>
+      <div class="flex gap-2 text-[16px] text-text-secondary"><span class="text-primary font-[Geist_Mono]">→</span>Repost on brand account, boost with RED ads</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 6 — LIVESTREAM CREATORS (orig 30)                       -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">04·J</span> · Marketing strategy</span>
+    <span>Livestream creators</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[42px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance max-w-5xl">
+      For conversion, pair product videos with creator livestreams.
+    </h2>
+    <p class="text-[20px] text-text-secondary max-w-4xl mb-stack-lg">
+      High-engagement creators with loyal fanbases. Over 40% of interactions are saves, a strong signal of purchase intent.
+    </p>
+    <div class="kol-grid" style="margin-top: auto; margin-bottom: auto;">
+      <figure class="kol-card">
+        <div class="frame"><img src="assets/s30/image133.jpeg" alt="@Charlene fashion creator" /></div>
+        <div class="body">
+          <div class="handle">@Charlene</div>
+          <div class="followers">247K+</div>
+          <div class="foll-label">Followers</div>
+          <div class="tag">Fashion creator<br>Avg livestream: 7.1M RMB</div>
+        </div>
+      </figure>
+      <figure class="kol-card">
+        <div class="frame"><img src="assets/s30/image134.jpeg" alt="@当然是当 fashion creator" /></div>
+        <div class="body">
+          <div class="handle">@当然是当</div>
+          <div class="followers">653K+</div>
+          <div class="foll-label">Followers</div>
+          <div class="tag">Fashion creator<br>Avg livestream: 1.7M RMB</div>
+        </div>
+      </figure>
+      <figure class="kol-card">
+        <div class="frame"><img src="assets/s30/image135.jpeg" alt="@大妮是我呀 fashion creator" /></div>
+        <div class="body">
+          <div class="handle">@大妮是我呀</div>
+          <div class="followers">398K+</div>
+          <div class="foll-label">Followers</div>
+          <div class="tag">Fashion creator / TV host<br>Avg livestream: 1.9M RMB</div>
+        </div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 7 — HERO-PRODUCT WORKFLOW (orig 31)                     -->
+<!-- ============================================================ -->
+<section class="slide tonal">
+  <div class="slide-meta">
+    <span><span class="num">04·K</span> · Marketing strategy</span>
+    <span>Hero-product workflow</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[40px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance max-w-5xl">
+      We use social data to discover and create hero products.
+    </h2>
+    <p class="text-[18px] text-text-secondary max-w-4xl mb-stack-md">
+      A repeatable five-step workflow turns creator feedback into a concentrated marketing focus.
+    </p>
+    <div class="grid grid-cols-5 gap-2 mb-stack-md">
+      <div class="stat-card border-t-4 !border-t-primary" style="padding:14px;">
+        <div class="font-[Geist_Mono] text-[22px] font-bold text-primary mb-1">01</div>
+        <div class="font-bold text-[16px] leading-tight mb-1">Seeding &amp; gifting</div>
+        <p class="text-[14px] text-text-secondary">Collect creator feedback. Summarize the most commonly selected SKUs.</p>
+      </div>
+      <div class="stat-card border-t-4 !border-t-primary" style="padding:14px;">
+        <div class="font-[Geist_Mono] text-[22px] font-bold text-primary mb-1">02</div>
+        <div class="font-bold text-[16px] leading-tight mb-1">Paid campaigns</div>
+        <p class="text-[14px] text-text-secondary">Confirm 2 SKUs selling far above the rest. Hero product confirmed.</p>
+      </div>
+      <div class="stat-card border-t-4 !border-t-primary" style="padding:14px;">
+        <div class="font-[Geist_Mono] text-[22px] font-bold text-primary mb-1">03</div>
+        <div class="font-bold text-[16px] leading-tight mb-1">Boost with ads</div>
+        <p class="text-[14px] text-text-secondary">Amplify posts mentioning the 2 hero SKUs with social advertising.</p>
+      </div>
+      <div class="stat-card border-t-4 !border-t-primary" style="padding:14px;">
+        <div class="font-[Geist_Mono] text-[22px] font-bold text-primary mb-1">04</div>
+        <div class="font-bold text-[16px] leading-tight mb-1">Create hero product</div>
+        <p class="text-[14px] text-text-secondary">Set as "must-push". Align seeding, campaigns, ads, and e-commerce on the hero SKUs.</p>
+      </div>
+      <div class="stat-card border-t-4 !border-t-primary" style="padding:14px;">
+        <div class="font-[Geist_Mono] text-[22px] font-bold text-primary mb-1">05</div>
+        <div class="font-bold text-[16px] leading-tight mb-1">Repeat</div>
+        <p class="text-[14px] text-text-secondary">Repeat with new collections to continue discovering new hero products.</p>
+      </div>
+    </div>
+    <div class="grid grid-cols-4 gap-2">
+      <div class="stat-card" style="padding:14px;">
+        <div class="text-[42px] font-extrabold tracking-tighter leading-none text-primary">155.4%</div>
+        <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata mt-1">Units sold from 2 SKUs</div>
+      </div>
+      <div class="stat-card" style="padding:14px;">
+        <div class="text-[42px] font-extrabold tracking-tighter leading-none text-primary">76%</div>
+        <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata mt-1">Campaign ROI</div>
+      </div>
+      <div class="stat-card" style="padding:14px;">
+        <div class="text-[42px] font-extrabold tracking-tighter leading-none text-primary">$0.04</div>
+        <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata mt-1">CPC · 50% below industry avg</div>
+      </div>
+      <div class="stat-card" style="padding:14px;">
+        <div class="text-[42px] font-extrabold tracking-tighter leading-none text-primary">$1.32</div>
+        <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata mt-1">CPM · 58% below industry avg</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 8 — CREATOR NETWORK (orig 32)                           -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">04·L</span> · Marketing strategy</span>
+    <span>Creator network</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[44px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance max-w-5xl">
+      A powerful fashion creator network for in-depth collaboration.
+    </h2>
+    <div class="grid grid-cols-12 gap-stack-md" style="flex:1;">
+      <div class="col-span-8 flex flex-col gap-stack-md">
+        <div class="grid grid-cols-2 gap-stack-md">
+          <div class="stat-card border-t-4 !border-t-primary">
+            <div class="text-[68px] font-extrabold tracking-tighter leading-none text-primary">5,670+</div>
+            <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-stack-sm">Creators in the premium / high-fashion database</div>
+          </div>
+          <div class="stat-card border-t-4 !border-t-primary">
+            <div class="text-[68px] font-extrabold tracking-tighter leading-none text-primary">1,500+</div>
+            <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-stack-sm">Creators with a strong personal connection for deep collaboration</div>
+          </div>
+        </div>
+        <div class="stat-card flex-1">
+          <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-primary mb-stack-sm">Network capabilities</div>
+          <ul class="space-y-2 text-[17px] text-text-secondary">
+            <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Detailed creator profiles covering style, promotion value, and e-commerce conversion ability</li>
+            <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Scientific campaign monitoring beyond social metrics: mini-program visits, Tmall search traffic, add-to-cart</li>
+            <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Deep collaboration with the media-buy team to maximise campaign impact</li>
+            <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Customized optimization including extra sharing in creators' private groups</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-span-4 flex items-stretch">
+        <img src="assets/s32/image150.jpeg" alt="WalktheChat creator network dashboard" class="w-full object-cover border border-border-light" style="max-height:520px;" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 9 — SEEDING PROOF (orig 33)                             -->
+<!-- ============================================================ -->
+<section class="slide tonal">
+  <div class="slide-meta">
+    <span><span class="num">04·M</span> · Marketing strategy</span>
+    <span>Seeding proof</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[42px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance max-w-5xl">
+      On-brand seeding delivers an average exposure rate over 80%.
+    </h2>
+    <div class="grid grid-cols-2 gap-stack-md" style="margin-top: auto; margin-bottom: auto;">
+      <!-- Case 1 -->
+      <div class="stat-card" style="display: flex; flex-direction: row; align-items: stretch; padding: 0; overflow: hidden; height: 290px;">
+        <div style="flex: 0 0 40%; overflow: hidden; background: #f3f3f5;">
+          <img src="assets/s33/image152.png" alt="Ouyangnana x Urban Sophistication seeding post" style="width: 100%; height: 100%; object-fit: cover; object-position: center;" />
+        </div>
+        <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 22px 26px;">
+          <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-primary mb-2">Case · Seeding</div>
+          <div class="text-[22px] font-bold leading-tight mb-stack-md">Ouyangnana x Urban Sophistication</div>
+          <ul class="space-y-2 text-[16px] text-text-secondary">
+            <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>5K+ post engagements</li>
+            <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>16K WeChat store visits (+72% MoM)</li>
+            <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>50K+ RMB store sales</li>
+          </ul>
+        </div>
+      </div>
+      <!-- Case 2 -->
+      <div class="stat-card" style="display: flex; flex-direction: row; align-items: stretch; padding: 0; overflow: hidden; height: 290px;">
+        <div style="flex: 0 0 40%; overflow: hidden; background: #f3f3f5;">
+          <img src="assets/s33/image153.png" alt="Vitaly Design seeding project creator" style="width: 100%; height: 100%; object-fit: cover; object-position: center 20%;" />
+        </div>
+        <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 22px 26px;">
+          <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-primary mb-2">Case · Seeding project</div>
+          <div class="text-[22px] font-bold leading-tight mb-stack-md">Vitaly Design seeding project</div>
+          <ul class="space-y-2 text-[16px] text-text-secondary">
+            <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>130 exposures in 4 months (creators and showrooms)</li>
+            <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Exposure rate: 85%</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 10 — COMPETITOR MONITORING (orig 34)                    -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">04·N</span> · Marketing strategy</span>
+    <span>Competitor monitoring</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[42px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance max-w-5xl">
+      We closely monitor competitors' creator performance and Tmall conversion.
+    </h2>
+    <div class="grid grid-cols-4 gap-stack-md mb-stack-md">
+      <div class="flex gap-2 text-[18px] text-text-secondary leading-snug"><span class="text-primary font-[Geist_Mono]">→</span>Monitor the best-converting creator campaigns</div>
+      <div class="flex gap-2 text-[18px] text-text-secondary leading-snug"><span class="text-primary font-[Geist_Mono]">→</span>Optimize creator recommendations to the brand's own fashion style</div>
+      <div class="flex gap-2 text-[18px] text-text-secondary leading-snug"><span class="text-primary font-[Geist_Mono]">→</span>Customize campaign briefs with creative ideas</div>
+      <div class="flex gap-2 text-[18px] text-text-secondary leading-snug"><span class="text-primary font-[Geist_Mono]">→</span>Define keywords to impact sales conversion</div>
+    </div>
+    <div class="grid grid-cols-2 gap-stack-md" style="margin: auto; max-width: 1240px; width: 100%;">
+      <figure class="flex flex-col gap-2">
+        <img src="assets/s34/image154.png" alt="Competitor RED livestream review for jewelry clients" class="w-full border border-border-light" style="height: auto; display: block;" />
+        <figcaption class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata">Competitor RED livestream review · jewelry</figcaption>
+      </figure>
+      <figure class="flex flex-col gap-2">
+        <img src="assets/s34/image155.png" alt="Longchamp Live Green RED campaign" class="w-full border border-border-light" style="height: auto; display: block;" />
+        <figcaption class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata">Longchamp Live Green RED campaign · apparel &amp; beauty</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 11 — INVESTMENT PYRAMID (orig 35)                       -->
+<!-- ============================================================ -->
+<section class="slide tonal">
+  <div class="slide-meta">
+    <span><span class="num">04·O</span> · Marketing strategy</span>
+    <span>Investment pyramid</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[40px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance max-w-5xl">
+      A clear investment pyramid lifts awareness and content quality.
+    </h2>
+    <p class="text-[18px] text-text-secondary max-w-4xl mb-stack-md">
+      Four tiers, each with a distinct role. Investment and prestige increase toward the top.
+    </p>
+    <div class="flex flex-col items-center gap-2" style="flex:1; justify-content:center;">
+      <!-- Tier 1 — narrowest, top -->
+      <div style="width:30%; background:#003cc1; color:#fff; padding:14px 20px; display:flex; justify-content:space-between; align-items:center; gap:16px;">
+        <div>
+          <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest" style="color:#b7c4ff;">Top tier · Editorial brand campaign</div>
+          <div class="font-bold text-[16px] leading-tight mt-1">Very professional in fashion and designer brands. Conveys brand value. Strong endorsement.</div>
+        </div>
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-right whitespace-nowrap" style="color:#dde1ff; flex:0 0 auto;">Video spot<br>or imagery post</div>
+      </div>
+      <!-- Tier 2 -->
+      <div style="width:52%; background:#1652f0; color:#fff; padding:14px 20px; display:flex; justify-content:space-between; align-items:center; gap:16px;">
+        <div>
+          <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest" style="color:#b7c4ff;">Branding creators</div>
+          <div class="font-bold text-[16px] leading-tight mt-1">Broader audience. Convincing on fashion styles. Loyal fanbase.</div>
+        </div>
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-right whitespace-nowrap" style="color:#dde1ff; flex:0 0 auto;">Video post with transcript<br>or imagery post</div>
+      </div>
+      <!-- Tier 3 -->
+      <div style="width:74%; background:#434656; color:#fff; padding:14px 20px; display:flex; justify-content:space-between; align-items:center; gap:16px;">
+        <div>
+          <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest" style="color:#c3c5d8;">Stable performers</div>
+          <div class="font-bold text-[16px] leading-tight mt-1">Explain product details well. Real impact on purchasing decisions. Higher chance of going viral.</div>
+        </div>
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-right whitespace-nowrap" style="color:#c3c5d8; flex:0 0 auto;">Imagery post</div>
+      </div>
+      <!-- Tier 4 — widest, base -->
+      <div style="width:96%; background:#c3c5d8; color:#1a1c1d; padding:14px 20px; display:flex; justify-content:space-between; align-items:center; gap:16px;">
+        <div>
+          <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata">Base tier · Growing creators</div>
+          <div class="font-bold text-[16px] leading-tight mt-1">Cost-efficient. Good content quality. Cooperative on product selection.</div>
+        </div>
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-right whitespace-nowrap text-text-metadata" style="flex:0 0 auto;">Imagery post</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION FRAGMENT: 06_ads_store ===== -->
+<!-- ============================================================ -->
+<!-- SLIDE 1 — SECTION SEPARATOR · Section 04 Advertising         -->
+<!-- ============================================================ -->
+<section class="slide dark">
+  <div class="hanzi-bg" aria-hidden="true" style="right: -8%; top: -12%; font-size: 800px; color: #b7c4ff; opacity: 0.07;">广</div>
+  <div class="slide-meta">
+    <span><span class="num">SEC</span> · Section divider</span>
+    <span>Section 04 of 07</span>
+  </div>
+  <div class="slide-inner justify-center">
+    <div class="accent-rule"></div>
+    <span class="font-[Geist_Mono] text-[16px] tracking-[0.2em] uppercase text-primary-fixed-dim mb-stack-md inline-block">Section 04</span>
+    <div class="flex items-end gap-stack-lg flex-wrap">
+      <div class="sep-num">04</div>
+      <div class="min-w-[300px]">
+        <h2 class="text-[76px] leading-[0.95] tracking-tighter font-extrabold mb-stack-md balance">
+          Advertising.
+        </h2>
+        <p class="text-[22px] text-outline-variant max-w-2xl">
+          Amplify your reach with paid media.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 2 — AD MANAGEMENT (orig 37)                            -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">04·P</span> · Marketing strategy</span>
+    <span>Ad management</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[44px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance max-w-5xl">
+      Our ad team optimizes premium-fashion advertising.
+    </h2>
+
+    <!-- 4-stage process row -->
+    <div class="grid grid-cols-4 gap-0 mb-stack-lg" style="border: 1px solid #E8E8EC;">
+      <div class="p-stack-md border-r border-border-light flex flex-col" style="border-right: 1px solid #E8E8EC;">
+        <div class="font-[Geist_Mono] text-[32px] font-bold text-primary leading-none mb-stack-sm">01</div>
+        <div class="font-bold text-[18px] mb-stack-sm">Launch RED ads</div>
+        <p class="text-[15px] text-text-secondary">Set up campaigns, define audiences, and activate paid placements from day one.</p>
+      </div>
+      <div class="p-stack-md border-r border-border-light flex flex-col" style="border-right: 1px solid #E8E8EC;">
+        <div class="font-[Geist_Mono] text-[32px] font-bold text-primary leading-none mb-stack-sm">02</div>
+        <div class="font-bold text-[18px] mb-stack-sm">Optimize ads</div>
+        <p class="text-[15px] text-text-secondary">A/B test creatives and targeting. Cut underperformers and scale what converts.</p>
+      </div>
+      <div class="p-stack-md border-r border-border-light flex flex-col" style="border-right: 1px solid #E8E8EC;">
+        <div class="font-[Geist_Mono] text-[32px] font-bold text-primary leading-none mb-stack-sm">03</div>
+        <div class="font-bold text-[18px] mb-stack-sm">Continuous optimization</div>
+        <p class="text-[15px] text-text-secondary">Ongoing bid, placement, and creative refinement tied to weekly engagement data.</p>
+      </div>
+      <div class="p-stack-md flex flex-col">
+        <div class="font-[Geist_Mono] text-[32px] font-bold text-primary leading-none mb-stack-sm">04</div>
+        <div class="font-bold text-[18px] mb-stack-sm">Campaign wrap-up</div>
+        <p class="text-[15px] text-text-secondary">Full performance debrief with learnings carried forward into the next cycle.</p>
+      </div>
+    </div>
+
+    <!-- Performance chart below the steps -->
+    <div class="flex gap-stack-md" style="min-height: 0; flex: 1;">
+      <div class="flex-1" style="min-height: 0; display: flex; align-items: center;">
+        <img src="assets/s37/image157.png" alt="Ad performance chart showing engagement over campaign cycle" style="width: 100%; height: auto; max-height: 100%; object-fit: contain; display: block;" />
+      </div>
+      <div class="flex flex-col justify-center" style="flex: 0 0 280px;">
+        <div class="bg-primary text-white p-stack-md">
+          <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-primary-fixed-dim mb-stack-sm">What this means</div>
+          <p class="text-[16px] leading-snug">Engagement climbs as each optimization cycle compounds. The curve reflects a real WalktheChat campaign. Engagements peak around day 10 then sustain as ads amplify organic content.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 3 — AD EFFICIENCY (orig 38)                            -->
+<!-- ============================================================ -->
+<section class="slide tonal">
+  <div class="slide-meta">
+    <span><span class="num">04·Q</span> · Marketing strategy</span>
+    <span>Ad efficiency</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <div class="flex items-start gap-stack-lg mb-stack-md">
+      <div class="flex-1">
+        <h2 class="text-[40px] leading-[1.05] tracking-tighter font-bold balance max-w-4xl">
+          On average, WalktheChat runs 100% more efficient ads than the industry.
+        </h2>
+      </div>
+      <div class="flex-none text-right" style="flex: 0 0 220px;">
+        <div class="text-[72px] font-extrabold tracking-tighter leading-none text-primary">+100%</div>
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-1">vs industry average</div>
+      </div>
+    </div>
+
+    <table class="data-table" style="margin-top: auto;">
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th>Industry CPC (RMB)</th>
+          <th>WTC CPC (RMB)</th>
+          <th>Industry CPE (RMB)</th>
+          <th>WTC CPE (RMB)</th>
+          <th class="text-primary">Efficiency</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Clothes</td>
+          <td>¥0.6</td>
+          <td>¥0.5</td>
+          <td>¥8</td>
+          <td>¥4</td>
+          <td class="text-primary font-semibold">+100%</td>
+        </tr>
+        <tr class="font-semibold">
+          <td>
+            Jewelry
+            <span class="pill ml-2" style="font-size: 10px; padding: 3px 8px;">Tom Wood category</span>
+          </td>
+          <td>¥0.7</td>
+          <td>¥0.6</td>
+          <td>¥10</td>
+          <td>¥5</td>
+          <td class="text-primary font-bold">+100%</td>
+        </tr>
+        <tr>
+          <td>Perfume</td>
+          <td>¥1.0</td>
+          <td>¥0.5</td>
+          <td>¥10</td>
+          <td>¥6</td>
+          <td class="text-primary font-semibold">+66%</td>
+        </tr>
+        <tr>
+          <td>Travel</td>
+          <td>¥1.22</td>
+          <td>¥0.9</td>
+          <td>¥10–40</td>
+          <td>¥8</td>
+          <td class="text-primary font-semibold">+217%</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="font-[Geist_Mono] text-[13px] text-text-metadata mt-stack-md" style="margin-bottom: auto;">CPC = cost per click. CPE = cost per engagement. Industry averages sourced from RED platform data.</p>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 4 — AUDIENCE TARGETING (orig 39)                       -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">04·R</span> · Marketing strategy</span>
+    <span>Audience targeting</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[44px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance max-w-5xl">
+      Two paid-media target audiences on RED.
+    </h2>
+
+    <div class="grid grid-cols-2 gap-stack-md" style="margin-top: auto; margin-bottom: auto;">
+
+      <!-- Persona 1: Niche Accessories -->
+      <div class="stat-card" style="display: flex; flex-direction: row; align-items: stretch; padding: 0; overflow: hidden; border-top: 4px solid #003cc1; height: 330px;">
+        <div style="flex: 0 0 248px; overflow: hidden; background: #f3f3f5;">
+          <img src="assets/s39/image165.jpeg" alt="Niche accessories audience" style="width: 100%; height: 100%; object-fit: cover; object-position: center;" />
+        </div>
+        <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 24px 28px;">
+          <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-primary mb-stack-sm">Paid media persona 01</div>
+          <div class="text-[26px] font-extrabold tracking-tight leading-tight">Niche accessories</div>
+          <div class="text-[48px] font-extrabold tracking-tighter leading-none text-primary mt-stack-sm">19.20M</div>
+          <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata mt-1 mb-stack-md">Audience on RED</div>
+          <p class="text-[16px] text-text-secondary mb-stack-md leading-snug">
+            Users in the jewelry and accessories category who searched "affordable luxury" and similar keywords at least once, or interacted at least twice, or read at least five times.
+          </p>
+          <div class="border-t border-border-light pt-stack-sm">
+            <span class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata">Common industry: </span>
+            <span class="font-[Geist_Mono] text-[12px] font-semibold text-primary">Jewelry &amp; Accessories</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Persona 2: Style Trendsetters -->
+      <div class="stat-card" style="display: flex; flex-direction: row; align-items: stretch; padding: 0; overflow: hidden; border-top: 4px solid #003cc1; height: 330px;">
+        <div style="flex: 0 0 248px; overflow: hidden; background: #f3f3f5;">
+          <img src="assets/s39/image167.jpeg" alt="Style trendsetters audience" style="width: 100%; height: 100%; object-fit: cover; object-position: center;" />
+        </div>
+        <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 24px 28px;">
+          <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-primary mb-stack-sm">Paid media persona 02</div>
+          <div class="text-[26px] font-extrabold tracking-tight leading-tight">Style trendsetters</div>
+          <div class="text-[48px] font-extrabold tracking-tighter leading-none text-primary mt-stack-sm">87.91M</div>
+          <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata mt-1 mb-stack-md">Audience on RED</div>
+          <p class="text-[16px] text-text-secondary mb-stack-md leading-snug">
+            Users with strong engagement around trend-driven fashion themes: dopamine dressing, denim, and athflow. A broad, high-intent audience that gravitates toward design-forward accessories.
+          </p>
+          <div class="border-t border-border-light pt-stack-sm">
+            <span class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata">Themes: </span>
+            <span class="font-[Geist_Mono] text-[12px] font-semibold text-primary">Dopamine dressing · Denim · Athflow</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 5 — SEPARATOR · Section 05 RED Store                   -->
+<!-- ============================================================ -->
+<section class="slide dark">
+  <div class="hanzi-bg" aria-hidden="true" style="right: -8%; top: -12%; font-size: 800px; color: #b7c4ff; opacity: 0.07;">店</div>
+  <div class="slide-meta">
+    <span><span class="num">SEC</span> · Section divider</span>
+    <span>Section 05 of 07</span>
+  </div>
+  <div class="slide-inner justify-center">
+    <div class="accent-rule"></div>
+    <span class="font-[Geist_Mono] text-[16px] tracking-[0.2em] uppercase text-primary-fixed-dim mb-stack-md inline-block">Section 05</span>
+    <div class="flex items-end gap-stack-lg flex-wrap">
+      <div class="sep-num">05</div>
+      <div class="min-w-[300px]">
+        <h2 class="text-[76px] leading-[0.95] tracking-tighter font-extrabold mb-stack-md balance">
+          RED Store.
+        </h2>
+        <p class="text-[22px] text-outline-variant max-w-2xl">
+          Open the Chinese "Instagram" as an in-app sales channel.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 6 — SELLING VIA RED STORE (orig 41)                    -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">05·A</span> · RED Store</span>
+    <span>Why a RED Store</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[42px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance">
+      Start selling directly inside RED.
+    </h2>
+
+    <div style="display: flex; gap: 40px; flex: 1; min-height: 0;">
+
+      <!-- Left 1/3: text -->
+      <div style="flex: 0 0 32%; display: flex; flex-direction: column; justify-content: center; min-height: 0;">
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-primary mb-stack-sm font-bold">Advantages</div>
+        <ul class="space-y-stack-sm mb-stack-lg">
+          <li class="flex gap-2 text-[17px]"><span class="text-primary font-[Geist_Mono] flex-none">→</span>Create an additional sales channel beyond your existing markets.</li>
+          <li class="flex gap-2 text-[17px]"><span class="text-primary font-[Geist_Mono] flex-none">→</span>Improve in-app conversion by letting users buy without leaving RED.</li>
+          <li class="flex gap-2 text-[17px]"><span class="text-primary font-[Geist_Mono] flex-none">→</span>Improve sales trackability when working with RED creators.</li>
+        </ul>
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-primary mb-stack-sm font-bold">Requirements</div>
+        <div class="border-t border-border-light">
+          <div class="flex items-baseline gap-stack-sm py-stack-sm border-b border-border-light">
+            <span class="text-[30px] font-extrabold tracking-tighter leading-none text-primary" style="flex: 0 0 auto;">3,500</span>
+            <span class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata">USD · Platform deposit</span>
+          </div>
+          <div class="flex items-baseline gap-stack-sm py-stack-sm border-b border-border-light">
+            <span class="text-[30px] font-extrabold tracking-tighter leading-none text-primary" style="flex: 0 0 auto;">5%</span>
+            <span class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata">Platform commission on sales</span>
+          </div>
+          <div class="flex items-baseline gap-stack-sm py-stack-sm">
+            <span class="text-[30px] font-extrabold tracking-tighter leading-none text-primary" style="flex: 0 0 auto;">0.7%</span>
+            <span class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata">Payment commission</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right 2/3: RED Store screenshots at native ratio -->
+      <div style="flex: 1; display: flex; gap: 24px; justify-content: center; align-items: center; min-height: 0;">
+        <img src="assets/s41/image169.jpeg" alt="RED Store product listing" style="width: 232px; height: 504px; object-fit: cover; display: block; border: 1px solid #E8E8EC;" />
+        <img src="assets/s41/image171.png" alt="RED Store brand feed" style="width: 232px; height: 504px; object-fit: cover; display: block; border: 1px solid #E8E8EC;" />
+        <img src="assets/s41/image170.png" alt="RED Store homepage" style="width: 232px; height: 504px; object-fit: cover; display: block; border: 1px solid #E8E8EC;" />
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 7 — LIVESTREAM COMMERCE (orig 42)                      -->
+<!-- ============================================================ -->
+<section class="slide tonal">
+  <div class="slide-meta">
+    <span><span class="num">05·B</span> · RED Store</span>
+    <span>Livestream commerce</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <div class="flex gap-stack-lg" style="flex: 1; min-height: 0;">
+
+      <!-- Left: text content (50%) -->
+      <div class="flex flex-col justify-center" style="flex: 1; min-width: 0;">
+        <div class="flex items-center gap-stack-md mb-stack-md">
+          <img src="assets/logos/thisisneverthat.png" alt="thisisneverthat" style="height: 26px; width: auto; object-fit: contain;" />
+          <span class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-primary" style="border-left: 1px solid #c3c5d8; padding-left: 12px;">RED livestream case study</span>
+        </div>
+        <h2 class="text-[38px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance">
+          Livestreaming consistently generates sales for RED stores.
+        </h2>
+
+        <!-- Hero revenue callout -->
+        <div class="mb-stack-md" style="border-left: 4px solid #003cc1; padding-left: 20px;">
+          <div class="text-[72px] font-extrabold tracking-tighter leading-none text-primary">$174,000</div>
+          <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-1">Sales revenue from one campaign cycle</div>
+        </div>
+
+        <!-- Supporting stats -->
+        <div class="grid grid-cols-3 gap-stack-sm mb-stack-md">
+          <div class="stat-card">
+            <div class="text-[30px] font-extrabold tracking-tighter leading-none text-primary">$30K</div>
+            <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata mt-stack-sm">Total paid promotion (4 collaborations)</div>
+          </div>
+          <div class="stat-card">
+            <div class="text-[30px] font-extrabold tracking-tighter leading-none text-primary">20%</div>
+            <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata mt-stack-sm">Livestream commission</div>
+          </div>
+          <div class="stat-card">
+            <div class="text-[30px] font-extrabold tracking-tighter leading-none text-primary">$85</div>
+            <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata mt-stack-sm">Average order value</div>
+          </div>
+        </div>
+
+        <p class="text-[16px] text-text-secondary">
+          1 paid video campaign plus 3 livestream campaigns. Plenty of organic content follows each livestream, with ongoing exposure and long-term creator relationships.
+        </p>
+      </div>
+
+      <!-- Right: livestream stills at native ratio (50%) -->
+      <div style="flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; align-items: center; min-height: 0;">
+        <img src="assets/s42/image176.jpeg" alt="Livestream creator on RED" style="width: 100%; height: auto; object-fit: contain; display: block; border: 1px solid #E8E8EC;" />
+        <img src="assets/s42/image177.jpeg" alt="Livestream creator on RED" style="width: 100%; height: auto; object-fit: contain; display: block; border: 1px solid #E8E8EC;" />
+        <img src="assets/s42/image178.jpeg" alt="Livestream creator showcasing product" style="width: 100%; height: auto; object-fit: contain; display: block; border: 1px solid #E8E8EC;" />
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION FRAGMENT: 07_quotation ===== -->
+<!-- ============================================================ -->
+<!-- SLIDE 1 — SECTION SEPARATOR (Service & quotation)           -->
+<!-- Section 06 separator, primary-bg for deck rhythm            -->
+<!-- ============================================================ -->
+<section class="slide primary-bg">
+  <div class="hanzi-bg" aria-hidden="true" style="right: -8%; top: -10%; font-size: 820px; color: #ffffff; opacity: 0.12;">价</div>
+  <div class="slide-meta">
+    <span><span class="num">SEC</span> · Section divider</span>
+    <span>Section 06 of 07</span>
+  </div>
+  <div class="slide-inner justify-center">
+    <div class="accent-rule"></div>
+    <span class="font-[Geist_Mono] text-[16px] tracking-[0.2em] uppercase text-primary-fixed-dim mb-stack-md inline-block">Section 06</span>
+    <div class="flex items-end gap-stack-lg flex-wrap">
+      <div class="sep-num">06</div>
+      <div class="min-w-[300px]">
+        <h2 class="text-[76px] leading-[0.95] tracking-tighter font-extrabold mb-stack-md balance">
+          Service &amp; quotation.
+        </h2>
+        <p class="text-[22px] text-primary-fixed-dim max-w-2xl">
+          What the year-one engagement covers, and what each part costs.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 2 — PART 1: OPERATION (sample slide, verbatim)        -->
+<!-- Original slide 44. Already built in deck.html sample 6.     -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">06·A</span> · Service quotation</span>
+    <span>Part 1 · Operation · fees in EUR</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[50px] leading-[1.1] tracking-tighter font-bold mb-stack-md balance max-w-5xl">
+      A retainer for daily operations, performance fees on what we spend for you.
+    </h2>
+    <p class="text-[22px] text-text-secondary max-w-4xl mb-stack-lg">
+      Social operation and seeding are fixed monthly retainers. Creator campaigns and paid media are charged as a service fee on the budget you approve, so our cost scales only when your investment does. All fees exclude 6% tax.
+    </p>
+    <div class="grid grid-cols-3 gap-stack-md">
+      <table class="data-table col-span-2">
+        <thead>
+          <tr><th>Service</th><th>Scope of work</th><th class="text-right">Fee</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="font-semibold">Social media operation</td>
+            <td>Dedicated account manager, 12 localised posts / month, community management on the brand account.</td>
+            <td class="text-right font-mono whitespace-nowrap">€ 2,800 / mo<span class="block text-text-metadata text-[13px]">€ 3,000 from month 7</span></td>
+          </tr>
+          <tr>
+            <td class="font-semibold">Seeding</td>
+            <td>Gifting to Chinese creators to generate quality mentions; monitor exposure and engage creators to maximise impact.</td>
+            <td class="text-right font-mono whitespace-nowrap">€ 1,500 / mo</td>
+          </tr>
+          <tr>
+            <td class="font-semibold">Creator campaigns</td>
+            <td>Campaign plan from your brief and budget, styling and content coordination, performance tracking and review.</td>
+            <td class="text-right font-mono whitespace-nowrap">20% service fee</td>
+          </tr>
+          <tr>
+            <td class="font-semibold">Paid media</td>
+            <td>Build and manage the paid execution plan, audience setting, and ongoing monitoring.</td>
+            <td class="text-right font-mono whitespace-nowrap">15% service fee</td>
+          </tr>
+          <tr class="!bg-primary !text-white">
+            <td class="font-bold text-white">Fixed monthly retainer</td>
+            <td class="text-white">Social operation + seeding, before campaign and media fees</td>
+            <td class="text-right font-mono font-bold text-white whitespace-nowrap">€ 4,300 / mo</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="bg-ink text-on-primary p-stack-md flex flex-col">
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-primary-fixed-dim mb-stack-sm">How the fees work</div>
+        <div class="space-y-stack-md flex-1">
+          <div>
+            <div class="text-[28px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">Fixed</div>
+            <div class="text-[14px] text-outline-variant mt-1">Operation &amp; seeding retainers cover the always-on work.</div>
+          </div>
+          <div>
+            <div class="text-[28px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">20% / 15%</div>
+            <div class="text-[14px] text-outline-variant mt-1">Service fee on creator-campaign and paid-media budgets you approve.</div>
+          </div>
+          <div class="border-t border-outline-variant pt-stack-sm">
+            <div class="text-[24px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">Store: Part 2</div>
+            <div class="text-[13px] text-outline-variant mt-1">Red Store set-up and operation are quoted on the next slide.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="text-[16px] text-text-metadata mt-stack-md font-[Geist_Mono]">Operation retainer steps from € 2,800 to € 3,000 / month after the first six months. 6% tax excluded.</p>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 3 — PART 2: RED STORE FEES (orig 45)                  -->
+<!-- Tonal background for rhythm (white → tonal)                 -->
+<!-- ============================================================ -->
+<section class="slide tonal">
+  <div class="slide-meta">
+    <span><span class="num">06·B</span> · Service quotation</span>
+    <span>Part 2 · Red Store · fees in EUR</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[46px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance max-w-5xl">
+      Part two: opening and running the Red Store.
+    </h2>
+    <p class="text-[20px] text-text-secondary max-w-4xl mb-stack-md">
+      A one-time set-up, a monthly operation retainer, and a platform commission on net sales.
+    </p>
+    <div class="grid grid-cols-3 gap-stack-md">
+      <table class="data-table col-span-2">
+        <thead>
+          <tr><th>Service</th><th>Scope of work</th><th class="text-right">Fee</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="font-semibold">Red Store creation</td>
+            <td>Store creation, account manager for technical support.</td>
+            <td class="text-right font-mono whitespace-nowrap">€ 606 (one-time)</td>
+          </tr>
+          <tr>
+            <td class="font-semibold">Technical fee <span class="font-normal text-text-metadata text-[14px]">(optional)</span></td>
+            <td>Cross-border payment, Shopify integration for stock and order sync.</td>
+            <td class="text-right font-mono whitespace-nowrap">€ 1,000 (one-time)</td>
+          </tr>
+          <tr>
+            <td class="font-semibold">Red Store operation</td>
+            <td>Pitch, schedule and coordinate 10+ livestreams / month with suitable creators. Manage campaign registration. 10 product updates. Customer service.</td>
+            <td class="text-right font-mono whitespace-nowrap">€ 1,500 / month</td>
+          </tr>
+          <tr>
+            <td class="font-semibold">Store design</td>
+            <td>Home page, 5 banners, 20 product pages, 3 custom pages (Our Story, FAQ, Contact).</td>
+            <td class="text-right font-mono whitespace-nowrap">€ 3,000 (one-time)</td>
+          </tr>
+          <tr>
+            <td class="font-semibold">Platform commission</td>
+            <td>Charged by RED on net sales.</td>
+            <td class="text-right font-mono whitespace-nowrap">6% on net sales</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="bg-ink text-on-primary p-stack-md flex flex-col">
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-primary-fixed-dim mb-stack-sm">One-time vs. recurring</div>
+        <div class="space-y-stack-md flex-1">
+          <div>
+            <div class="text-[28px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">€ 4,606</div>
+            <div class="text-[13px] text-outline-variant mt-1">One-time setup (store creation + design). Optional tech fee adds € 1,000.</div>
+          </div>
+          <div>
+            <div class="text-[28px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">€ 1,500 / mo</div>
+            <div class="text-[13px] text-outline-variant mt-1">Monthly store operation: livestream coordination, campaigns, customer service.</div>
+          </div>
+          <div class="border-t border-outline-variant pt-stack-sm">
+            <div class="text-[24px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">6%</div>
+            <div class="text-[13px] text-outline-variant mt-1">Platform commission on net sales, charged directly by RED.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="text-[16px] text-text-metadata mt-stack-md font-[Geist_Mono]">6% tax excluded.</p>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 4 — COST TIMELINE (orig 46)                           -->
+<!-- White background (template-09 tonal overridden per spec)    -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">06·C</span> · Service quotation</span>
+    <span>Cost timeline</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[48px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance max-w-5xl">
+      Costs ramp with capability through the year.
+    </h2>
+    <p class="text-[20px] text-text-secondary max-w-4xl mb-stack-md">
+      Setup first, then seeding and the Red Store, then creator and ad spend scale toward the mid-year and year-end peaks.
+    </p>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Phase</th>
+          <th>Months</th>
+          <th>What kicks in</th>
+          <th class="text-right">Monthly cost band</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="font-semibold">Setup</td>
+          <td class="font-[Geist_Mono]">Sep–Oct 2025</td>
+          <td>Red Store creation, official-account operation launches.</td>
+          <td class="text-right font-[Geist_Mono] whitespace-nowrap">~€ 3K–4K</td>
+        </tr>
+        <tr>
+          <td class="font-semibold">Ramp</td>
+          <td class="font-[Geist_Mono]">Nov 2025–Jan 2026</td>
+          <td>Seeding 15 creators / month, store operation, first campaigns and ads.</td>
+          <td class="text-right font-[Geist_Mono] whitespace-nowrap">~€ 6K–7K</td>
+        </tr>
+        <tr>
+          <td class="font-semibold">Scale</td>
+          <td class="font-[Geist_Mono]">Feb–May 2026</td>
+          <td>Creator-campaign budget and ads ramp up.</td>
+          <td class="text-right font-[Geist_Mono] whitespace-nowrap">~€ 10K–12K</td>
+        </tr>
+        <tr>
+          <td class="font-semibold">Peak</td>
+          <td class="font-[Geist_Mono]">Jun–Aug 2026</td>
+          <td>Full creator and ad investment around mid-year and year-end.</td>
+          <td class="text-right font-[Geist_Mono] whitespace-nowrap">~€ 14K–16K</td>
+        </tr>
+        <tr class="!bg-primary !text-white">
+          <td class="font-bold text-white">Total year 1 (incl. 6% tax)</td>
+          <td></td>
+          <td></td>
+          <td class="text-right font-[Geist_Mono] font-bold text-white whitespace-nowrap">€ 111,723</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="text-[16px] text-text-metadata mt-stack-md font-[Geist_Mono]">Valid until 1 September 2025. All figures in EUR.</p>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 5 — PERFORMANCE FORECAST (orig 46 metrics block)      -->
+<!-- Tonal background for rhythm                                  -->
+<!-- ============================================================ -->
+<section class="slide tonal">
+  <div class="slide-meta">
+    <span><span class="num">06·D</span> · Service quotation</span>
+    <span>Performance forecast</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[46px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance max-w-5xl">
+      Forecast year-one performance.
+    </h2>
+    <div class="grid grid-cols-3 gap-stack-md mb-stack-md">
+      <div class="stat-card">
+        <div class="text-[64px] font-extrabold tracking-tighter leading-none text-primary">2.8M</div>
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-stack-sm">Total impressions</div>
+      </div>
+      <div class="stat-card">
+        <div class="text-[64px] font-extrabold tracking-tighter leading-none text-primary">57K</div>
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-stack-sm">Total engagement</div>
+      </div>
+      <div class="stat-card">
+        <div class="text-[64px] font-extrabold tracking-tighter leading-none text-primary">3,064</div>
+        <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-stack-sm">New RED official-account followers</div>
+      </div>
+    </div>
+    <table class="data-table" style="max-width: 900px;">
+      <thead>
+        <tr>
+          <th>Metric</th>
+          <th class="text-right">Year-1 total</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>RED ads impressions</td>
+          <td class="text-right font-[Geist_Mono]">2,451,400</td>
+        </tr>
+        <tr>
+          <td>RED ads engagement</td>
+          <td class="text-right font-[Geist_Mono]">22,285</td>
+        </tr>
+        <tr>
+          <td>Creator campaign impressions</td>
+          <td class="text-right font-[Geist_Mono]">174,300</td>
+        </tr>
+        <tr>
+          <td>Total views from seeding</td>
+          <td class="text-right font-[Geist_Mono]">198,000</td>
+        </tr>
+        <tr>
+          <td>Total engagement from seeding</td>
+          <td class="text-right font-[Geist_Mono]">26,400</td>
+        </tr>
+        <tr>
+          <td>Seeding exposures</td>
+          <td class="text-right font-[Geist_Mono]">132</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 6 — ONBOARDING METHODOLOGY (orig 47)                  -->
+<!-- White background for rhythm                                  -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">06·E</span> · Service quotation</span>
+    <span>Onboarding</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[46px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance max-w-5xl">
+      A structured methodology to launch Tom Wood in China.
+    </h2>
+    <p class="text-[20px] text-text-secondary max-w-4xl mb-stack-md">
+      Six parallel workstreams run in the first ten weeks to align teams, assets, and operations before the first posts go live.
+    </p>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Description</th>
+          <th>Client team</th>
+          <th>Timeline</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="font-semibold">Customer-service FAQ</td>
+          <td>Collect FAQs to build the customer-service database.</td>
+          <td class="font-[Geist_Mono] text-[14px]">Customer service</td>
+          <td class="font-[Geist_Mono] text-[14px] whitespace-nowrap">Week 1–2</td>
+        </tr>
+        <tr>
+          <td class="font-semibold">Store design &amp; assets</td>
+          <td>Collect assets for store design and localization.</td>
+          <td class="font-[Geist_Mono] text-[14px]">Content, design</td>
+          <td class="font-[Geist_Mono] text-[14px] whitespace-nowrap">Week 1–3</td>
+        </tr>
+        <tr>
+          <td class="font-semibold">Editorial guidelines</td>
+          <td>Confirm the editorial plan with the client.</td>
+          <td class="font-[Geist_Mono] text-[14px]">Marketing, content, design</td>
+          <td class="font-[Geist_Mono] text-[14px] whitespace-nowrap">~Week 4</td>
+        </tr>
+        <tr>
+          <td class="font-semibold">Initial influence plan</td>
+          <td>Confirm the first creators for seeding and paid campaigns.</td>
+          <td class="font-[Geist_Mono] text-[14px]">Marketing</td>
+          <td class="font-[Geist_Mono] text-[14px] whitespace-nowrap">~Week 4–5</td>
+        </tr>
+        <tr>
+          <td class="font-semibold">Weekly reviews</td>
+          <td>Review performance weekly for the first six weeks.</td>
+          <td class="font-[Geist_Mono] text-[14px]">Marketing</td>
+          <td class="font-[Geist_Mono] text-[14px] whitespace-nowrap">From week 4–6</td>
+        </tr>
+        <tr>
+          <td class="font-semibold">Monthly reviews</td>
+          <td>Review full China performance each month.</td>
+          <td class="font-[Geist_Mono] text-[14px]">Marketing, management</td>
+          <td class="font-[Geist_Mono] text-[14px] whitespace-nowrap">From week 8–10</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===== SECTION FRAGMENT: 08_cases ===== -->
+<!-- ============================================================ -->
+<!-- SLIDE 1 — SECTION SEPARATOR (Case study) -->
+<!-- ============================================================ -->
+<section class="slide dark">
+  <div class="hanzi-bg" aria-hidden="true" style="right: -10%; top: -10%; font-size: 800px; color: #b7c4ff; opacity: 0.07;">例</div>
+  <div class="slide-meta">
+    <span><span class="num">SEC</span> · Section divider</span>
+    <span>Section 07 of 07</span>
+  </div>
+  <div class="slide-inner justify-center">
+    <div class="accent-rule"></div>
+    <span class="font-[Geist_Mono] text-[16px] tracking-[0.2em] uppercase text-primary-fixed-dim mb-stack-md inline-block">Section 07</span>
+    <div class="flex items-end gap-stack-lg flex-wrap">
+      <div class="sep-num">07</div>
+      <div class="min-w-[300px]">
+        <h2 class="text-[76px] leading-[0.95] tracking-tighter font-extrabold mb-stack-md balance">
+          Case studies.
+        </h2>
+        <p class="text-[22px] text-outline-variant max-w-2xl">
+          Comparable brands we have launched and scaled in China.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 2 — MISSOMA 618 (orig 49) — DATA-RICH, no weak image -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">07·A</span> · Case 01, Missoma</span>
+    <span>Search &amp; in-feed ads</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <div class="grid grid-cols-12 gap-stack-md">
+      <div class="col-span-7 flex flex-col">
+        <span class="pill mb-stack-sm">Jewelry · Paid media</span>
+        <h2 class="text-[38px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance">
+          Missoma 618: cost-effective in-feed ads drove 30K+ engagement.
+        </h2>
+        <p class="text-[18px] text-text-secondary mb-stack-md">
+          During the 618 shopping festival we broadened reach with efficient in-feed ads, accumulating over 30,000 engagements at a fraction of the industry cost benchmark.
+        </p>
+        <div class="grid grid-cols-3 gap-stack-sm flex-1">
+          <div class="stat-card">
+            <div class="text-[38px] font-extrabold tracking-tighter leading-none text-primary">2.15M</div>
+            <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata mt-stack-sm">Impressions</div>
+          </div>
+          <div class="stat-card">
+            <div class="text-[38px] font-extrabold tracking-tighter leading-none text-primary">167K</div>
+            <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata mt-stack-sm">Clicks</div>
+          </div>
+          <div class="stat-card">
+            <div class="text-[38px] font-extrabold tracking-tighter leading-none text-primary">7.79%</div>
+            <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata mt-stack-sm">CTR</div>
+          </div>
+          <div class="stat-card">
+            <div class="text-[38px] font-extrabold tracking-tighter leading-none text-primary">32,425</div>
+            <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata mt-stack-sm">Engagement</div>
+          </div>
+          <div class="stat-card">
+            <div class="text-[38px] font-extrabold tracking-tighter leading-none text-primary">129,787</div>
+            <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata mt-stack-sm">Cost (RMB)</div>
+          </div>
+          <div class="stat-card">
+            <div class="text-[38px] font-extrabold tracking-tighter leading-none text-primary">4.0 RMB</div>
+            <div class="font-[Geist_Mono] text-[11px] uppercase tracking-widest text-text-metadata mt-stack-sm">CPE</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-span-5">
+        <div class="bg-ink text-on-primary p-stack-md h-full flex flex-col">
+          <div class="font-[Geist_Mono] text-[13px] uppercase tracking-widest text-primary-fixed-dim mb-stack-md">Campaign highlights</div>
+          <div class="space-y-stack-md flex-1">
+            <div>
+              <div class="text-[52px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">+148%</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Ads efficiency vs industry</div>
+            </div>
+            <div>
+              <div class="text-[52px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">8</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Hot posts with 1K+ likes</div>
+            </div>
+            <div class="border-t border-outline-variant pt-stack-sm">
+              <div class="text-[18px] font-semibold text-white leading-snug">Industry CPE during 618 was 9.93 RMB. We delivered at 4.0 RMB.</div>
+            </div>
+          </div>
+          <div class="border-t border-outline-variant pt-stack-sm mt-stack-md">
+            <div class="font-[Geist_Mono] text-[11px] text-outline-variant">Engagement = likes + favorites + comments + forwards + followers.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 3 — JEWELRY SEARCH ADS (orig 50) -->
+<!-- ============================================================ -->
+<section class="slide tonal">
+  <div class="slide-meta">
+    <span><span class="num">07·B</span> · Case 02, Jewelry brand</span>
+    <span>Brand search ads</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <div class="grid grid-cols-12 gap-stack-md">
+      <div class="col-span-5 flex flex-col">
+        <span class="pill mb-stack-sm">Jewelry · Search ads</span>
+        <h2 class="text-[40px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance">
+          Brand search ads turned festival discovery into followers.
+        </h2>
+        <p class="text-[18px] text-text-secondary mb-stack-md">
+          We launched brand search ads during 2024 CNY and Valentine's Day, optimized the discovery journey, and added a lucky-draw campaign to convert interest into account follows.
+        </p>
+        <h3 class="text-[13px] font-bold mb-stack-sm uppercase tracking-wider text-primary">Services delivered</h3>
+        <ul class="space-y-1 text-[16px] text-text-secondary">
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Brand search ads on RED during CNY and Valentine's Day</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Optimized brand discovery journey</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Lucky-draw campaign to drive follower conversion</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Official account community management</li>
+        </ul>
+        <p class="font-[Geist_Mono] text-[12px] text-text-metadata mt-auto pt-stack-md">Data period: 2024/01 – 2024/02.</p>
+      </div>
+      <div class="col-span-3 flex items-stretch">
+        <img src="assets/s50/image197.png" alt="Missoma brand search ads on RED" class="w-full object-cover border border-border-light" style="max-height: 540px; object-position: center top;" />
+      </div>
+      <div class="col-span-4">
+        <div class="bg-ink text-on-primary p-stack-md h-full">
+          <div class="font-[Geist_Mono] text-[13px] uppercase tracking-widest text-primary-fixed-dim mb-stack-md">Results</div>
+          <div class="space-y-stack-md">
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">+190%</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">MoM new followers acquired</div>
+            </div>
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">+22.9%</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">New official-account followers</div>
+            </div>
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">+2,000</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Official-account comments</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 4 — AGATHA (orig 51) -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">07·C</span> · Case 03, Agatha</span>
+    <span>Anniversary campaign</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <div class="grid grid-cols-12 gap-stack-md">
+      <div class="col-span-5 flex flex-col">
+        <span class="pill mb-stack-sm">Jewelry · Brand campaign</span>
+        <h2 class="text-[40px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance">
+          A 50th-anniversary exhibition that upgraded the brand image.
+        </h2>
+        <p class="text-[18px] text-text-secondary mb-stack-md">
+          We planned and executed Agatha's 50th-anniversary exhibition, elevating the core consumer age group and spending power, integrating online and offline, and supporting a full-funnel strategy from exposure to conversion.
+        </p>
+        <h3 class="text-[13px] font-bold mb-stack-sm uppercase tracking-wider text-primary">Services delivered</h3>
+        <ul class="space-y-1 text-[16px] text-text-secondary">
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>50th-anniversary exhibition</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Integrated online and offline campaigns</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Full-funnel exposure-to-conversion strategy</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Creator activation and content production</li>
+        </ul>
+      </div>
+      <div class="col-span-3 flex items-stretch">
+        <img src="assets/s51/image200.jpeg" alt="Agatha 50th anniversary campaign" class="w-full object-cover border border-border-light" style="max-height: 540px;" />
+      </div>
+      <div class="col-span-4">
+        <div class="bg-ink text-on-primary p-stack-md h-full">
+          <div class="font-[Geist_Mono] text-[13px] uppercase tracking-widest text-primary-fixed-dim mb-stack-md">Results</div>
+          <div class="space-y-stack-md">
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">3,500</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">New fans in 1 month</div>
+            </div>
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">103%+</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Engagement growth vs last month</div>
+            </div>
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">60+</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Creator posts for campaign</div>
+            </div>
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">54K</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Campaign engagement</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 5 — PDPAOLA (orig 52) -->
+<!-- ============================================================ -->
+<section class="slide tonal">
+  <div class="slide-meta">
+    <span><span class="num">07·D</span> · Case 04, PDPAOLA</span>
+    <span>End-to-end solution</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <div class="grid grid-cols-12 gap-stack-md">
+      <div class="col-span-5 flex flex-col">
+        <span class="pill mb-stack-sm">Jewelry · Market entry</span>
+        <h2 class="text-[40px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance">
+          End-to-end China marketing and e-commerce.
+        </h2>
+        <p class="text-[18px] text-text-secondary mb-stack-md">
+          PDPAOLA entered China via a WeChat store in June 2020 and launched on Tmall in 2022, with monthly creator campaigns for awareness and sales, monthly creator UGC campaigns for quality content, and social ads for wider reach. Offline stores followed in Shanghai and Beijing.
+        </p>
+        <h3 class="text-[13px] font-bold mb-stack-sm uppercase tracking-wider text-primary">Services delivered</h3>
+        <ul class="space-y-1 text-[16px] text-text-secondary">
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>WeChat store entry (June 2020)</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Tmall launch (2022)</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Monthly creator campaigns and social ads</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Offline stores in Shanghai and Beijing</li>
+        </ul>
+      </div>
+      <div class="col-span-3 flex items-stretch">
+        <img src="assets/s52/image203.jpeg" alt="PDPAOLA China campaign" class="w-full object-cover border border-border-light" style="max-height: 540px;" />
+      </div>
+      <div class="col-span-4">
+        <div class="bg-ink text-on-primary p-stack-md h-full">
+          <div class="font-[Geist_Mono] text-[13px] uppercase tracking-widest text-primary-fixed-dim mb-stack-md">Results</div>
+          <div class="space-y-stack-md">
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">3.5M RMB</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Tmall sales (first 3 months)</div>
+            </div>
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">No.1</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Brand in Tmall global jewelry</div>
+            </div>
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">2M RMB</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Sales per livestream (first 6 months)</div>
+            </div>
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">24K</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Monthly creator engagement</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 6 — DATA-DRIVEN SOCIAL (orig 53) -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">07·E</span> · Case 05, Fashion brand</span>
+    <span>Data-driven social</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <div class="grid grid-cols-12 gap-stack-md">
+      <div class="col-span-5 flex flex-col">
+        <span class="pill mb-stack-sm">Fashion · Social operation</span>
+        <h2 class="text-[40px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance">
+          Data-driven social marketing, taken to the next level.
+        </h2>
+        <p class="text-[18px] text-text-secondary mb-stack-md">
+          The brand lacked visibility on the return from creator campaigns and wanted to accelerate growth. We rebuilt the strategy around scientific creator selection and tracking, emphasized the clothing line for higher margins, and ran a 10-year anniversary pop-up with 3K offline visitors and 13K RED engagements.
+        </p>
+        <h3 class="text-[13px] font-bold mb-stack-sm uppercase tracking-wider text-primary">Services delivered</h3>
+        <ul class="space-y-1 text-[16px] text-text-secondary">
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Full social content and campaign management</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Data-driven creator selection and tracking</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Margin-focused clothing strategy</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>10-year anniversary pop-up event</li>
+        </ul>
+      </div>
+      <div class="col-span-3 flex items-stretch">
+        <img src="assets/s53/image204.jpeg" alt="Data-driven social fashion brand campaign" class="w-full object-cover border border-border-light" style="max-height: 540px;" />
+      </div>
+      <div class="col-span-4">
+        <div class="bg-ink text-on-primary p-stack-md h-full">
+          <div class="font-[Geist_Mono] text-[13px] uppercase tracking-widest text-primary-fixed-dim mb-stack-md">Results</div>
+          <div class="space-y-stack-md">
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">140%</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Follower YoY growth</div>
+            </div>
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">200%</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Social engagement YoY growth</div>
+            </div>
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">152%</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">YoY sales growth in fashion</div>
+            </div>
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">140K</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">RED official-account engagement (2024)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 7 — MARIMEKKO (orig 54) -->
+<!-- ============================================================ -->
+<section class="slide tonal">
+  <div class="slide-meta">
+    <span><span class="num">07·F</span> · Case 06, Marimekko</span>
+    <span>Brand-moment campaign</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <div class="grid grid-cols-12 gap-stack-md">
+      <div class="col-span-5 flex flex-col">
+        <span class="pill mb-stack-sm">Lifestyle · Brand moment</span>
+        <h2 class="text-[40px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance">
+          An offline brand moment that reached 2.6M impressions.
+        </h2>
+        <p class="text-[18px] text-text-secondary mb-stack-md">
+          The Unikko 60-year iapm garden party ran across multiple platforms and generated 3,000+ new social followers. AI-generated content boosted impressions for the iconic Unikko print, exceeding all goal metrics.
+        </p>
+        <h3 class="text-[13px] font-bold mb-stack-sm uppercase tracking-wider text-primary">Services delivered</h3>
+        <ul class="space-y-1 text-[16px] text-text-secondary">
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Offline event production (iapm garden party)</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Multi-platform promotion</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>AI content for the Unikko print</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Social amplification and follower conversion</li>
+        </ul>
+      </div>
+      <div class="col-span-3 flex items-stretch">
+        <img src="assets/s54/image207.jpeg" alt="Marimekko Unikko 60th anniversary AI campaign" class="w-full object-cover border border-border-light" style="max-height: 540px;" />
+      </div>
+      <div class="col-span-4">
+        <div class="bg-ink text-on-primary p-stack-md h-full">
+          <div class="font-[Geist_Mono] text-[13px] uppercase tracking-widest text-primary-fixed-dim mb-stack-md">Results</div>
+          <div class="space-y-stack-md">
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">2,691,498</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Impressions (160% of goal)</div>
+            </div>
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">12,998</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Engagement (107% of goal)</div>
+            </div>
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">3,189</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">New followers (106% of goal)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 8 — ROUJE (orig 55) — copied verbatim, meta updated -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">07·G</span> · Case 07, Rouje</span>
+    <span>The closest French-label playbook</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <div class="grid grid-cols-12 gap-stack-md">
+      <div class="col-span-5 flex flex-col">
+        <span class="pill mb-stack-sm">Fashion · Market entry</span>
+        <h2 class="text-[40px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance">
+          Launching a booming niche French label in China.
+        </h2>
+        <p class="text-[18px] text-text-secondary mb-stack-md">
+          Rouje entered China with a WeChat store connected to their Magento store, then leaned on Tier-1 creator livestreaming on RED and WeChat. It beat every major competitor on growth rate and engagement, the same founder-led, aesthetic-driven pattern Tom Wood can follow.
+        </p>
+        <h3 class="text-[13px] font-bold mb-stack-sm uppercase tracking-wider text-primary">Services delivered</h3>
+        <ul class="space-y-1 text-[16px] text-text-secondary">
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>WeChat store connected to Magento</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Tier-1 creator livestreaming on RED &amp; WeChat</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Founder (Jeanne Damas) account activation</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Tmall &amp; Red store launches</li>
+        </ul>
+      </div>
+      <div class="col-span-3 flex items-stretch">
+        <img src="assets/s55/image208.jpeg" alt="Rouje brand content in China" class="w-full object-cover border border-border-light" style="max-height: 540px;" />
+      </div>
+      <div class="col-span-4">
+        <div class="bg-ink text-on-primary p-stack-md h-full">
+          <div class="font-[Geist_Mono] text-[13px] uppercase tracking-widest text-primary-fixed-dim mb-stack-md">Results</div>
+          <div class="space-y-stack-md">
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">102K</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Brand account followers</div>
+            </div>
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">128K</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Founder account followers</div>
+            </div>
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">300%</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Faster growth than competitors</div>
+            </div>
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">103K</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Single-campaign engagement</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 9 — AIGC SHOWCASE (orig 56/57) — copied verbatim -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">07·H</span> · Proof</span>
+    <span>AI content performance</span>
+  </div>
+  <div class="slide-inner">
+    <div class="showcase">
+      <div class="showcase-text">
+        <div class="accent-rule"></div>
+        <span class="font-[Geist_Mono] text-[13px] tracking-[0.2em] uppercase text-primary block mb-stack-sm">AIGC showcase</span>
+        <h2 class="text-[36px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance">
+          AI-made content, real campaign results.
+        </h2>
+        <p class="text-[18px] text-text-secondary">
+          We produce AI imagery and video tuned to Chinese trends. It cuts shoot cost and turnaround while lifting engagement. For Mackage, AI replaced a model shoot, dropped production cost by 82%, and shortened the cycle to nine days.
+        </p>
+        <div class="mt-auto border-t border-border-light pt-stack-md">
+          <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary">+2,300%</div>
+          <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-text-metadata mt-stack-sm">Engagement on the top viral AI post</div>
+        </div>
+      </div>
+      <div class="showcase-grid">
+        <figure class="shot">
+          <img src="assets/s57/image216.jpeg" alt="Mackage AIGC post on RED" class="shot-img" />
+          <figcaption>
+            <div class="metric">5.6%</div>
+            <div class="cap-label">CTR vs 4% industry · Mackage Altay</div>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/s56/image211.png" alt="Marimekko Unikko AI visual over Shanghai" class="shot-img" />
+          <figcaption>
+            <div class="metric">2.6M</div>
+            <div class="cap-label">Impressions · Marimekko Unikko</div>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/s56/image213.png" alt="Marimekko campaign content" class="shot-img" />
+          <figcaption>
+            <div class="metric">+160%</div>
+            <div class="cap-label">Of impression goal · Marimekko</div>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 10 — AI PRODUCTION (orig 58–61) -->
+<!-- ============================================================ -->
+<section class="slide tonal">
+  <div class="slide-meta">
+    <span><span class="num">07·I</span> · Case 09, AI production</span>
+    <span>Festive &amp; product campaigns</span>
+  </div>
+  <div class="slide-inner">
+    <div class="showcase">
+      <div class="showcase-text">
+        <div class="accent-rule"></div>
+        <span class="font-[Geist_Mono] text-[13px] tracking-[0.2em] uppercase text-primary block mb-stack-sm">AI production</span>
+        <h2 class="text-[36px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance">
+          AI production across festive and product campaigns.
+        </h2>
+        <p class="text-[18px] text-text-secondary">
+          From virtual product videos to festive brand refreshes, AI content meets product and brand needs fast. We extend the same AI production to lifestyle and product campaigns across categories.
+        </p>
+        <div class="mt-auto border-t border-border-light pt-stack-md space-y-stack-sm">
+          <div class="flex gap-2 text-[16px] text-text-secondary"><span class="text-primary font-[Geist_Mono]">→</span>Virtual product video for De'Longhi</div>
+          <div class="flex gap-2 text-[16px] text-text-secondary"><span class="text-primary font-[Geist_Mono]">→</span>Festive brand refresh for Le Creuset</div>
+          <div class="flex gap-2 text-[16px] text-text-secondary"><span class="text-primary font-[Geist_Mono]">→</span>AI product visuals for campaign assets</div>
+        </div>
+      </div>
+      <div class="showcase-grid">
+        <figure class="shot">
+          <img src="assets/s59/image219.jpeg" alt="Le Creuset AI product visual" class="shot-img" />
+          <figcaption>
+            <div class="metric" style="font-size: 18px;">Le Creuset</div>
+            <div class="cap-label">AI product visual · festive campaign</div>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/s60/image222.png" alt="Le Creuset CNY festive brand refresh" class="shot-img" />
+          <figcaption>
+            <div class="metric" style="font-size: 18px;">Le Creuset</div>
+            <div class="cap-label">Festive brand refresh · CNY</div>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/s61/image226.jpeg" alt="Le Creuset Halloween AI product visual" class="shot-img" />
+          <figcaption>
+            <div class="metric" style="font-size: 18px;">Le Creuset</div>
+            <div class="cap-label">AI product visual · seasonal AIGC</div>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SLIDE 11 — CONTACT US (orig 62) — verbatim from template 11 -->
+<!-- ============================================================ -->
+<section class="slide dark">
+  <div class="hanzi-bg" aria-hidden="true" style="right: -10%; bottom: -22%; font-size: 820px; color: #b7c4ff; opacity: 0.08;">谢</div>
+  <div class="slide-meta">
+    <span><span class="num">END</span> · Contact us</span>
+    <span>Thank you</span>
+  </div>
+  <div class="slide-inner justify-center">
+    <div class="accent-rule"></div>
+    <span class="font-[Geist_Mono] text-[16px] tracking-[0.2em] uppercase text-primary-fixed-dim mb-stack-md inline-block">Contact us</span>
+    <h2 class="text-[140px] leading-[0.85] tracking-tighter font-extrabold mb-stack-lg balance">
+      Contact us.
+    </h2>
+    <a href="mailto:info@walkthechat.com" class="font-[Geist_Mono] text-[64px] font-medium leading-none tracking-tight text-primary-fixed-dim hover:text-white transition-colors inline-block mb-stack-lg">
+      info@walkthechat.com
+    </a>
+    <div class="font-[Geist_Mono] text-[16px] tracking-[0.15em] uppercase text-outline-variant border-t border-ink-subtle pt-stack-md inline-block">
+      Paris · Shanghai · Hangzhou
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

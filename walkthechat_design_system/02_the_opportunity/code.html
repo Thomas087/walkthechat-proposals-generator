@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>WalktheChat — Opportunity slide template</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet" />
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "background": "#f9f9fb",
+          "surface": "#f9f9fb",
+          "surface-dim": "#d9dadc",
+          "surface-container-low": "#f3f3f5",
+          "surface-container": "#eeeef0",
+          "on-surface": "#1a1c1d",
+          "on-surface-variant": "#434656",
+          "outline": "#747687",
+          "outline-variant": "#c3c5d8",
+          "primary": "#003cc1",
+          "on-primary": "#ffffff",
+          "primary-container": "#1652f0",
+          "primary-fixed": "#dde1ff",
+          "primary-fixed-dim": "#b7c4ff",
+          "ink-subtle": "#1C1C1E",
+          "ink": "#0A0A0A",
+          "border-light": "#E8E8EC",
+          "text-secondary": "#4A4A4F",
+          "text-metadata": "#8E8E93"
+        },
+        borderRadius: { DEFAULT: "0px", none: "0px" },
+        spacing: {
+          "gutter-y": "40px",
+          "gutter-x": "56px",
+          "section-gap": "48px",
+          "stack-sm": "8px",
+          "stack-md": "16px",
+          "stack-lg": "28px",
+          "unit": "8px"
+        }
+      }
+    }
+  };
+</script>
+<style>
+  body {
+    font-family: "Geist", -apple-system, system-ui, sans-serif;
+    background: #d9dadc;
+    margin: 0;
+    padding: 24px 0;
+  }
+  .slide {
+    width: 100%;
+    max-width: 1600px;
+    aspect-ratio: 16 / 9;
+    margin: 24px auto;
+    padding: 36px 56px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #E8E8EC;
+    overflow: hidden;
+    background: #ffffff;
+  }
+  .slide.tonal { background: #f3f3f5; }
+  .hanzi-bg {
+    position: absolute;
+    font-family: "Noto Sans SC";
+    font-weight: 900;
+    line-height: 1;
+    pointer-events: none;
+    user-select: none;
+    z-index: 0;
+  }
+  .slide-inner {
+    position: relative; z-index: 2; flex: 1;
+    display: flex; flex-direction: column;
+    width: 100%; margin: 0 auto; min-height: 0;
+  }
+  .slide-meta {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    border-bottom: 2px solid #0A0A0A; padding-bottom: 14px; margin-bottom: 20px;
+    font-family: "Geist Mono"; font-size: 13px; letter-spacing: 0.05em; text-transform: uppercase;
+    font-weight: 600;
+  }
+  .slide-meta .num { color: #003cc1; }
+  .accent-rule { width: 48px; height: 3px; background: #003cc1; margin-bottom: 16px; }
+  .stat-card { background: #ffffff; border: 1px solid #E8E8EC; padding: 20px; display: flex; flex-direction: column; }
+  .balance { text-wrap: balance; }
+</style>
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- TEMPLATE 02 — OPPORTUNITY / DATA STAT GRID
+     Use for: market stats, platform data, audit data deep dive,
+     anywhere a headline claim is backed by 3 to 4 numerical cards.
+     Pattern: slide-meta strip, accent rule, hero h2, supporting
+     paragraph, then 3 or 4 stat cards. Drop the source line at the
+     bottom in Geist Mono. -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="hanzi-bg" aria-hidden="true" style="right: -6%; top: 0; font-size: 480px; color: #1a1c1d; opacity: 0.035;">机</div>
+  <div class="slide-meta">
+    <span><span class="num">02·A</span> · The opportunity</span>
+    <span>Platform stats</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[50px] leading-[1.1] tracking-tighter font-bold mb-stack-md balance max-w-4xl">
+      A single direct claim, in one sentence, that the four cards below back up.
+    </h2>
+    <p class="text-[22px] text-text-secondary max-w-3xl mb-stack-lg">
+      One supporting paragraph. Two sentences. Plain English. No metaphors, no em dashes, no jargon. State the source of the numbers if it is not in the footer.
+    </p>
+    <div class="grid grid-cols-4 gap-stack-md">
+      <div class="stat-card">
+        <div class="text-[80px] font-extrabold tracking-tighter leading-none text-primary">300M</div>
+        <div class="font-[Geist_Mono] text-[13px] uppercase tracking-widest text-text-metadata mt-stack-sm">Monthly active users</div>
+      </div>
+      <div class="stat-card">
+        <div class="text-[80px] font-extrabold tracking-tighter leading-none text-primary">70%</div>
+        <div class="font-[Geist_Mono] text-[13px] uppercase tracking-widest text-text-metadata mt-stack-sm">Female audience</div>
+      </div>
+      <div class="stat-card">
+        <div class="text-[80px] font-extrabold tracking-tighter leading-none text-primary">71%</div>
+        <div class="font-[Geist_Mono] text-[13px] uppercase tracking-widest text-text-metadata mt-stack-sm">Bachelor's degree or above</div>
+      </div>
+      <div class="stat-card">
+        <div class="text-[80px] font-extrabold tracking-tighter leading-none text-primary">+64%</div>
+        <div class="font-[Geist_Mono] text-[13px] uppercase tracking-widest text-text-metadata mt-stack-sm">Platform GMV growth 2024</div>
+      </div>
+    </div>
+    <p class="text-[16px] text-text-metadata mt-stack-md font-[Geist_Mono]">Source: platform internal database, third-party research, [year].</p>
+  </div>
+</section>
+
+</body>
+</html>

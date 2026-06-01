@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>WalktheChat — Meet our team slide template</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet" />
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "background": "#f9f9fb",
+          "surface": "#f9f9fb",
+          "surface-dim": "#d9dadc",
+          "surface-container-low": "#f3f3f5",
+          "on-surface": "#1a1c1d",
+          "outline-variant": "#c3c5d8",
+          "primary": "#003cc1",
+          "on-primary": "#ffffff",
+          "primary-fixed-dim": "#b7c4ff",
+          "ink-subtle": "#1C1C1E",
+          "ink": "#0A0A0A",
+          "border-light": "#E8E8EC",
+          "text-secondary": "#4A4A4F",
+          "text-metadata": "#8E8E93"
+        },
+        borderRadius: { DEFAULT: "0px", none: "0px" },
+        spacing: {
+          "gutter-y": "40px", "gutter-x": "56px", "section-gap": "48px",
+          "stack-sm": "8px", "stack-md": "16px", "stack-lg": "28px", "unit": "8px"
+        }
+      }
+    }
+  };
+</script>
+<style>
+  body {
+    font-family: "Geist", -apple-system, system-ui, sans-serif;
+    background: #d9dadc;
+    margin: 0;
+    padding: 24px 0;
+  }
+  .slide {
+    width: 100%; max-width: 1600px; aspect-ratio: 16 / 9;
+    margin: 24px auto; padding: 36px 56px;
+    position: relative; display: flex; flex-direction: column;
+    border: 1px solid #E8E8EC; overflow: hidden; background: #ffffff;
+  }
+  .slide-inner {
+    position: relative; z-index: 2; flex: 1;
+    display: flex; flex-direction: column;
+    width: 100%; margin: 0 auto; min-height: 0;
+  }
+  .slide-meta {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    border-bottom: 2px solid #0A0A0A; padding-bottom: 14px; margin-bottom: 20px;
+    font-family: "Geist Mono"; font-size: 13px; letter-spacing: 0.05em; text-transform: uppercase;
+    font-weight: 600;
+  }
+  .slide-meta .num { color: #003cc1; }
+  .accent-rule { width: 48px; height: 3px; background: #003cc1; }
+  .accent-rule.centered { margin-left: auto; margin-right: auto; }
+
+  /* Team card: a hard-square shape container around each headshot
+     with a thick primary-blue top rule, a 1px outline, and a small
+     primary-fixed-dim offset block behind for architectural depth. */
+  .team-card {
+    position: relative;
+    background: #ffffff;
+    border: 1px solid #E8E8EC;
+    border-top: 4px solid #003cc1;
+    padding: 14px 14px 16px;
+    text-align: center;
+    width: 100%;
+    max-width: 230px;
+    margin: 0 auto;
+  }
+  .team-card::before {
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: -10px;
+    bottom: -10px;
+    background: #dde1ff;
+    z-index: -1;
+    pointer-events: none;
+  }
+  .team-card .frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background: #f3f3f5;
+    border: 1px solid #E8E8EC;
+    overflow: hidden;
+  }
+  .team-card .headshot {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .team-card .role-eyebrow {
+    font-family: "Geist Mono";
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #003cc1;
+    margin-top: 12px;
+  }
+  .team-card .role-name {
+    font-family: "Geist";
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    line-height: 1;
+    margin-top: 4px;
+    color: #0A0A0A;
+  }
+
+  .team-block {
+    background: #ffffff;
+    border: 1px solid #E8E8EC;
+    padding: 20px 24px;
+  }
+  .team-block h4 {
+    font-family: "Geist";
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin-bottom: 10px;
+  }
+  .team-block ul { list-style: none; padding: 0; margin: 0; }
+  .team-block li {
+    font-size: 16px; color: #4A4A4F; line-height: 1.4;
+    padding: 6px 0; border-top: 1px solid #E8E8EC;
+    display: flex; gap: 10px;
+  }
+  .team-block li:first-child { border-top: none; }
+  .team-block li::before {
+    content: "→"; font-family: "Geist Mono"; color: #003cc1; flex-shrink: 0;
+  }
+  .balance { text-wrap: balance; }
+</style>
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- TEMPLATE 06 — MEET OUR TEAM
+     Mirrors slide 4 of the WalktheChat × Dior proposal. Real
+     content + headshots from that deck.
+     Refinements (vs the previous draft):
+       - Title and name captions are centered.
+       - Three person cards are distributed across the full slide
+         width via grid-cols-3, each centered within its column.
+       - Each headshot now sits in an explicit shape container:
+         a white square card with a 4px primary-blue top rule, a
+         1px outline frame around the photo, and a primary-fixed
+         offset block behind the card for architectural depth. -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">01·C</span> · About us</span>
+    <span>Meet our team</span>
+  </div>
+  <div class="slide-inner">
+    <div class="text-center mb-stack-lg">
+      <div class="accent-rule centered mb-stack-md"></div>
+      <span class="font-[Geist_Mono] text-[13px] tracking-[0.2em] uppercase text-primary block mb-stack-sm">About us</span>
+      <h2 class="text-[76px] leading-[0.95] tracking-tighter font-extrabold balance">
+        Meet our team.
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-3 gap-stack-lg w-full mb-stack-lg">
+      <figure class="team-card">
+        <div class="frame">
+          <img src="../../walkthechat_proposal_library/images/team/thomas.jpeg" alt="Thomas, CPO of WalktheChat" class="headshot" />
+        </div>
+        <div class="role-eyebrow">CPO</div>
+        <div class="role-name">THOMAS</div>
+      </figure>
+      <figure class="team-card">
+        <div class="frame">
+          <img src="../../walkthechat_proposal_library/images/team/jenny.jpeg" alt="Jenny, CEO of WalktheChat" class="headshot" />
+        </div>
+        <div class="role-eyebrow">CEO</div>
+        <div class="role-name">JENNY</div>
+      </figure>
+      <figure class="team-card">
+        <div class="frame">
+          <img src="../../walkthechat_proposal_library/images/team/yang_qian.jpeg" alt="Yang Qian, CTO of WalktheChat" class="headshot" />
+        </div>
+        <div class="role-eyebrow">CTO</div>
+        <div class="role-name">YANG QIAN</div>
+      </figure>
+    </div>
+
+    <div class="grid grid-cols-2 gap-stack-md mt-auto">
+      <div class="team-block">
+        <h4>Management team</h4>
+        <ul>
+          <li>Multiple serial entrepreneurs.</li>
+          <li>Graduated from Cambridge, École Polytechnique, NYU, and other prestigious overseas schools.</li>
+          <li>Worked at BCG, Fortune 500 multinationals, and startups.</li>
+        </ul>
+      </div>
+      <div class="team-block">
+        <h4>Operations team</h4>
+        <ul>
+          <li>30+ people, 60% with overseas background.</li>
+          <li>Hired from Baidu, Weibo, LemonBox, LOOK, HereinUK, and other Chinese internet companies.</li>
+          <li>Result-oriented service. Briefed in Paris, operated from Shanghai.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

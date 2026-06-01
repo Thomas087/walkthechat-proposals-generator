@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>WalktheChat — The plan slide template</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet" />
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "background": "#f9f9fb",
+          "surface": "#f9f9fb",
+          "surface-dim": "#d9dadc",
+          "surface-container-low": "#f3f3f5",
+          "on-surface": "#1a1c1d",
+          "outline-variant": "#c3c5d8",
+          "primary": "#003cc1",
+          "on-primary": "#ffffff",
+          "primary-fixed-dim": "#b7c4ff",
+          "ink-subtle": "#1C1C1E",
+          "ink": "#0A0A0A",
+          "border-light": "#E8E8EC",
+          "text-secondary": "#4A4A4F",
+          "text-metadata": "#8E8E93"
+        },
+        borderRadius: { DEFAULT: "0px", none: "0px" },
+        spacing: {
+          "gutter-y": "40px", "gutter-x": "56px", "section-gap": "48px",
+          "stack-sm": "8px", "stack-md": "16px", "stack-lg": "28px", "unit": "8px"
+        }
+      }
+    }
+  };
+</script>
+<style>
+  body {
+    font-family: "Geist", -apple-system, system-ui, sans-serif;
+    background: #d9dadc;
+    margin: 0;
+    padding: 24px 0;
+  }
+  .slide {
+    width: 100%; max-width: 1600px; aspect-ratio: 16 / 9;
+    margin: 24px auto; padding: 36px 56px;
+    position: relative; display: flex; flex-direction: column;
+    border: 1px solid #E8E8EC; overflow: hidden; background: #ffffff;
+  }
+  .slide.tonal { background: #f3f3f5; }
+  .slide-inner {
+    position: relative; z-index: 2; flex: 1;
+    display: flex; flex-direction: column;
+    width: 100%; margin: 0 auto; min-height: 0;
+  }
+  .slide-meta {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    border-bottom: 2px solid #0A0A0A; padding-bottom: 14px; margin-bottom: 20px;
+    font-family: "Geist Mono"; font-size: 13px; letter-spacing: 0.05em; text-transform: uppercase;
+    font-weight: 600;
+  }
+  .slide-meta .num { color: #003cc1; }
+  .accent-rule { width: 48px; height: 3px; background: #003cc1; margin-bottom: 16px; }
+  .stat-card { background: #ffffff; border: 1px solid #E8E8EC; padding: 20px; display: flex; flex-direction: column; }
+  /* Editorial side rail: a full-height image bleeding to the slide edges on the
+     right, with the funnel reflowing into the left column as a numbered list
+     (five cards do not fit a narrower column). The case proof lives in a caption
+     overlay at the base of the image. Swap .placeholder-img for a real
+     <img class="rail-img">, or delete the .rail block for a text-only slide. */
+  .has-rail .slide-meta, .has-rail > .slide-inner { width: 60%; margin: 0; }
+  .rail { position: absolute; top: 0; right: 0; bottom: 0; width: 38%; z-index: 3; display: flex; }
+  .rail .placeholder-img, .rail .rail-img { width: 100%; height: 100%; object-fit: cover; }
+  .placeholder-img {
+    background: repeating-linear-gradient(45deg, #e9eaf2, #e9eaf2 18px, #dfe1ee 18px, #dfe1ee 36px);
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    color: #5b5e7a; font-family: "Geist Mono"; font-size: 12px; letter-spacing: 0.08em;
+    text-transform: uppercase; padding: 0 16px;
+  }
+  .rail-caption {
+    position: absolute; left: 0; right: 0; bottom: 0; z-index: 4; color: #fff; padding: 60px 28px 24px;
+    background: linear-gradient(180deg, rgba(10,10,10,0) 0%, rgba(10,10,10,0.92) 58%);
+  }
+  .rail-caption .case-tag {
+    font-family: "Geist Mono"; font-size: 10px; font-weight: 600; letter-spacing: 0.12em;
+    text-transform: uppercase; color: #b7c4ff; display: inline-flex; gap: 6px; margin-bottom: 8px;
+  }
+  .rail-caption .case-tag::before { content: "→"; display: inline-block; }
+  .rail-caption h4 { font-size: 18px; font-weight: 700; line-height: 1.25; margin-bottom: 12px; }
+  .rail-caption .case-stats { display: flex; gap: 18px; }
+  .rail-caption .v { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; line-height: 1; color: #b7c4ff; }
+  .rail-caption .l { font-family: "Geist Mono"; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: #c3c5d8; margin-top: 4px; }
+  /* Numbered funnel list for the narrower left column. */
+  .step-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid #c3c5d8; }
+  .step-list li { display: flex; gap: 16px; padding: 13px 0; border-bottom: 1px solid #c3c5d8; }
+  .step-list .n { font-family: "Geist Mono"; font-weight: 700; font-size: 16px; color: #003cc1; flex: 0 0 26px; line-height: 1.2; }
+  .step-list h4 { font-size: 19px; font-weight: 700; line-height: 1.1; }
+  .step-list p { font-size: 15px; color: #4A4A4F; margin-top: 3px; line-height: 1.3; }
+  .balance { text-wrap: balance; }
+</style>
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- TEMPLATE 05 — THE PLAN (5-STEP FUNNEL + EDITORIAL SIDE RAIL)
+     Use for: influence funnel, paid-creator flow, anywhere a
+     sequence of five qualifying steps tells a single story.
+     Pattern: tonal background, hero h2, supporting paragraph and a
+     numbered funnel list in the left 60%, with a full-height brand /
+     content image on the right (the .rail). The inline case proof
+     sits in a caption overlay at the base of the image. Swap the
+     placeholder for a real <img class="rail-img">. -->
+<!-- ============================================================ -->
+<section class="slide tonal has-rail">
+  <!-- Full-height image rail. Swap the placeholder for the <img>, or delete
+       the whole .rail block (and the has-rail class) for a text-only slide. -->
+  <div class="rail">
+    <div class="placeholder-img">Brand / content image<br>portrait · full height</div>
+    <!-- <img src="../../walkthechat_proposal_library/images/by-slide/p2/sNN/image.jpeg" alt="[Brand] content" class="rail-img" /> -->
+    <div class="rail-caption">
+      <span class="case-tag">Case · [Brand name from library]</span>
+      <h4>The closest aesthetic comparable. The same funnel produced 102,000 brand-account followers.</h4>
+      <div class="case-stats">
+        <div><div class="v">102K</div><div class="l">Brand followers</div></div>
+        <div><div class="v">128K</div><div class="l">Founder followers</div></div>
+        <div><div class="v">300%</div><div class="l">Faster growth</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="slide-meta">
+    <span><span class="num">05·D</span> · The plan</span>
+    <span>Four pillars, one funnel</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[40px] leading-[1.05] tracking-tighter font-bold mb-stack-md balance">
+      Creator influence is the second engine. Seeding feeds paid campaigns feed ads.
+    </h2>
+    <p class="text-[18px] text-text-secondary mb-stack-md">
+      Each step in the funnel qualifies the next. Seeding tells us which creators move product. Paid campaigns scale those creators. Ads amplify the strongest content from both layers.
+    </p>
+    <ul class="step-list">
+      <li>
+        <span class="n">01</span>
+        <div><h4>Identify</h4><p>Brand fit, audience overlap, conversion track record.</p></div>
+      </li>
+      <li>
+        <span class="n">02</span>
+        <div><h4>Gift</h4><p>15 product gifts per month to mid-tier creators.</p></div>
+      </li>
+      <li>
+        <span class="n">03</span>
+        <div><h4>Free exposure</h4><p>~80% post rate. Track which creators move SKUs.</p></div>
+      </li>
+      <li>
+        <span class="n">04</span>
+        <div><h4>Paid campaigns</h4><p>Promote the winners. Scale the formats that converted.</p></div>
+      </li>
+      <li>
+        <span class="n">05</span>
+        <div><h4>Encourage repost</h4><p>Long-term creator relationships. The strongest convert into livestream hosts.</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+</body>
+</html>

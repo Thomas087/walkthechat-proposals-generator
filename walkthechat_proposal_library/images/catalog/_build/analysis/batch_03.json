@@ -1,0 +1,275 @@
+[
+  {
+    "id": "p1i207",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Halloween campaign poster for a yellow-orange pumpkin-shaped Le Creuset cocotte on a dark candle-lit table with the slogan 'Magic Cooking, Halloween Carnival'.",
+    "tags": ["le-creuset", "cocotte", "pumpkin", "halloween", "orange", "cookware"]
+  },
+  {
+    "id": "p1i209",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Styled food spread on a red background featuring a glossy orange round Le Creuset Dutch oven with cooked dishes in red and blue casseroles.",
+    "tags": ["le-creuset", "dutch-oven", "cookware", "red", "food-styling", "tablescape"]
+  },
+  {
+    "id": "p1i210",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Chinese New Year themed Le Creuset poster on red showing a red braiser, cream plate, lit lantern and gourds with the logo and 'France 1925'.",
+    "tags": ["le-creuset", "braiser", "chinese-new-year", "red", "lantern", "cookware"]
+  },
+  {
+    "id": "p1i211",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Red festive banner with the Le Creuset logo and a window scene of a tea set on a draped table evoking a Chinese New Year setting.",
+    "tags": ["le-creuset", "tea-set", "chinese-new-year", "red", "banner", "cookware"]
+  },
+  {
+    "id": "p1i212",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Le Creuset banner on red showing a red round Dutch oven held in a hand alongside plated food and tomatoes with the logo and 'France 1925'.",
+    "tags": ["le-creuset", "dutch-oven", "red", "cookware", "food-styling", "banner"]
+  },
+  {
+    "id": "p1i213",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Product shot of a red oval Le Creuset cast-iron cocotte with cream interior and stainless knob on a white background.",
+    "tags": ["le-creuset", "cocotte", "cast-iron", "red", "oval", "cookware"]
+  },
+  {
+    "id": "p1i214",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Vertical Halloween campaign image of a yellow-orange pumpkin-shaped Le Creuset cocotte on a dark autumn table with the slogan 'Magic Cooking, Halloween Carnival'.",
+    "tags": ["le-creuset", "cocotte", "pumpkin", "halloween", "orange", "cookware"]
+  },
+  {
+    "id": "p1i215",
+    "brand": "Allbirds",
+    "type": "product",
+    "description": "Pair of cream-colored Allbirds running sneakers floating amid swirling smoke on a blue background.",
+    "tags": ["allbirds", "sneakers", "footwear", "cream", "smoke", "running-shoes"]
+  },
+  {
+    "id": "p1i216",
+    "brand": "Allbirds",
+    "type": "product",
+    "description": "Grey Allbirds trail running shoe perched on a mossy rock with snowy mountains in the background.",
+    "tags": ["allbirds", "trail-shoe", "footwear", "grey", "mountains", "outdoor"]
+  },
+  {
+    "id": "p1i217",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Food styling scene on red showing an orange round Le Creuset Dutch oven, a red braiser with chicken, soup and bread across a tablescape.",
+    "tags": ["le-creuset", "dutch-oven", "braiser", "red", "food-styling", "cookware"]
+  },
+  {
+    "id": "p2i023",
+    "brand": "Karen Walker",
+    "type": "product-on-model",
+    "description": "Close-up of a woman outdoors wearing oversized round tortoiseshell sunglasses and a brown shearling-collar jacket against a blue sky.",
+    "tags": ["karen-walker", "sunglasses", "shearling", "eyewear", "tortoiseshell", "lifestyle"]
+  },
+  {
+    "id": "p2i024",
+    "brand": "Karen Walker",
+    "type": "product-on-model",
+    "description": "Model standing in a mountain landscape wearing an olive quilted vest, black turtleneck and pleated skirt with gold jewelry.",
+    "tags": ["karen-walker", "quilted-vest", "olive", "mountains", "jewelry", "lifestyle"]
+  },
+  {
+    "id": "p2i025",
+    "brand": "generic",
+    "type": "editorial",
+    "description": "Beijing CBD skyline at sunset showing the CCTV Headquarters and China Zun tower above residential blocks.",
+    "tags": ["beijing", "skyline", "cityscape", "sunset", "cctv-tower", "china"]
+  },
+  {
+    "id": "p2i026",
+    "brand": "Xigua Video",
+    "type": "brand-logo",
+    "description": "App icon and Chinese wordmark for Xigua Video (西瓜视频) showing a red-pink play button.",
+    "tags": ["xigua-video", "app-icon", "logo", "video-platform", "red"]
+  },
+  {
+    "id": "p2i028",
+    "brand": "Fortnum & Mason",
+    "type": "brand-logo",
+    "description": "Black wordmark logo of Fortnum & Mason with 'EST 1707' on a white background.",
+    "tags": ["fortnum-and-mason", "logo", "wordmark", "black", "retailer"]
+  },
+  {
+    "id": "p2i031",
+    "brand": "Louis Vuitton",
+    "type": "brand-logo",
+    "description": "Black Louis Vuitton LV monogram logo and wordmark on a white background.",
+    "tags": ["louis-vuitton", "logo", "monogram", "black", "luxury"]
+  },
+  {
+    "id": "p2i032",
+    "brand": "Chaumet",
+    "type": "brand-logo",
+    "description": "Navy blue Chaumet Paris logo with decorative crest above the wordmark on a white background.",
+    "tags": ["chaumet", "logo", "wordmark", "navy", "jewelry"]
+  },
+  {
+    "id": "p2i034",
+    "brand": "Bauerfeind",
+    "type": "brand-logo",
+    "description": "Blue Bauerfeind logo with stylized mark and wordmark on a white background.",
+    "tags": ["bauerfeind", "logo", "wordmark", "blue", "medical"]
+  },
+  {
+    "id": "p2i035",
+    "brand": "Bosch",
+    "type": "brand-logo",
+    "description": "Red Bosch wordmark with the grey circular anchor symbol on a white background.",
+    "tags": ["bosch", "logo", "wordmark", "red", "grey"]
+  },
+  {
+    "id": "p2i039",
+    "brand": "Andros",
+    "type": "brand-logo",
+    "description": "Andros Asia logo with white text on a red banner shape above the word 'Asia'.",
+    "tags": ["andros", "logo", "wordmark", "red", "food-brand"]
+  },
+  {
+    "id": "p2i042",
+    "brand": "Agatha",
+    "type": "brand-logo",
+    "description": "Black Agatha Paris wordmark logo on a white background.",
+    "tags": ["agatha", "logo", "wordmark", "black", "jewelry"]
+  },
+  {
+    "id": "p2i043",
+    "brand": "Fortnum & Mason",
+    "type": "product",
+    "description": "Two gold and rose-gold rabbit pendant necklaces draped over a cream chocolate Easter egg against a pale blue background.",
+    "tags": ["fortnum-and-mason", "necklace", "rabbit-pendant", "easter-egg", "gold", "jewelry"]
+  },
+  {
+    "id": "p2i053",
+    "brand": "Xiaohongshu/RED",
+    "type": "platform-ui",
+    "description": "Xiaohongshu Explore feed screenshot showing a grid of fashion, fitness and shoe lifestyle note covers on a phone mockup.",
+    "tags": ["xiaohongshu", "red", "app-ui", "feed", "screenshot", "social-media"]
+  },
+  {
+    "id": "p2i054",
+    "brand": "Xiaohongshu/RED",
+    "type": "platform-ui",
+    "description": "Xiaohongshu discovery feed screenshot for Beijing showing fashion note covers including MANE atelier and APEDE MOD live streams.",
+    "tags": ["xiaohongshu", "red", "app-ui", "feed", "screenshot", "fashion"]
+  },
+  {
+    "id": "p2i055",
+    "brand": "Xiaohongshu/RED",
+    "type": "platform-ui",
+    "description": "Xiaohongshu Beijing feed screenshot featuring a Chanel bag note and several dessert and cafe note covers.",
+    "tags": ["xiaohongshu", "red", "app-ui", "feed", "chanel", "screenshot"]
+  },
+  {
+    "id": "p2i063",
+    "brand": "Xiaohongshu/RED",
+    "type": "brand-logo",
+    "description": "Xiaohongshu (Little Red Book) app icon with white Chinese characters on a red rounded square.",
+    "tags": ["xiaohongshu", "red", "app-icon", "logo", "social-media"]
+  },
+  {
+    "id": "p2i066",
+    "brand": "Karen Walker",
+    "type": "content-cover",
+    "description": "Xiaohongshu note by user Sally Qian showing a woman in a cream Karen Walker cap and floral vest with caption about washing hair, tagged #karenwalker.",
+    "tags": ["karen-walker", "xiaohongshu", "note", "cap", "ugc", "screenshot"]
+  },
+  {
+    "id": "p2i067",
+    "brand": "Karen Walker",
+    "type": "platform-ui",
+    "description": "Xiaohongshu note screenshot embedding the Karen Walker website product page for the Runaway Girl Large Pendant Gold necklace with user discussion.",
+    "tags": ["karen-walker", "xiaohongshu", "necklace", "runaway-girl", "note", "screenshot"]
+  },
+  {
+    "id": "p2i068",
+    "brand": "Karen Walker",
+    "type": "content-cover",
+    "description": "Xiaohongshu note by Yannie showing a woman in a black-and-white patterned Karen Walker cardigan beside a mannequin in a fitting room.",
+    "tags": ["karen-walker", "xiaohongshu", "cardigan", "note", "ugc", "fitting-room"]
+  },
+  {
+    "id": "p2i069",
+    "brand": "Karen Walker",
+    "type": "platform-ui",
+    "description": "Xiaohongshu comment thread screenshot discussing Karen Walker jewelry with photos of a ring on a finger.",
+    "tags": ["karen-walker", "xiaohongshu", "comments", "ring", "screenshot", "ugc"]
+  },
+  {
+    "id": "p2i070",
+    "brand": "Xiaohongshu/RED",
+    "type": "platform-ui",
+    "description": "Xiaohongshu comment thread screenshot showing user replies and avatars discussing pattern and pricing in New Zealand.",
+    "tags": ["xiaohongshu", "red", "comments", "screenshot", "ugc", "social-media"]
+  },
+  {
+    "id": "p2i071",
+    "brand": "Xiaohongshu/RED",
+    "type": "platform-ui",
+    "description": "Xiaohongshu comment thread screenshot with users asking about pricing and the Karen Walker website (newmarket store).",
+    "tags": ["xiaohongshu", "red", "comments", "karen-walker", "screenshot", "ugc"]
+  },
+  {
+    "id": "p2i076",
+    "brand": "WeChat",
+    "type": "platform-ui",
+    "description": "WeChat in-app search Account results for 'Karen walker' showing the 凯伦沃克 service account from a Beijing tech company.",
+    "tags": ["wechat", "search", "account", "karen-walker", "screenshot", "app-ui"]
+  },
+  {
+    "id": "p2i077",
+    "brand": "WeChat",
+    "type": "platform-ui",
+    "description": "WeChat search results page for 'Karen walker' showing the 凯伦沃克 account, encyclopedia entry and a user review note.",
+    "tags": ["wechat", "search", "karen-walker", "encyclopedia", "screenshot", "app-ui"]
+  },
+  {
+    "id": "p2i078",
+    "brand": "Xiaohongshu/RED",
+    "type": "platform-ui",
+    "description": "Xiaohongshu user search results for 'Karen walker' listing multiple accounts with follower counts and follow buttons.",
+    "tags": ["xiaohongshu", "red", "search", "karen-walker", "user-list", "screenshot"]
+  },
+  {
+    "id": "p2i079",
+    "brand": "Rouje",
+    "type": "platform-ui",
+    "description": "Xiaohongshu note analytics panel for a Rouje mid-year sale note showing 105k views, 1391 likes and other engagement metrics.",
+    "tags": ["rouje", "xiaohongshu", "analytics", "metrics", "dashboard", "screenshot"]
+  },
+  {
+    "id": "p2i080",
+    "brand": "Rouje",
+    "type": "content-cover",
+    "description": "Grid of Rouje branded Xiaohongshu note covers featuring a woman in floral and denim outfits in Paris-themed OOTD posts.",
+    "tags": ["rouje", "xiaohongshu", "note-covers", "ootd", "paris", "fashion"]
+  },
+  {
+    "id": "p2i081",
+    "brand": "generic",
+    "type": "chart",
+    "description": "Slide titled 'Social Media Performance Overview' summarizing follower, viewership and post metrics across WeChat, Weibo, Xiaohongshu and Douyin.",
+    "tags": ["social-media", "metrics", "overview", "wechat", "douyin", "dashboard"]
+  },
+  {
+    "id": "p2i086",
+    "brand": "generic",
+    "type": "other",
+    "description": "Simple navy line icon of three people inside a speech bubble with a heart, representing community or engagement.",
+    "tags": ["icon", "navy", "community", "speech-bubble", "people"]
+  }
+]

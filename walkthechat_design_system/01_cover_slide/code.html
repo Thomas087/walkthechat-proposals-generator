@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>WalktheChat — Cover slide template</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet" />
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "background": "#f9f9fb",
+          "surface": "#f9f9fb",
+          "surface-dim": "#d9dadc",
+          "surface-container-low": "#f3f3f5",
+          "surface-container": "#eeeef0",
+          "on-surface": "#1a1c1d",
+          "on-surface-variant": "#434656",
+          "outline": "#747687",
+          "outline-variant": "#c3c5d8",
+          "primary": "#003cc1",
+          "on-primary": "#ffffff",
+          "primary-container": "#1652f0",
+          "primary-fixed": "#dde1ff",
+          "primary-fixed-dim": "#b7c4ff",
+          "ink-subtle": "#1C1C1E",
+          "ink": "#0A0A0A",
+          "border-light": "#E8E8EC",
+          "text-secondary": "#4A4A4F",
+          "text-metadata": "#8E8E93"
+        },
+        borderRadius: { DEFAULT: "0px", none: "0px" },
+        spacing: {
+          "gutter-y": "40px",
+          "gutter-x": "56px",
+          "section-gap": "48px",
+          "stack-sm": "8px",
+          "stack-md": "16px",
+          "stack-lg": "28px",
+          "unit": "8px"
+        }
+      }
+    }
+  };
+</script>
+<style>
+  body {
+    font-family: "Geist", -apple-system, system-ui, sans-serif;
+    background: #d9dadc;
+    margin: 0;
+    padding: 24px 0;
+  }
+  .slide {
+    width: 100%;
+    max-width: 1600px;
+    aspect-ratio: 16 / 9;
+    margin: 24px auto;
+    padding: 36px 56px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #E8E8EC;
+    overflow: hidden;
+    background: #ffffff;
+  }
+  .slide.dark { background: #0A0A0A; color: #ffffff; border-color: #1C1C1E; }
+  .hanzi-bg {
+    position: absolute;
+    font-family: "Noto Sans SC";
+    font-weight: 900;
+    line-height: 1;
+    pointer-events: none;
+    user-select: none;
+    z-index: 1;
+  }
+  .slide-inner {
+    position: relative;
+    z-index: 2;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: 0 auto;
+    min-height: 0;
+  }
+  .logo-mark { display: inline-flex; align-items: center; gap: 8px; }
+  .logo-mark .dot { width: 8px; height: 8px; background: #b7c4ff; }
+  /* Standard image placeholder: a labelled striped box that renders cleanly
+     in the browser (a real <img> with a sample path would show as broken). */
+  .placeholder-img {
+    width: 100%; height: 100%;
+    background: repeating-linear-gradient(
+      45deg, #f3f3f5, #f3f3f5 16px, #eeeef0 16px, #eeeef0 32px
+    );
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    color: #8E8E93;
+    font-family: "Geist Mono"; font-size: 12px; letter-spacing: 0.08em;
+    text-transform: uppercase; padding: 0 16px;
+  }
+  /* Optional full-bleed brand image. The image (or its placeholder) fills the
+     slide behind a dark overlay so the white title stays readable. Delete the
+     .cover-media + .cover-overlay layers for a plain dark typographic cover. */
+  .cover-media { position: absolute; inset: 0; z-index: 0; }
+  .cover-media .placeholder-img, .cover-media .cover-img {
+    width: 100%; height: 100%; object-fit: cover;
+  }
+  .cover-media .placeholder-img {
+    background: repeating-linear-gradient(
+      45deg, #141414, #141414 18px, #1c1c1e 18px, #1c1c1e 36px
+    );
+    color: #b7c4ff;
+  }
+  .cover-overlay {
+    position: absolute; inset: 0; z-index: 1;
+    background: linear-gradient(180deg, rgba(10,10,10,0.62) 0%, rgba(10,10,10,0.80) 100%);
+  }
+  .balance { text-wrap: balance; }
+</style>
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- TEMPLATE 01 — COVER SLIDE
+     Use as: opening slide of any proposal.
+     Pattern: dark canvas, hanzi watermark, header strip, large
+     title, subtitle pulled by a left rule, 4-column metadata footer.
+     Title rule: describe what the document IS, not argue what the
+     client should DO. e.g. "Red Store marketing proposal for X." -->
+<!-- ============================================================ -->
+<section class="slide dark">
+  <!-- Optional brand image. Swap the placeholder for the <img>, or delete both
+       .cover-media and .cover-overlay below for a plain dark typographic cover. -->
+  <div class="cover-media">
+    <div class="placeholder-img">Full-bleed brand image · 1600 × 900</div>
+    <!-- <img src="../../walkthechat_proposal_library/images/by-slide/p1/s01/brand-hero.jpeg" alt="[Client] brand hero" class="cover-img" /> -->
+  </div>
+  <div class="cover-overlay"></div>
+
+  <div class="hanzi-bg" aria-hidden="true" style="right: -8%; top: -10%; font-size: 720px; color: #1652f0; opacity: 0.10;">行</div>
+
+  <header class="slide-inner !flex-row !flex-none justify-between items-start">
+    <div class="logo-mark">
+      <span class="dot"></span>
+      <span class="font-bold text-[20px] tracking-tight">WalktheChat<span class="text-primary-fixed-dim">.</span></span>
+    </div>
+    <div class="font-[Geist_Mono] text-[11px] tracking-widest uppercase text-outline-variant">
+      Confidential · For [Client]
+    </div>
+  </header>
+
+  <div class="slide-inner flex-1 justify-center">
+    <span class="font-[Geist_Mono] text-[16px] tracking-[0.15em] uppercase text-primary-fixed-dim mb-stack-md inline-block">[Client] × WalktheChat · China Digital Proposal</span>
+    <h1 class="text-[88px] leading-[0.95] tracking-tighter font-extrabold max-w-5xl mb-stack-md">
+      Red Store marketing proposal for [Client].
+    </h1>
+    <p class="text-[28px] leading-snug text-outline-variant max-w-3xl border-l-2 border-primary-fixed-dim pl-stack-md">
+      One direct subtitle. What the year-one engagement covers and what stays out of scope.
+    </p>
+  </div>
+
+  <footer class="slide-inner !flex-row !flex-none border-t-2 border-ink-subtle pt-stack-md">
+    <div class="grid grid-cols-4 gap-stack-md w-full">
+      <div>
+        <div class="font-[Geist_Mono] text-[11px] tracking-widest uppercase text-text-metadata mb-1">Prepared for</div>
+        <div class="font-[Geist_Mono] text-[14px] font-medium">[Client legal entity]</div>
+        <div class="font-[Geist_Mono] text-[12px] text-outline-variant">[Founder or contact, role]</div>
+      </div>
+      <div>
+        <div class="font-[Geist_Mono] text-[11px] tracking-widest uppercase text-text-metadata mb-1">Prepared by</div>
+        <div class="font-[Geist_Mono] text-[14px] font-medium">WalktheChat</div>
+        <div class="font-[Geist_Mono] text-[12px] text-outline-variant">Paris · Shanghai · Hangzhou</div>
+      </div>
+      <div>
+        <div class="font-[Geist_Mono] text-[11px] tracking-widest uppercase text-text-metadata mb-1">Authored</div>
+        <div class="font-[Geist_Mono] text-[14px] font-medium">[Month Year]</div>
+        <div class="font-[Geist_Mono] text-[12px] text-outline-variant">v1 · valid until [date]</div>
+      </div>
+      <div>
+        <div class="font-[Geist_Mono] text-[11px] tracking-widest uppercase text-text-metadata mb-1">Engagement lead</div>
+        <div class="font-[Geist_Mono] text-[14px] font-medium">Thomas Graziani</div>
+        <div class="font-[Geist_Mono] text-[12px] text-outline-variant">Co-founder · WalktheChat</div>
+      </div>
+    </div>
+  </footer>
+</section>
+
+</body>
+</html>

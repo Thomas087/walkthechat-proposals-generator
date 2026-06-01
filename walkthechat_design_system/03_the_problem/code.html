@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>WalktheChat — Problem & solution slide template</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet" />
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "background": "#f9f9fb",
+          "surface": "#f9f9fb",
+          "surface-dim": "#d9dadc",
+          "surface-container-low": "#f3f3f5",
+          "surface-container": "#eeeef0",
+          "on-surface": "#1a1c1d",
+          "on-surface-variant": "#434656",
+          "outline": "#747687",
+          "outline-variant": "#c3c5d8",
+          "primary": "#003cc1",
+          "on-primary": "#ffffff",
+          "primary-container": "#1652f0",
+          "primary-fixed": "#dde1ff",
+          "primary-fixed-dim": "#b7c4ff",
+          "tertiary": "#9c0006",
+          "ink-subtle": "#1C1C1E",
+          "ink": "#0A0A0A",
+          "border-light": "#E8E8EC",
+          "text-secondary": "#4A4A4F",
+          "text-metadata": "#8E8E93"
+        },
+        borderRadius: { DEFAULT: "0px", none: "0px" },
+        spacing: {
+          "gutter-y": "40px", "gutter-x": "56px", "section-gap": "48px",
+          "stack-sm": "8px", "stack-md": "16px", "stack-lg": "28px", "unit": "8px"
+        }
+      }
+    }
+  };
+</script>
+<style>
+  body {
+    font-family: "Geist", -apple-system, system-ui, sans-serif;
+    background: #d9dadc;
+    margin: 0;
+    padding: 24px 0;
+  }
+  .slide {
+    width: 100%; max-width: 1600px; aspect-ratio: 16 / 9;
+    margin: 24px auto; padding: 36px 56px;
+    position: relative; display: flex; flex-direction: column;
+    border: 1px solid #E8E8EC; overflow: hidden; background: #ffffff;
+  }
+  .slide.tonal { background: #f3f3f5; }
+  .slide-inner {
+    position: relative; z-index: 2; flex: 1;
+    display: flex; flex-direction: column;
+    width: 100%; margin: 0 auto; min-height: 0;
+  }
+  .slide-meta {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    border-bottom: 2px solid #0A0A0A; padding-bottom: 14px; margin-bottom: 20px;
+    font-family: "Geist Mono"; font-size: 13px; letter-spacing: 0.05em; text-transform: uppercase;
+    font-weight: 600;
+  }
+  .slide-meta .num { color: #003cc1; }
+  .accent-rule { width: 48px; height: 3px; background: #003cc1; margin-bottom: 16px; }
+  .stat-card { background: #ffffff; border: 1px solid #E8E8EC; padding: 20px; display: flex; flex-direction: column; }
+  .pill {
+    display: inline-block;
+    font-family: "Geist Mono"; font-size: 11px; font-weight: 600;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    padding: 6px 12px; background: #003cc1; color: #ffffff;
+  }
+  .pill.red { background: #9c0006; color: #ffffff; }
+  .balance { text-wrap: balance; }
+</style>
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- TEMPLATE 03 — PROBLEM & SOLUTION
+     Use for: the "what is broken / what we fix" slide in section 3
+     of any proposal. Three gaps, three fixes, one slide.
+     Pattern: tonal background, hero h2, supporting paragraph, then
+     3 cards. Each card pairs a red GAP pill, a problem line, then
+     a primary FIX line under a divider. Avoid "not X, but Y"
+     constructions in copy. -->
+<!-- ============================================================ -->
+<section class="slide tonal">
+  <div class="slide-meta">
+    <span><span class="num">03·E</span> · Problem and solution</span>
+    <span>What needs to change</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[50px] leading-[1.1] tracking-tighter font-bold mb-stack-md balance max-w-5xl">
+      Three gaps. Three fixes. All achievable in year one.
+    </h2>
+    <p class="text-[22px] text-text-secondary max-w-4xl mb-stack-lg">
+      One supporting paragraph. Frame what the brand already has, then what is missing. The cards do the comparison; this paragraph sets context.
+    </p>
+    <div class="grid grid-cols-3 gap-stack-md">
+      <div class="stat-card">
+        <span class="pill red mb-stack-sm">Gap 01</span>
+        <h3 class="text-[22px] font-bold leading-tight mb-stack-sm">No commerce surface</h3>
+        <p class="text-[17px] text-text-secondary mb-stack-md">One line of the current state. Where demand has nowhere to land today.</p>
+        <div class="border-t border-border-light pt-stack-sm">
+          <span class="font-[Geist_Mono] text-[12px] tracking-widest uppercase text-primary">Fix</span>
+          <p class="text-[18px] font-bold mt-1">Specific operational answer in 6 to 10 weeks. Cost, scope, what is included.</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <span class="pill red mb-stack-sm">Gap 02</span>
+        <h3 class="text-[22px] font-bold leading-tight mb-stack-sm">No paid programme</h3>
+        <p class="text-[17px] text-text-secondary mb-stack-md">One line of the current state. What is happening organically that has no amplification.</p>
+        <div class="border-t border-border-light pt-stack-sm">
+          <span class="font-[Geist_Mono] text-[12px] tracking-widest uppercase text-primary">Fix</span>
+          <p class="text-[18px] font-bold mt-1">Specific monthly cadence: seeding from month 2, paid from month 4, livestream from month 5.</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <span class="pill red mb-stack-sm">Gap 03</span>
+        <h3 class="text-[22px] font-bold leading-tight mb-stack-sm">No content discipline</h3>
+        <p class="text-[17px] text-text-secondary mb-stack-md">One line of the current state. What the brand has been doing without a calendar.</p>
+        <div class="border-t border-border-light pt-stack-sm">
+          <span class="font-[Geist_Mono] text-[12px] tracking-widest uppercase text-primary">Fix</span>
+          <p class="text-[18px] font-bold mt-1">Editorial mix locked at e.g. 35/20/35/10. Monthly reporting on engagement quality.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

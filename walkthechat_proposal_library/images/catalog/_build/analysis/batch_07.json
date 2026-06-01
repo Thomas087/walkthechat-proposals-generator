@@ -1,0 +1,275 @@
+[
+  {
+    "id": "p3i042",
+    "brand": "Agatha",
+    "type": "brand-logo",
+    "description": "Black 'AGATHA PARIS' wordmark logo on white background.",
+    "tags": ["agatha", "wordmark", "logo", "black", "jewelry-brand"]
+  },
+  {
+    "id": "p3i043",
+    "brand": "Tom Wood",
+    "type": "product-on-model",
+    "description": "Woman in black looks upward wearing chunky black beaded choker necklaces and a hoop earring against a grey stone wall.",
+    "tags": ["jewelry", "choker", "beaded", "black", "earring", "editorial"]
+  },
+  {
+    "id": "p3i044",
+    "brand": "Tom Wood",
+    "type": "product-on-model",
+    "description": "Close-up of arms in black sleeves with beaded bracelets and a black-stone signet ring touching a grey textured wall.",
+    "tags": ["jewelry", "ring", "bracelet", "black", "hands", "lifestyle"]
+  },
+  {
+    "id": "p3i052",
+    "brand": "generic",
+    "type": "other",
+    "description": "Pink line-art icon of a man and woman, representing a couple or audience demographic.",
+    "tags": ["icon", "pink", "people", "couple", "line-art"]
+  },
+  {
+    "id": "p3i054",
+    "brand": "Xiaohongshu/RED",
+    "type": "brand-logo",
+    "description": "Red 'xiaohongshu' (Little Red Book) Chinese wordmark logo.",
+    "tags": ["xiaohongshu", "red", "logo", "wordmark", "chinese"]
+  },
+  {
+    "id": "p3i056",
+    "brand": "Xiaohongshu/RED",
+    "type": "platform-ui",
+    "description": "Xiaohongshu app Explore feed screenshot showing a grid of lifestyle and fashion note cards under category tabs.",
+    "tags": ["xiaohongshu", "red", "app-ui", "feed", "screenshot", "lifestyle"]
+  },
+  {
+    "id": "p3i057",
+    "brand": "Xiaohongshu/RED",
+    "type": "platform-ui",
+    "description": "Xiaohongshu app discovery feed screenshot showing fashion and live-stream note cards including MANE atelier and APEDE MOD.",
+    "tags": ["xiaohongshu", "red", "app-ui", "feed", "fashion", "screenshot"]
+  },
+  {
+    "id": "p3i058",
+    "brand": "Xiaohongshu/RED",
+    "type": "platform-ui",
+    "description": "Xiaohongshu Beijing feed screenshot with note cards featuring a Chanel bag and dessert/cafe content.",
+    "tags": ["xiaohongshu", "red", "app-ui", "feed", "chanel", "screenshot"]
+  },
+  {
+    "id": "p3i066",
+    "brand": "Xiaohongshu/RED",
+    "type": "brand-logo",
+    "description": "Xiaohongshu app icon: white 'little red book' Chinese characters on a rounded red square.",
+    "tags": ["xiaohongshu", "red", "app-icon", "logo", "red"]
+  },
+  {
+    "id": "p3i069",
+    "brand": "Tom Wood",
+    "type": "content-cover",
+    "description": "Xiaohongshu note by Maison Muguet showing a male celebrity in profile beside a Tom Wood thick silver ear cuff.",
+    "tags": ["xiaohongshu", "red", "ear-cuff", "celebrity", "silver", "note"]
+  },
+  {
+    "id": "p3i070",
+    "brand": "Tom Wood",
+    "type": "content-cover",
+    "description": "Xiaohongshu brand-share note cover titled 'Tom Wood' showing hands wearing assorted rings in a grid collage.",
+    "tags": ["xiaohongshu", "red", "rings", "hands", "note", "collage"]
+  },
+  {
+    "id": "p3i071",
+    "brand": "Tom Wood",
+    "type": "content-cover",
+    "description": "Xiaohongshu note showing assorted Tom Wood rings displayed in a wooden ring box with high engagement counts.",
+    "tags": ["xiaohongshu", "red", "rings", "ring-box", "note", "wood"]
+  },
+  {
+    "id": "p3i072",
+    "brand": "Tom Wood",
+    "type": "platform-ui",
+    "description": "Xiaohongshu note comment-section screenshot for a Tom Wood ring post with related-topic tag and user replies.",
+    "tags": ["xiaohongshu", "red", "comments", "screenshot", "app-ui"]
+  },
+  {
+    "id": "p3i073",
+    "brand": "Tom Wood",
+    "type": "platform-ui",
+    "description": "Xiaohongshu note caption and comment thread from Maison Muguet about Tom Wood ear cuffs with hashtags.",
+    "tags": ["xiaohongshu", "red", "comments", "ear-cuff", "screenshot", "app-ui"]
+  },
+  {
+    "id": "p3i074",
+    "brand": "Tom Wood",
+    "type": "platform-ui",
+    "description": "Xiaohongshu note text and comment thread from noteSelf discussing buying a tomwood ring with replies.",
+    "tags": ["xiaohongshu", "red", "comments", "ring", "screenshot", "app-ui"]
+  },
+  {
+    "id": "p3i075",
+    "brand": "Tom Wood",
+    "type": "platform-ui",
+    "description": "Xiaohongshu note comment thread from Junyi Bao tagging tomwood and Maison Margiela with user replies.",
+    "tags": ["xiaohongshu", "red", "comments", "screenshot", "app-ui", "jewelry"]
+  },
+  {
+    "id": "p3i076",
+    "brand": "Tom Wood",
+    "type": "platform-ui",
+    "description": "Xiaohongshu note from Tom Wood account about a tiger-eye stone ring with caption text and comments.",
+    "tags": ["xiaohongshu", "red", "comments", "ring", "tiger-eye", "screenshot"]
+  },
+  {
+    "id": "p3i077",
+    "brand": "generic",
+    "type": "platform-ui",
+    "description": "Xiaohongshu travel note text and comment thread about using cash, credit cards, Alipay and WeChat Pay in Japan.",
+    "tags": ["xiaohongshu", "red", "comments", "screenshot", "app-ui", "travel"]
+  },
+  {
+    "id": "p3i082",
+    "brand": "Tom Wood",
+    "type": "platform-ui",
+    "description": "Xiaohongshu user search results screenshot for 'Tomwood' listing multiple Tom Wood account profiles.",
+    "tags": ["xiaohongshu", "red", "search", "accounts", "screenshot", "app-ui"]
+  },
+  {
+    "id": "p3i083",
+    "brand": "WeChat",
+    "type": "platform-ui",
+    "description": "WeChat search results screenshot for 'Tom Wood' showing a video account and a Tom Ford Timepieces mini-program.",
+    "tags": ["wechat", "search", "mini-program", "screenshot", "app-ui", "tom-ford"]
+  },
+  {
+    "id": "p3i084",
+    "brand": "Tom Wood",
+    "type": "platform-ui",
+    "description": "Search engine results screenshot for 'tomwood' showing articles and a video carousel about the Tom Wood brand.",
+    "tags": ["search", "results", "screenshot", "tomwood", "articles"]
+  },
+  {
+    "id": "p3i085",
+    "brand": "Tom Wood",
+    "type": "editorial",
+    "description": "Woman in all-black arching backward in a dance pose wearing a beaded choker with long tassel and a ring against grey stone.",
+    "tags": ["editorial", "jewelry", "choker", "black", "dance", "fashion"]
+  },
+  {
+    "id": "p3i086",
+    "brand": "Rouje",
+    "type": "chart",
+    "description": "Xiaohongshu note analytics panel for a Rouje post showing impressions, likes, saves and other engagement metrics.",
+    "tags": ["rouje", "xiaohongshu", "analytics", "metrics", "chart", "data"]
+  },
+  {
+    "id": "p3i087",
+    "brand": "Rouje",
+    "type": "content-cover",
+    "description": "Grid of Rouje Xiaohongshu note cover thumbnails showing women in feminine outfits in Paris settings.",
+    "tags": ["rouje", "xiaohongshu", "covers", "fashion", "paris", "grid"]
+  },
+  {
+    "id": "p3i088",
+    "brand": "generic",
+    "type": "chart",
+    "description": "'Social Media Performance Overview' slide with stat blocks for WeChat, RED, Weibo and Douyin follower and post counts.",
+    "tags": ["chart", "social-media", "metrics", "wechat", "douyin", "overview"]
+  },
+  {
+    "id": "p3i089",
+    "brand": "generic",
+    "type": "other",
+    "description": "Orange line-art icon of a document page with image placeholders and a design crop/transform tool.",
+    "tags": ["icon", "orange", "document", "design", "line-art"]
+  },
+  {
+    "id": "p3i091",
+    "brand": "generic",
+    "type": "other",
+    "description": "Yellow line-art icon of a pen-nib vector tool with bezier handles.",
+    "tags": ["icon", "yellow", "pen-tool", "vector", "line-art", "design"]
+  },
+  {
+    "id": "p3i093",
+    "brand": "generic",
+    "type": "other",
+    "description": "Dark-blue line-art icon of a document page with image placeholders and a design crop/transform tool.",
+    "tags": ["icon", "blue", "document", "design", "line-art"]
+  },
+  {
+    "id": "p3i095",
+    "brand": "generic",
+    "type": "other",
+    "description": "Dark-blue line-art icon of a pen-nib vector tool with bezier handles.",
+    "tags": ["icon", "blue", "pen-tool", "vector", "line-art", "design"]
+  },
+  {
+    "id": "p3i097",
+    "brand": "generic",
+    "type": "other",
+    "description": "Dark-blue line-art icon of three people below a speech bubble with a heart, representing community engagement.",
+    "tags": ["icon", "blue", "people", "community", "line-art"]
+  },
+  {
+    "id": "p3i099",
+    "brand": "Agatha",
+    "type": "content-cover",
+    "description": "Xiaohongshu note cover with AGATHA Paris logo showing a girl wearing tortoiseshell hair clips and two clips below.",
+    "tags": ["agatha", "xiaohongshu", "hair-clips", "tortoiseshell", "cover", "spring"]
+  },
+  {
+    "id": "p3i100",
+    "brand": "Ganni",
+    "type": "content-cover",
+    "description": "Xiaohongshu note cover showing a GANNI office interior with #TeamGANNI OOTD caption.",
+    "tags": ["ganni", "xiaohongshu", "office", "cover", "ootd", "interior"]
+  },
+  {
+    "id": "p3i101",
+    "brand": "Marimekko",
+    "type": "content-cover",
+    "description": "Xiaohongshu note cover showing Marimekko Unikko blue floral print wallpaper from a 2023 collection.",
+    "tags": ["marimekko", "xiaohongshu", "unikko", "floral", "blue", "cover"]
+  },
+  {
+    "id": "p3i102",
+    "brand": "Missoma",
+    "type": "content-cover",
+    "description": "Xiaohongshu note cover showing gold Missoma Lucy Williams hoop earrings layered on a plain background.",
+    "tags": ["missoma", "xiaohongshu", "earrings", "gold", "cover", "jewelry"]
+  },
+  {
+    "id": "p3i103",
+    "brand": "generic",
+    "type": "content-cover",
+    "description": "Xiaohongshu video note cover of a woman in a grey blazer with overlaid text 'SELF' and Chinese caption.",
+    "tags": ["xiaohongshu", "video", "cover", "self", "blazer", "portrait"]
+  },
+  {
+    "id": "p3i104",
+    "brand": "Rouje",
+    "type": "content-cover",
+    "description": "Rouje magazine-style cover showing a woman in a white dress and hat seated in a Paris park, titled 'Summer Life'.",
+    "tags": ["rouje", "cover", "paris", "summer", "white-dress", "fashion"]
+  },
+  {
+    "id": "p3i105",
+    "brand": "Rouje",
+    "type": "content-cover",
+    "description": "Grid of Rouje Xiaohongshu note cover thumbnails featuring French Riviera and Paris fashion looks.",
+    "tags": ["rouje", "xiaohongshu", "covers", "french-riviera", "fashion", "grid"]
+  },
+  {
+    "id": "p3i106",
+    "brand": "generic",
+    "type": "other",
+    "description": "Blank smartphone mockup with an empty white screen on a transparent background.",
+    "tags": ["phone-mockup", "blank", "device", "white-screen", "template"]
+  },
+  {
+    "id": "p3i107",
+    "brand": "Missoma",
+    "type": "product-on-model",
+    "description": "Four-image collage of gold jewelry shown on models and product shots, including a snake-chain necklace and chunky earrings.",
+    "tags": ["jewelry", "gold", "necklace", "earrings", "collage", "on-model"]
+  }
+]

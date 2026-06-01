@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>WalktheChat — Cost timeline & forecast slide template</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet" />
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "background": "#f9f9fb",
+          "surface": "#f9f9fb",
+          "surface-dim": "#d9dadc",
+          "surface-container-low": "#f3f3f5",
+          "on-surface": "#1a1c1d",
+          "outline-variant": "#c3c5d8",
+          "primary": "#003cc1",
+          "on-primary": "#ffffff",
+          "primary-fixed": "#dde1ff",
+          "primary-fixed-dim": "#b7c4ff",
+          "ink-subtle": "#1C1C1E",
+          "ink": "#0A0A0A",
+          "border-light": "#E8E8EC",
+          "text-secondary": "#4A4A4F",
+          "text-metadata": "#8E8E93"
+        },
+        borderRadius: { DEFAULT: "0px", none: "0px" },
+        spacing: {
+          "gutter-y": "40px", "gutter-x": "56px", "section-gap": "48px",
+          "stack-sm": "8px", "stack-md": "16px", "stack-lg": "28px", "unit": "8px"
+        }
+      }
+    }
+  };
+</script>
+<style>
+  body {
+    font-family: "Geist", -apple-system, system-ui, sans-serif;
+    background: #d9dadc;
+    margin: 0;
+    padding: 24px 0;
+  }
+  .slide {
+    width: 100%; max-width: 1600px; aspect-ratio: 16 / 9;
+    margin: 24px auto; padding: 36px 56px;
+    position: relative; display: flex; flex-direction: column;
+    border: 1px solid #E8E8EC; overflow: hidden; background: #ffffff;
+  }
+  .slide.tonal { background: #f3f3f5; }
+  .slide-inner {
+    position: relative; z-index: 2; flex: 1;
+    display: flex; flex-direction: column;
+    width: 100%; margin: 0 auto; min-height: 0;
+  }
+  .slide-meta {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    border-bottom: 2px solid #0A0A0A; padding-bottom: 14px; margin-bottom: 20px;
+    font-family: "Geist Mono"; font-size: 13px; letter-spacing: 0.05em; text-transform: uppercase;
+    font-weight: 600;
+  }
+  .slide-meta .num { color: #003cc1; }
+  .accent-rule { width: 48px; height: 3px; background: #003cc1; margin-bottom: 16px; }
+  .data-table { width: 100%; border-collapse: collapse; font-size: 16px; }
+  .data-table th, .data-table td { text-align: left; padding: 11px 14px; border-bottom: 1px solid #E8E8EC; vertical-align: top; }
+  .data-table th {
+    font-family: "Geist Mono"; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase;
+    font-weight: 600; background: #f3f3f5; color: #003cc1; border-bottom: 2px solid #003cc1;
+  }
+  .data-table tr:nth-child(even) td { background: rgba(0,0,0,0.015); }
+  .balance { text-wrap: balance; }
+</style>
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- TEMPLATE 09 — COST TIMELINE / PERFORMANCE FORECAST
+     Use for: the year-1 cost ramp slide and the quarterly forecast.
+     Pattern: tonal background, hero h2 stating when costs concentrate
+     (e.g. around 618 and 11.11), supporting paragraph, then a single
+     data-table with: phase rows on the left and money / metric
+     columns on the right. Total row is primary-blue. Decision-gate
+     rows can use primary-fixed background. Split 12-month tables
+     into two slides if they overflow. -->
+<!-- ============================================================ -->
+<section class="slide tonal">
+  <div class="slide-meta">
+    <span><span class="num">06·B</span> · Cost timeline</span>
+    <span>12-month monthly view</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <h2 class="text-[50px] leading-[1.1] tracking-tighter font-bold mb-stack-md balance max-w-5xl">
+      Costs ramp with capability. Higher spend lands around 618 and 11.11.
+    </h2>
+    <p class="text-[22px] text-text-secondary max-w-4xl mb-stack-md">
+      Months 1 to 2 are setup. Months 3 to 5 introduce seeding and the Red Store. Paid creator and ad spend ramp from month 4. Q3 carries the 618 push; Q4 carries 11.11.
+    </p>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Phase</th>
+          <th>Months</th>
+          <th>What kicks in</th>
+          <th class="text-right">WTC fees</th>
+          <th class="text-right">Pass-through</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="font-semibold">Setup</td>
+          <td class="font-mono">M1 to M2</td>
+          <td>Red Store opening, social ops launch, audit refresh, trademark check.</td>
+          <td class="text-right font-mono">€ 14,000</td>
+          <td class="text-right font-mono">€ 5,000</td>
+        </tr>
+        <tr>
+          <td class="font-semibold">Seeding ramp</td>
+          <td class="font-mono">M3 to M5</td>
+          <td>15 creators / month, Red Store livestreams start, first paid posts.</td>
+          <td class="text-right font-mono">€ 28,000</td>
+          <td class="text-right font-mono">€ 18,000</td>
+        </tr>
+        <tr>
+          <td class="font-semibold">618 peak</td>
+          <td class="font-mono">M6 to M8</td>
+          <td>Hero-product workflow concentrates. Paid creator and ad budgets up.</td>
+          <td class="text-right font-mono">€ 42,000</td>
+          <td class="text-right font-mono">€ 55,000</td>
+        </tr>
+        <tr>
+          <td class="font-semibold">11.11 peak</td>
+          <td class="font-mono">M9 to M11</td>
+          <td>Repeat-and-scale on validated heroes. Paid posts ramp.</td>
+          <td class="text-right font-mono">€ 35,000</td>
+          <td class="text-right font-mono">€ 42,000</td>
+        </tr>
+        <tr>
+          <td class="font-semibold">Wrap and renew</td>
+          <td class="font-mono">M12</td>
+          <td>Year-end report, year-2 planning, Tmall decision-gate review.</td>
+          <td class="text-right font-mono">€ 12,906</td>
+          <td class="text-right font-mono">€ 10,000</td>
+        </tr>
+        <tr class="!bg-primary !text-white">
+          <td class="font-bold text-white">Total year 1</td><td></td><td></td>
+          <td class="text-right font-mono font-bold text-white">€ 131,906</td>
+          <td class="text-right font-mono font-bold text-white">€ 130,000</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="text-[16px] text-text-metadata mt-stack-md font-[Geist_Mono]">Year-2 Tmall decision-gate triggers at 5 to 10M RMB year-1 GMV. Forecast in companion slide.</p>
+  </div>
+</section>
+
+</body>
+</html>

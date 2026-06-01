@@ -1,0 +1,275 @@
+[
+  {
+    "id": "p3i165",
+    "brand": "generic",
+    "type": "kol-koc",
+    "description": "A blond person in a black tee wearing dark oval sunglasses and a ring takes a selfie indoors.",
+    "tags": ["selfie", "sunglasses", "ring", "androgynous", "black-tee"]
+  },
+  {
+    "id": "p3i166",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Close-up of a hand on a concrete surface wearing a thin gold band ring and a thin red string bracelet.",
+    "tags": ["ring", "bracelet", "hand", "gold", "red-string"]
+  },
+  {
+    "id": "p3i167",
+    "brand": "generic",
+    "type": "product",
+    "description": "Assorted gold and silver rings and chain necklaces arranged on a mirrored tray.",
+    "tags": ["jewelry", "rings", "necklaces", "gold", "silver"]
+  },
+  {
+    "id": "p3i168",
+    "brand": "Xiaohongshu/RED",
+    "type": "brand-logo",
+    "description": "A hand holds a phone showing the Xiaohongshu app logo against a red branded backdrop with the same logo.",
+    "tags": ["xiaohongshu", "red", "logo", "phone", "app"]
+  },
+  {
+    "id": "p3i169",
+    "brand": "Charles & Keith",
+    "type": "platform-ui",
+    "description": "Xiaohongshu product page for a Charles & Keith black slingback heel priced at 339 yuan.",
+    "tags": ["xiaohongshu", "charles-keith", "heels", "product-page", "ecommerce"]
+  },
+  {
+    "id": "p3i170",
+    "brand": "Charles & Keith",
+    "type": "platform-ui",
+    "description": "Charles & Keith official Xiaohongshu store front screen featuring the Meow Meow Capsule handbag promotion.",
+    "tags": ["xiaohongshu", "charles-keith", "store", "handbag", "meow-capsule"]
+  },
+  {
+    "id": "p3i171",
+    "brand": "Charles & Keith",
+    "type": "platform-ui",
+    "description": "Charles & Keith verified Xiaohongshu profile page showing follower counts and posted notes.",
+    "tags": ["xiaohongshu", "charles-keith", "profile", "followers", "notes"]
+  },
+  {
+    "id": "p3i172",
+    "brand": "generic",
+    "type": "other",
+    "description": "Empty smartphone mockup with a blank white screen on a transparent background.",
+    "tags": ["phone-mockup", "blank-screen", "device", "template"]
+  },
+  {
+    "id": "p3i176",
+    "brand": "generic",
+    "type": "kol-koc",
+    "description": "A bespectacled woman models a green hooded sweatshirt in a Xiaohongshu video review post.",
+    "tags": ["xiaohongshu", "hoodie", "kol", "review", "green"]
+  },
+  {
+    "id": "p3i177",
+    "brand": "generic",
+    "type": "kol-koc",
+    "description": "The same influencer wears a grey graphic hoodie in a Xiaohongshu video review post.",
+    "tags": ["xiaohongshu", "hoodie", "kol", "review", "grey"]
+  },
+  {
+    "id": "p3i178",
+    "brand": "UGG",
+    "type": "kol-koc",
+    "description": "An influencer holds up tan UGG mini boots in a Xiaohongshu video labeled UGG.",
+    "tags": ["xiaohongshu", "ugg", "boots", "kol", "review"]
+  },
+  {
+    "id": "p3i179",
+    "brand": "Tmall",
+    "type": "brand-logo",
+    "description": "A phone displaying the red Tmall logo lies on a grey desk beside glasses, a notepad and pencils.",
+    "tags": ["tmall", "logo", "phone", "desk", "ecommerce"]
+  },
+  {
+    "id": "p3i181",
+    "brand": "generic",
+    "type": "editorial",
+    "description": "Runway fashion show with models walking a lit catwalk past a seated audience filming on phones.",
+    "tags": ["runway", "fashion-show", "catwalk", "models", "audience"]
+  },
+  {
+    "id": "p3i188",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Woman in a denim shirt wears a gold heart-locket pendant necklace, cropped to neck and shoulders.",
+    "tags": ["necklace", "pendant", "heart", "gold", "denim"]
+  },
+  {
+    "id": "p3i189",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Smiling woman in a white tank top wears delicate layered gold chain necklaces and hoop earrings.",
+    "tags": ["necklace", "layered", "gold", "hoops", "tank-top"]
+  },
+  {
+    "id": "p3i190",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Woman with arms raised wears a beaded choker and a gold coin pendant necklace over a green top.",
+    "tags": ["necklace", "choker", "pendant", "beaded", "gold"]
+  },
+  {
+    "id": "p3i191",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Woman in a knit tank takes a selfie wearing a beaded necklace with a small gold pendant.",
+    "tags": ["necklace", "pendant", "beaded", "selfie", "gold"]
+  },
+  {
+    "id": "p3i192",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Woman in narrow sunglasses and a strapless top wears a black cord lariat necklace with gold accents.",
+    "tags": ["necklace", "lariat", "sunglasses", "gold", "cord"]
+  },
+  {
+    "id": "p3i193",
+    "brand": "generic",
+    "type": "product",
+    "description": "A hand holds up a white pearl-bead necklace with a small gold heart pendant against a brown backdrop.",
+    "tags": ["necklace", "pearl", "heart", "pendant", "gold"]
+  },
+  {
+    "id": "p3i194",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Close-up of a woman's neckline showing a thin gold snake chain with a yellow heart-lock pendant.",
+    "tags": ["necklace", "pendant", "heart", "gold", "chain"]
+  },
+  {
+    "id": "p3i195",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Woman in a straw hat and white top wears a gold beaded necklace and matching gold bracelet outdoors.",
+    "tags": ["necklace", "bracelet", "gold", "straw-hat", "summer"]
+  },
+  {
+    "id": "p3i196",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Woman in a blue top wears a beaded gold-tone choker necklace while touching her hair.",
+    "tags": ["necklace", "choker", "beaded", "gold", "blue"]
+  },
+  {
+    "id": "p3i197",
+    "brand": "Missoma",
+    "type": "platform-ui",
+    "description": "Xiaohongshu search results and Missoma brand store page showing gold jewelry and the Missoma logo.",
+    "tags": ["xiaohongshu", "missoma", "jewelry", "store", "search"]
+  },
+  {
+    "id": "p3i198",
+    "brand": "Missoma",
+    "type": "brand-logo",
+    "description": "The black MISSOMA wordmark on a plain white background.",
+    "tags": ["missoma", "logo", "wordmark", "jewelry", "black"]
+  },
+  {
+    "id": "p3i199",
+    "brand": "generic",
+    "type": "other",
+    "description": "Empty smartphone mockup with a blank white screen on a transparent background.",
+    "tags": ["phone-mockup", "blank-screen", "device", "template"]
+  },
+  {
+    "id": "p3i200",
+    "brand": "Agatha",
+    "type": "editorial",
+    "description": "Woman in a denim outfit and black hat poses outdoors wearing layered gold coin necklaces with the AGATHA wordmark.",
+    "tags": ["agatha", "necklace", "gold", "denim", "campaign"]
+  },
+  {
+    "id": "p3i203",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Woman in a black top and grey trousers with brown loafers and a black bag poses against a stone building.",
+    "tags": ["streetstyle", "loafers", "trousers", "handbag", "minimal"]
+  },
+  {
+    "id": "p3i204",
+    "brand": "Marimekko",
+    "type": "editorial",
+    "description": "Two women in bold floral and polka-dot Marimekko print dresses lounge on a cream sofa with matching cushions.",
+    "tags": ["marimekko", "floral-print", "dresses", "sofa", "lifestyle"]
+  },
+  {
+    "id": "p3i206",
+    "brand": "Marimekko",
+    "type": "platform-ui",
+    "description": "Xiaohongshu video post of a Marimekko fashion show featuring a colorblock poppy-print look.",
+    "tags": ["xiaohongshu", "marimekko", "fashion-show", "poppy-print", "runway"]
+  },
+  {
+    "id": "p3i207",
+    "brand": "Marimekko",
+    "type": "platform-ui",
+    "description": "Xiaohongshu video post showing a giant fluffy pink Marimekko poppy flower floating over the Shanghai skyline.",
+    "tags": ["xiaohongshu", "marimekko", "shanghai", "poppy", "installation"]
+  },
+  {
+    "id": "p3i208",
+    "brand": "Rouje",
+    "type": "editorial",
+    "description": "Woman in a floral wrap dress and boots seated at a cafe table before a floral-print backdrop with a large R.",
+    "tags": ["rouje", "floral-dress", "cafe", "editorial", "parisian"]
+  },
+  {
+    "id": "p3i210",
+    "brand": "Heytea",
+    "type": "product",
+    "description": "Two HEYTEA x Marimekko co-branded drink cups with poppy-flower graphics styled among white gardenias.",
+    "tags": ["heytea", "marimekko", "collaboration", "cups", "poppy-print"]
+  },
+  {
+    "id": "p3i211",
+    "brand": "Marimekko",
+    "type": "platform-ui",
+    "description": "Xiaohongshu post showing multiple fluffy Marimekko poppy flowers floating over the Shanghai skyline.",
+    "tags": ["xiaohongshu", "marimekko", "shanghai", "poppy", "installation"]
+  },
+  {
+    "id": "p3i212",
+    "brand": "generic",
+    "type": "other",
+    "description": "Empty smartphone mockup with a blank white screen on a transparent background.",
+    "tags": ["phone-mockup", "blank-screen", "device", "template"]
+  },
+  {
+    "id": "p3i213",
+    "brand": "Marimekko",
+    "type": "platform-ui",
+    "description": "Xiaohongshu video of a woman in an orange Marimekko print outfit sitting outdoors with a branded gift bag.",
+    "tags": ["xiaohongshu", "marimekko", "kol", "print-outfit", "gift-bag"]
+  },
+  {
+    "id": "p3i214",
+    "brand": "generic",
+    "type": "other",
+    "description": "Empty smartphone mockup with a blank white screen on a transparent background.",
+    "tags": ["phone-mockup", "blank-screen", "device", "template"]
+  },
+  {
+    "id": "p3i215",
+    "brand": "Mackage",
+    "type": "platform-ui",
+    "description": "Mackage Xiaohongshu post showing a male model in a blue spring jacket for the 2024 spring-summer series.",
+    "tags": ["xiaohongshu", "mackage", "jacket", "campaign", "blue"]
+  },
+  {
+    "id": "p3i216",
+    "brand": "Mackage",
+    "type": "editorial",
+    "description": "Mackage 2024 spring-summer campaign of a male model in a blue hooded jacket standing in a mountain meadow.",
+    "tags": ["mackage", "jacket", "campaign", "blue", "outdoor"]
+  },
+  {
+    "id": "p3i217",
+    "brand": "Mackage",
+    "type": "brand-logo",
+    "description": "The black MACKAGE wordmark on a plain white background.",
+    "tags": ["mackage", "logo", "wordmark", "black", "outerwear"]
+  }
+]

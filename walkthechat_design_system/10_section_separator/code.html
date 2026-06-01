@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>WalktheChat — Section separator slide template</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet" />
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "background": "#f9f9fb",
+          "surface-dim": "#d9dadc",
+          "outline-variant": "#c3c5d8",
+          "primary": "#003cc1",
+          "on-primary": "#ffffff",
+          "primary-fixed-dim": "#b7c4ff",
+          "ink-subtle": "#1C1C1E",
+          "ink": "#0A0A0A",
+          "border-light": "#E8E8EC",
+          "text-secondary": "#4A4A4F",
+          "text-metadata": "#8E8E93"
+        },
+        borderRadius: { DEFAULT: "0px", none: "0px" },
+        spacing: {
+          "gutter-y": "40px", "gutter-x": "56px", "section-gap": "48px",
+          "stack-sm": "8px", "stack-md": "16px", "stack-lg": "28px", "unit": "8px"
+        }
+      }
+    }
+  };
+</script>
+<style>
+  body {
+    font-family: "Geist", -apple-system, system-ui, sans-serif;
+    background: #d9dadc;
+    margin: 0;
+    padding: 24px 0;
+  }
+  .slide {
+    width: 100%; max-width: 1600px; aspect-ratio: 16 / 9;
+    margin: 24px auto; padding: 36px 56px;
+    position: relative; display: flex; flex-direction: column;
+    border: 1px solid #E8E8EC; overflow: hidden; background: #ffffff;
+  }
+  .slide.dark { background: #0A0A0A; color: #ffffff; border-color: #1C1C1E; }
+  .slide.primary-bg { background: #003cc1; color: #ffffff; border-color: #0038b6; }
+  .hanzi-bg {
+    position: absolute;
+    font-family: "Noto Sans SC"; font-weight: 900; line-height: 1;
+    pointer-events: none; user-select: none; z-index: 0;
+  }
+  .slide-inner {
+    position: relative; z-index: 2; flex: 1;
+    display: flex; flex-direction: column;
+    width: 100%; margin: 0 auto; min-height: 0;
+  }
+  .slide-meta {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    border-bottom: 2px solid #c3c5d8; padding-bottom: 14px; margin-bottom: 20px;
+    font-family: "Geist Mono"; font-size: 13px; letter-spacing: 0.05em; text-transform: uppercase;
+    font-weight: 600; color: #c3c5d8;
+  }
+  .slide.primary-bg .slide-meta { border-bottom-color: #b7c4ff; color: #dde1ff; }
+  .slide-meta .num { color: #b7c4ff; }
+  .slide.primary-bg .slide-meta .num { color: #ffffff; }
+  .accent-rule { width: 48px; height: 3px; background: #b7c4ff; margin-bottom: 16px; }
+  .slide.primary-bg .accent-rule { background: #ffffff; }
+  .sep-num {
+    font-size: 200px; line-height: 0.8; font-weight: 900;
+    letter-spacing: -0.06em; color: #b7c4ff;
+  }
+  .balance { text-wrap: balance; }
+</style>
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- TEMPLATE 10 — SECTION SEPARATOR
+     Use for: the full-bleed slide that introduces each of the
+     seven canonical sections.
+     Pattern: dark or primary-bg canvas, large Hanzi watermark in
+     the corner, slide-meta strip reading "Section divider · Section
+     0X of 07", an accent-rule, the giant `sep-num` (200px) paired
+     with a 76px section title and a 22px subtitle.
+     Alternate dark / tonal / primary-bg between sections to give
+     the deck visual rhythm. -->
+<!-- ============================================================ -->
+<section class="slide dark">
+  <div class="hanzi-bg" aria-hidden="true" style="right: -10%; top: -10%; font-size: 800px; color: #b7c4ff; opacity: 0.07;">行</div>
+  <div class="slide-meta">
+    <span><span class="num">SEC</span> · Section divider</span>
+    <span>Section 0X of 07</span>
+  </div>
+  <div class="slide-inner justify-center">
+    <div class="accent-rule"></div>
+    <span class="font-[Geist_Mono] text-[16px] tracking-[0.2em] uppercase text-primary-fixed-dim mb-stack-md inline-block">Section 0X</span>
+    <div class="flex items-end gap-stack-lg flex-wrap">
+      <div class="sep-num">0X</div>
+      <div class="min-w-[300px]">
+        <h2 class="text-[76px] leading-[0.95] tracking-tighter font-extrabold mb-stack-md balance">
+          Section title.
+        </h2>
+        <p class="text-[22px] text-outline-variant max-w-2xl">
+          One-line subtitle in plain English. What this section will cover.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

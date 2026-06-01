@@ -1,0 +1,275 @@
+[
+  {
+    "id": "p1i151",
+    "brand": "Longchamp",
+    "type": "content-cover",
+    "description": "Photo collage of a Longchamp summer 2025 'Live Green' campaign in a greenhouse setting, with metrics callouts for hashtag viewership, engagements, and sponsored notes.",
+    "tags": ["longchamp", "campaign", "metrics", "greenhouse", "summer-collection", "viewership"]
+  },
+  {
+    "id": "p1i152",
+    "brand": "generic",
+    "type": "chart",
+    "description": "Blue area line chart showing a trend rising to a peak around 06/01-06/02 then dropping sharply, dated from 05/21 to 06/05.",
+    "tags": ["area-chart", "line-graph", "trend", "blue", "data-visualization"]
+  },
+  {
+    "id": "p1i153",
+    "brand": "Marimekko",
+    "type": "platform-ui",
+    "description": "Xiaohongshu/RED app note from MARIMEKKO showing a red-haired woman in a pink striped top sitting on grass, with likes and comments visible.",
+    "tags": ["xiaohongshu", "marimekko", "red-app", "social-post", "stripes", "outdoor"]
+  },
+  {
+    "id": "p1i157",
+    "brand": "thisisneverthat",
+    "type": "brand-logo",
+    "description": "Black wordmark logo reading 'thisisneverthat' on a white background.",
+    "tags": ["thisisneverthat", "logo", "wordmark", "streetwear", "black"]
+  },
+  {
+    "id": "p1i159",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "A person in a dark jacket, black hat, and white jeans stands in profile leaning on a waterfront railing.",
+    "tags": ["menswear", "streetwear", "waterfront", "hat", "lifestyle"]
+  },
+  {
+    "id": "p1i160",
+    "brand": "generic",
+    "type": "kol-koc",
+    "description": "Close-up selfie of a young person with bleached hair, dark sunglasses, and a black tee resting a hand near their face.",
+    "tags": ["selfie", "sunglasses", "bleached-hair", "portrait", "influencer"]
+  },
+  {
+    "id": "p1i161",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Close-up of a hand on a concrete surface wearing a thin gold ring and a thin red string bracelet.",
+    "tags": ["ring", "bracelet", "gold", "red-string", "hand", "jewelry"]
+  },
+  {
+    "id": "p1i162",
+    "brand": "generic",
+    "type": "product",
+    "description": "A mirrored oval tray holding an assortment of gold and silver rings, pendants, and chain necklaces.",
+    "tags": ["jewelry", "rings", "necklaces", "gold", "silver", "tray"]
+  },
+  {
+    "id": "p1i163",
+    "brand": "Tmall",
+    "type": "platform-ui",
+    "description": "Flat-lay desk scene of black eyeglasses and pencils with a smartphone displaying the red Tmall logo on screen.",
+    "tags": ["tmall", "smartphone", "flat-lay", "eyeglasses", "pencils", "ecommerce"]
+  },
+  {
+    "id": "p1i165",
+    "brand": "Isabel Marant",
+    "type": "editorial",
+    "description": "Runway fashion show with a model walking down the catwalk in a black outfit under circular stage lights, flanked by a seated audience filming on phones.",
+    "tags": ["runway", "fashion-show", "catwalk", "stage-lights", "audience"]
+  },
+  {
+    "id": "p1i166",
+    "brand": "Missoma",
+    "type": "platform-ui",
+    "description": "Xiaohongshu/RED search results screen for 'missoma' showing the brand's gold jewelry product thumbnails and an official store banner.",
+    "tags": ["xiaohongshu", "missoma", "search-results", "jewelry", "gold", "red-app"]
+  },
+  {
+    "id": "p1i167",
+    "brand": "Missoma",
+    "type": "brand-logo",
+    "description": "Black 'MISSOMA' wordmark logo on a white background.",
+    "tags": ["missoma", "logo", "wordmark", "jewelry", "black"]
+  },
+  {
+    "id": "p1i168",
+    "brand": "generic",
+    "type": "other",
+    "description": "Empty smartphone mockup with a blank white screen on a transparent background.",
+    "tags": ["phone-mockup", "blank-screen", "template", "smartphone", "ui-chrome"]
+  },
+  {
+    "id": "p1i170",
+    "brand": "generic",
+    "type": "content-cover",
+    "description": "Vertical video thumbnail of a woman in a grey blazer with the overlaid text 'SELF' and Chinese caption, plus a creator handle and like count.",
+    "tags": ["video-thumbnail", "kol", "blazer", "self", "chinese-text", "social-post"]
+  },
+  {
+    "id": "p1i171",
+    "brand": "generic",
+    "type": "content-cover",
+    "description": "Vertical video thumbnail split between a girl drinking and a mother-daughter close-up, captioned about mother-daughter dialogue in Chinese.",
+    "tags": ["video-thumbnail", "mother-daughter", "social-post", "chinese-text", "lifestyle"]
+  },
+  {
+    "id": "p1i179",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "A woman in a denim shirt wears a gold necklace with a blue and gold heart pendant.",
+    "tags": ["necklace", "heart-pendant", "gold", "denim", "jewelry", "on-model"]
+  },
+  {
+    "id": "p1i180",
+    "brand": "generic",
+    "type": "kol-koc",
+    "description": "Smiling young woman in a white tank top wearing gold hoop earrings and a delicate layered necklace.",
+    "tags": ["portrait", "necklace", "hoop-earrings", "gold", "smiling", "influencer"]
+  },
+  {
+    "id": "p1i181",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "A woman in a green top wears a beaded choker necklace and a gold coin pendant necklace.",
+    "tags": ["choker", "pendant", "beaded", "gold", "jewelry", "on-model"]
+  },
+  {
+    "id": "p1i182",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "A woman in a white knit top wears a beaded necklace with a small gold pendant.",
+    "tags": ["necklace", "beaded", "gold-pendant", "knitwear", "jewelry", "on-model"]
+  },
+  {
+    "id": "p1i183",
+    "brand": "generic",
+    "type": "kol-koc",
+    "description": "A woman in narrow black sunglasses and a strapless top wears a black cord lariat necklace with a gold drop.",
+    "tags": ["sunglasses", "lariat-necklace", "gold", "portrait", "jewelry", "influencer"]
+  },
+  {
+    "id": "p1i184",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Close-up of a hand holding a white pearl beaded necklace with a small gold heart pendant against a maroon background.",
+    "tags": ["necklace", "pearl", "heart-pendant", "gold", "jewelry", "product"]
+  },
+  {
+    "id": "p1i185",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Close-up of a woman's neckline wearing a gold snake-chain necklace with a small yellow heart pendant.",
+    "tags": ["necklace", "snake-chain", "heart-pendant", "gold", "jewelry", "on-model"]
+  },
+  {
+    "id": "p1i186",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "A smiling woman in a straw hat and white top wears layered gold necklaces and bracelets outdoors.",
+    "tags": ["necklace", "bracelet", "gold", "straw-hat", "jewelry", "on-model"]
+  },
+  {
+    "id": "p1i187",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "A woman with hands raised to her neck wears a delicate beaded gold necklace, shown close-up.",
+    "tags": ["necklace", "beaded", "gold", "portrait", "jewelry", "on-model"]
+  },
+  {
+    "id": "p1i188",
+    "brand": "Agatha",
+    "type": "editorial",
+    "description": "Outdoor editorial of a woman in a denim vest and black hat wearing a long gold AGATHA coin sautoir necklace, with the AGATHA wordmark overlaid.",
+    "tags": ["agatha", "sautoir", "coin-necklace", "gold", "denim", "editorial"]
+  },
+  {
+    "id": "p1i191",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Full-length street style shot of a woman in a black top, grey trousers, and burgundy loafers holding a black bag.",
+    "tags": ["street-style", "loafers", "trousers", "handbag", "lifestyle", "on-model"]
+  },
+  {
+    "id": "p1i192",
+    "brand": "Marimekko",
+    "type": "product-on-model",
+    "description": "Two women laughing on a sofa wearing Marimekko Unikko poppy-print dresses, one black and one pink, with a matching red floral cushion.",
+    "tags": ["marimekko", "unikko", "poppy-print", "dress", "sofa", "lifestyle"]
+  },
+  {
+    "id": "p1i194",
+    "brand": "Marimekko",
+    "type": "platform-ui",
+    "description": "Xiaohongshu/RED video post from MARIMEKKO of a fashion show with a model in a colorful Unikko dress on pink steps, captioned about a Shanghai apm event.",
+    "tags": ["xiaohongshu", "marimekko", "unikko", "fashion-show", "shanghai", "red-app"]
+  },
+  {
+    "id": "p1i195",
+    "brand": "Marimekko",
+    "type": "platform-ui",
+    "description": "Xiaohongshu/RED post from MARIMEKKO showing a giant pink Unikko poppy floating beside Shanghai's Oriental Pearl Tower skyline.",
+    "tags": ["xiaohongshu", "marimekko", "unikko", "shanghai", "skyline", "red-app"]
+  },
+  {
+    "id": "p1i196",
+    "brand": "Rouje",
+    "type": "editorial",
+    "description": "A woman with curly hair in a black floral dress and boots sits at a bistro table in front of a Rouje 'R' floral backdrop.",
+    "tags": ["rouje", "floral-dress", "bistro", "editorial", "boots", "lifestyle"]
+  },
+  {
+    "id": "p1i198",
+    "brand": "Heytea",
+    "type": "product",
+    "description": "Two HEYTEA x Marimekko co-branded drink cups (one green, one white with Unikko illustration) staged on moss surrounded by white gardenia flowers.",
+    "tags": ["heytea", "marimekko", "co-branding", "drink-cup", "unikko", "gardenia"]
+  },
+  {
+    "id": "p1i199",
+    "brand": "Marimekko",
+    "type": "content-cover",
+    "description": "Stylized vertical poster of multiple Marimekko Unikko poppy flowers floating over the Shanghai Bund skyline.",
+    "tags": ["marimekko", "unikko", "shanghai", "bund", "skyline", "poster"]
+  },
+  {
+    "id": "p1i200",
+    "brand": "generic",
+    "type": "other",
+    "description": "Empty smartphone mockup with a blank white screen on a transparent background.",
+    "tags": ["phone-mockup", "blank-screen", "template", "smartphone", "ui-chrome"]
+  },
+  {
+    "id": "p1i201",
+    "brand": "Marimekko",
+    "type": "platform-ui",
+    "description": "Xiaohongshu/RED video post from MARIMEKKO showing a woman in an orange striped top sitting on a lawn holding a drink with a co-branded tote bag beside her.",
+    "tags": ["xiaohongshu", "marimekko", "stripes", "tote-bag", "outdoor", "red-app"]
+  },
+  {
+    "id": "p1i202",
+    "brand": "generic",
+    "type": "other",
+    "description": "Empty smartphone mockup with a blank white screen on a transparent background.",
+    "tags": ["phone-mockup", "blank-screen", "template", "smartphone", "ui-chrome"]
+  },
+  {
+    "id": "p1i203",
+    "brand": "Mackage",
+    "type": "platform-ui",
+    "description": "Xiaohongshu/RED brand profile post from MACKAGE showing a male model in a blue jacket in a mountain meadow for the 2024 spring/summer collection.",
+    "tags": ["xiaohongshu", "mackage", "jacket", "blue", "spring-summer", "red-app"]
+  },
+  {
+    "id": "p1i204",
+    "brand": "Mackage",
+    "type": "content-cover",
+    "description": "MACKAGE 2024 spring/summer campaign image of a male model in a blue hooded jacket standing in a green mountain meadow with overlaid Chinese title.",
+    "tags": ["mackage", "jacket", "blue", "spring-summer", "mountain", "campaign"]
+  },
+  {
+    "id": "p1i205",
+    "brand": "Mackage",
+    "type": "brand-logo",
+    "description": "Black 'MACKAGE' wordmark logo on a white background.",
+    "tags": ["mackage", "logo", "wordmark", "outerwear", "black"]
+  },
+  {
+    "id": "p1i206",
+    "brand": "De'Longhi",
+    "type": "product",
+    "description": "De'Longhi EC9255 semi-automatic espresso machine staged on a kitchen counter with a yellow kettle, oranges, and iced coffee, with Chinese marketing copy.",
+    "tags": ["delonghi", "espresso-machine", "kettle", "kitchen", "coffee", "product-shot"]
+  }
+]

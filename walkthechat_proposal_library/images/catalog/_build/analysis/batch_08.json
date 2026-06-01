@@ -1,0 +1,275 @@
+[
+  {
+    "id": "p3i108",
+    "brand": "Rouje",
+    "type": "content-cover",
+    "description": "Xiaohongshu note cover for Rouje's summer swimwear series showing a woman in a white tee and striped bikini bottom outdoors with bold 'Rouje' typography.",
+    "tags": ["xiaohongshu", "swimwear", "summer", "editorial", "note-cover"]
+  },
+  {
+    "id": "p3i109",
+    "brand": "Missoma",
+    "type": "platform-ui",
+    "description": "Xiaohongshu profile grid of Missoma showing multiple gold and pearl jewelry product photos with a 'new must-have pearl pieces' caption.",
+    "tags": ["xiaohongshu", "jewelry", "pearl", "gold", "product-grid"]
+  },
+  {
+    "id": "p3i110",
+    "brand": "Marimekko",
+    "type": "content-cover",
+    "description": "Marimekko social post collage of red-and-white printed apparel and homeware (tee, tote, mug, sweatshirt) around a bold '24' graphic with the Marimekko wordmark.",
+    "tags": ["marimekko", "apparel", "homeware", "red-white", "print"]
+  },
+  {
+    "id": "p3i111",
+    "brand": "Missoma",
+    "type": "platform-ui",
+    "description": "Xiaohongshu note featuring a gold-and-pearl Missoma knot bracelet on a blue surface beside a 'Win Win Win' giveaway caption.",
+    "tags": ["xiaohongshu", "bracelet", "pearl", "gold", "giveaway"]
+  },
+  {
+    "id": "p3i112",
+    "brand": "generic",
+    "type": "other",
+    "description": "Line-art icon of a hand holding a wrapped gift box with a bow.",
+    "tags": ["icon", "line-art", "gift", "navy", "hand"]
+  },
+  {
+    "id": "p3i114",
+    "brand": "generic",
+    "type": "other",
+    "description": "Line-art icon of an open book with a lightbulb above it.",
+    "tags": ["icon", "line-art", "book", "lightbulb", "navy"]
+  },
+  {
+    "id": "p3i116",
+    "brand": "generic",
+    "type": "other",
+    "description": "Line-art icon of a browser window labeled 'Ads' with a dollar coin, representing paid advertising.",
+    "tags": ["icon", "line-art", "ads", "dollar", "navy"]
+  },
+  {
+    "id": "p3i118",
+    "brand": "generic",
+    "type": "other",
+    "description": "Line-art icon of a person inside a network hub with connected nodes radiating outward.",
+    "tags": ["icon", "line-art", "network", "person", "navy"]
+  },
+  {
+    "id": "p3i125",
+    "brand": "generic",
+    "type": "platform-ui",
+    "description": "Douyin video screenshot of a woman in a white shirt touching her neck while wearing layered gold necklaces and gold earrings, with like and comment counts visible.",
+    "tags": ["douyin", "jewelry", "necklace", "kol", "video-ui"]
+  },
+  {
+    "id": "p3i126",
+    "brand": "generic",
+    "type": "other",
+    "description": "Mockup of a black smartphone with a blank white screen on a white background.",
+    "tags": ["mockup", "smartphone", "blank-screen", "device", "white"]
+  },
+  {
+    "id": "p3i127",
+    "brand": "generic",
+    "type": "platform-ui",
+    "description": "Xiaohongshu note showing a smiling woman in a white shirt resting her chin on her hand at a cafe, wearing layered beaded necklaces, with a 'buy same item' price tag.",
+    "tags": ["xiaohongshu", "kol", "necklace", "lifestyle", "note-ui"]
+  },
+  {
+    "id": "p3i128",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Moody lifestyle photo of a man reclining on a white sofa holding a black leather top-handle bag, with sunglasses resting beside it.",
+    "tags": ["leather-bag", "male-model", "lifestyle", "editorial", "sofa"]
+  },
+  {
+    "id": "p3i129",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Editorial photo of a woman in a black knit vest over a white shirt and black trousers seated against a dark background holding a black leather bag.",
+    "tags": ["leather-bag", "female-model", "monochrome", "editorial", "minimal"]
+  },
+  {
+    "id": "p3i130",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Outdoor lifestyle photo of a woman in a white top and black trousers seated on stone steps with a white tote bag, hand to her chin.",
+    "tags": ["tote-bag", "female-model", "lifestyle", "outdoor", "neutral"]
+  },
+  {
+    "id": "p3i131",
+    "brand": "Agatha",
+    "type": "platform-ui",
+    "description": "Xiaohongshu profile 'notes' grid for Agatha showing four lifestyle thumbnails of a woman in white shirts styled for different occasions.",
+    "tags": ["xiaohongshu", "agatha", "kol", "lifestyle", "note-grid"]
+  },
+  {
+    "id": "p3i132",
+    "brand": "Agatha",
+    "type": "platform-ui",
+    "description": "Xiaohongshu note from Agatha showing a woman in a white shirt and jeans seated outdoors at a cafe in a French-casual summer style.",
+    "tags": ["xiaohongshu", "agatha", "kol", "lifestyle", "french-style"]
+  },
+  {
+    "id": "p3i133",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Lifestyle photo of a woman in a black leather jacket seated at a cafe table by a window, with a dark handle bag beside her.",
+    "tags": ["leather-jacket", "female-model", "cafe", "lifestyle", "handbag"]
+  },
+  {
+    "id": "p3i134",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Lifestyle photo of a woman in a black blazer, floral dress and floral headpiece seated against a stone wall holding a brown shoulder bag.",
+    "tags": ["floral-dress", "female-model", "blazer", "lifestyle", "shoulder-bag"]
+  },
+  {
+    "id": "p3i135",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Lifestyle photo of a woman in a black sleeveless top and white skirt standing in a doorway with green shutters holding a small clutch.",
+    "tags": ["female-model", "lifestyle", "doorway", "neutral", "clutch"]
+  },
+  {
+    "id": "p3i139",
+    "brand": "generic",
+    "type": "product",
+    "description": "Studio product shot of a tan/blush leather top-handle tote bag on a plain background.",
+    "tags": ["leather-bag", "tote", "tan", "product-shot", "handbag"]
+  },
+  {
+    "id": "p3i140",
+    "brand": "generic",
+    "type": "product",
+    "description": "Studio product shot of a navy-blue duffel/boston-style bag on a plain background.",
+    "tags": ["leather-bag", "duffel", "navy", "product-shot", "handbag"]
+  },
+  {
+    "id": "p3i141",
+    "brand": "Motherhouse",
+    "type": "platform-ui",
+    "description": "Xiaohongshu note from Motherhouse showing hands holding a tan leather Boston bag against a camel coat, captioned about a Japanese minimalist large-capacity bag.",
+    "tags": ["xiaohongshu", "motherhouse", "leather-bag", "boston-bag", "note-ui"]
+  },
+  {
+    "id": "p3i143",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Full-body cutout of a woman in a green jacket and white trousers holding a brown handbag, face partly obscured by an overlay.",
+    "tags": ["female-model", "cutout", "handbag", "casual", "lifestyle"]
+  },
+  {
+    "id": "p3i144",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Full-body cutout of a woman in a navy and red layered outfit with a beret holding a brown leather bag.",
+    "tags": ["female-model", "cutout", "handbag", "layered", "beret"]
+  },
+  {
+    "id": "p3i145",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Full-body cutout of a woman in a white outfit and headscarf holding a red shoulder bag.",
+    "tags": ["female-model", "cutout", "red-bag", "white-outfit", "lifestyle"]
+  },
+  {
+    "id": "p3i146",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Full-body cutout of a person seated cross-legged in a navy varsity sweatshirt and beanie holding a phone, with a brown leather bag beside them.",
+    "tags": ["model", "cutout", "leather-bag", "varsity", "casual"]
+  },
+  {
+    "id": "p3i147",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Full-body cutout of a woman in a tweed jacket, orange top and wide blue jeans holding a tan leather bag.",
+    "tags": ["female-model", "cutout", "leather-bag", "tweed", "denim"]
+  },
+  {
+    "id": "p3i148",
+    "brand": "generic",
+    "type": "other",
+    "description": "Line-art icon of a dollar coin encircled by three rotating arrows, representing money flow or recurring revenue.",
+    "tags": ["icon", "line-art", "dollar", "arrows", "navy"]
+  },
+  {
+    "id": "p3i150",
+    "brand": "WalktheChat",
+    "type": "platform-ui",
+    "description": "WalktheChat 'Social listening Dashboard' web UI showing brand search, analyzed-article and comment metrics, pros/cons, influencer list and city/demographic stats.",
+    "tags": ["walkthechat", "dashboard", "social-listening", "analytics", "ui"]
+  },
+  {
+    "id": "p3i151",
+    "brand": "generic",
+    "type": "kol-koc",
+    "description": "Selfie of a young woman with blue eye makeup wearing a chunky silver chain necklace and a white tee, timestamped 2020-11-11.",
+    "tags": ["kol", "selfie", "silver-necklace", "makeup", "portrait"]
+  },
+  {
+    "id": "p3i152",
+    "brand": "Urban Sophistication",
+    "type": "platform-ui",
+    "description": "Xiaohongshu note from Urban Sophistication showing a close-up of a woman's face and hand wearing chunky enamel logo rings with a heart motif.",
+    "tags": ["xiaohongshu", "urban-sophistication", "rings", "kol", "note-ui"]
+  },
+  {
+    "id": "p3i153",
+    "brand": "generic",
+    "type": "editorial",
+    "description": "Editorial photo of a woman in a green ruffled dress and fishnet gloves leaning in a red-framed window, wearing statement crystal jewelry, watermarked 'theBallroom'.",
+    "tags": ["editorial", "jewelry", "crystal", "green-dress", "fashion"]
+  },
+  {
+    "id": "p3i154",
+    "brand": "Monica Vinader",
+    "type": "chart",
+    "description": "Competitor overview table titled 'Y24 RED Livestreaming Performance' comparing Monica Vinader and KKLUE on GMV, livestream count, bestsellers and key sales drivers.",
+    "tags": ["chart", "competitor-table", "livestream", "monica-vinader", "kklue"]
+  },
+  {
+    "id": "p3i155",
+    "brand": "Longchamp",
+    "type": "chart",
+    "description": "WalktheChat case-study slide for Longchamp's summer 2025 'Live Green!' collection showing campaign KPIs (~3M views, 130K+ engagements, 45 sponsored notes) beside green lifestyle photos.",
+    "tags": ["longchamp", "campaign", "kpi", "case-study", "green"]
+  },
+  {
+    "id": "p3i156",
+    "brand": "generic",
+    "type": "editorial",
+    "description": "Close-up campaign photo of a man's face with his hand to it, wearing a square silver signet ring and matching square silver earring plus a silver chain.",
+    "tags": ["editorial", "jewelry", "silver-ring", "male-model", "campaign"]
+  },
+  {
+    "id": "p3i157",
+    "brand": "generic",
+    "type": "chart",
+    "description": "Blue area line chart tracking a single metric daily from 05/21 to 06/05, peaking around 06/01.",
+    "tags": ["chart", "line-graph", "blue", "trend", "timeline"]
+  },
+  {
+    "id": "p3i158",
+    "brand": "Marimekko",
+    "type": "platform-ui",
+    "description": "Xiaohongshu note from Marimekko showing a woman in a pink-striped Kioski sweater seated on a picnic blanket in a park with a woven bag, captioned about autumn-winter stripes.",
+    "tags": ["xiaohongshu", "marimekko", "kioski", "stripes", "note-ui"]
+  },
+  {
+    "id": "p3i162",
+    "brand": "thisisneverthat",
+    "type": "brand-logo",
+    "description": "Black 'thisisneverthat' wordmark logo on a white background.",
+    "tags": ["logo", "wordmark", "thisisneverthat", "streetwear", "black"]
+  },
+  {
+    "id": "p3i164",
+    "brand": "thisisneverthat",
+    "type": "product-on-model",
+    "description": "Streetwear lookbook photo of a man in a black jacket, white trousers and black hat standing at a waterfront railing facing away.",
+    "tags": ["streetwear", "male-model", "lookbook", "waterfront", "lifestyle"]
+  }
+]

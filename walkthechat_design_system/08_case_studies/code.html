@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>WalktheChat — Case study slide template</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet" />
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "background": "#f9f9fb",
+          "surface": "#f9f9fb",
+          "surface-dim": "#d9dadc",
+          "surface-container-low": "#f3f3f5",
+          "on-surface": "#1a1c1d",
+          "outline-variant": "#c3c5d8",
+          "primary": "#003cc1",
+          "on-primary": "#ffffff",
+          "primary-fixed-dim": "#b7c4ff",
+          "ink-subtle": "#1C1C1E",
+          "ink": "#0A0A0A",
+          "border-light": "#E8E8EC",
+          "text-secondary": "#4A4A4F",
+          "text-metadata": "#8E8E93"
+        },
+        borderRadius: { DEFAULT: "0px", none: "0px" },
+        spacing: {
+          "gutter-y": "40px", "gutter-x": "56px", "section-gap": "48px",
+          "stack-sm": "8px", "stack-md": "16px", "stack-lg": "28px", "unit": "8px"
+        }
+      }
+    }
+  };
+</script>
+<style>
+  body {
+    font-family: "Geist", -apple-system, system-ui, sans-serif;
+    background: #d9dadc;
+    margin: 0;
+    padding: 24px 0;
+  }
+  .slide {
+    width: 100%; max-width: 1600px; aspect-ratio: 16 / 9;
+    margin: 24px auto; padding: 36px 56px;
+    position: relative; display: flex; flex-direction: column;
+    border: 1px solid #E8E8EC; overflow: hidden; background: #ffffff;
+  }
+  .slide-inner {
+    position: relative; z-index: 2; flex: 1;
+    display: flex; flex-direction: column;
+    width: 100%; margin: 0 auto; min-height: 0;
+  }
+  .slide-meta {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    border-bottom: 2px solid #0A0A0A; padding-bottom: 14px; margin-bottom: 20px;
+    font-family: "Geist Mono"; font-size: 13px; letter-spacing: 0.05em; text-transform: uppercase;
+    font-weight: 600;
+  }
+  .slide-meta .num { color: #003cc1; }
+  .accent-rule { width: 48px; height: 3px; background: #003cc1; margin-bottom: 16px; }
+  .pill {
+    display: inline-block;
+    font-family: "Geist Mono"; font-size: 11px; font-weight: 600;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    padding: 6px 12px; background: #003cc1; color: #ffffff;
+  }
+  .placeholder-img {
+    width: 100%; height: 100%; max-height: 540px;
+    border: 1px solid #E8E8EC; background: repeating-linear-gradient(
+      45deg, #f3f3f5, #f3f3f5 16px, #eeeef0 16px, #eeeef0 32px
+    );
+    display: flex; align-items: center; justify-content: center;
+    color: #8E8E93;
+    font-family: "Geist Mono"; font-size: 12px; letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .balance { text-wrap: balance; }
+</style>
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- TEMPLATE 08 — CASE STUDY (FLAGSHIP, FULL-DEPTH)
+     Use for: the dedicated case-study slides in section 7.
+     Pattern: 12-column grid. Col 1 (5/12): pill, headline, intro
+     paragraph, services-delivered list. Col 2 (3/12): portrait
+     image at max-height 540px. Col 3 (4/12): ink card with up to
+     four large stats. Always run `file path/to/image.jpeg` before
+     placing the image — if landscape, switch the column split. -->
+<!-- ============================================================ -->
+<section class="slide">
+  <div class="slide-meta">
+    <span><span class="num">07·A</span> · Case 01, [Brand]</span>
+    <span>The closest [vertical] playbook</span>
+  </div>
+  <div class="slide-inner">
+    <div class="accent-rule"></div>
+    <div class="grid grid-cols-12 gap-stack-md">
+      <div class="col-span-5 flex flex-col">
+        <span class="pill mb-stack-sm">[Vertical] · [Engagement type]</span>
+        <h2 class="text-[40px] leading-[1.05] tracking-tighter font-bold mb-stack-sm balance">
+          The one-line outcome that summarises the engagement.
+        </h2>
+        <p class="text-[18px] text-text-secondary mb-stack-md">
+          One paragraph of context. Why this brand is the closest comparable. What is similar in aesthetic, audience, AOV, or sequencing to the client's situation.
+        </p>
+        <h3 class="text-[13px] font-bold mb-stack-sm uppercase tracking-wider text-primary">Services delivered</h3>
+        <ul class="space-y-1 text-[16px] text-text-secondary">
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Service line 1</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Service line 2</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Service line 3</li>
+          <li class="flex gap-2"><span class="text-primary font-[Geist_Mono]">→</span>Service line 4</li>
+        </ul>
+      </div>
+      <div class="col-span-3 flex items-stretch">
+        <div class="placeholder-img">Portrait image · max-h 540px</div>
+      </div>
+      <div class="col-span-4">
+        <div class="bg-ink text-on-primary p-stack-md h-full">
+          <div class="font-[Geist_Mono] text-[13px] uppercase tracking-widest text-primary-fixed-dim mb-stack-md">Results</div>
+          <div class="space-y-stack-md">
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">102K</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Brand account followers</div>
+            </div>
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">128K</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Founder account followers</div>
+            </div>
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">300%</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Faster growth than competitors</div>
+            </div>
+            <div>
+              <div class="text-[44px] font-extrabold tracking-tighter leading-none text-primary-fixed-dim">103K</div>
+              <div class="font-[Geist_Mono] text-[12px] uppercase tracking-widest text-outline-variant mt-1">Single-campaign engagement</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

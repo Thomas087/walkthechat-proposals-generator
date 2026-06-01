@@ -1,0 +1,275 @@
+[
+  {
+    "id": "p2i196",
+    "brand": "Mackage",
+    "type": "product-on-model",
+    "description": "Woman in an olive utility vest and white midi skirt poses mid-step on a European street outside a cafe, with a whippet dog beside her.",
+    "tags": ["street-style", "olive-vest", "white-skirt", "lifestyle", "dog"]
+  },
+  {
+    "id": "p2i198",
+    "brand": "Mackage",
+    "type": "content-cover",
+    "description": "Three-panel social cover with the Mackage wordmark and Chinese text showing models in white knit jackets and a brown dress.",
+    "tags": ["mackage", "triptych", "knitwear", "white-jacket", "social-cover"]
+  },
+  {
+    "id": "p2i199",
+    "brand": "Mackage",
+    "type": "product-on-model",
+    "description": "Woman in a cream quilted vest over a white shirt and brown shorts stands inside a rustic coffee shop holding a tan handbag.",
+    "tags": ["cream-vest", "quilted", "coffee-shop", "street-style", "handbag"]
+  },
+  {
+    "id": "p2i200",
+    "brand": "Mackage",
+    "type": "product-on-model",
+    "description": "Woman in a green quilted vest, black knit beanie and wide white trousers leans against a metal post in a park pavilion.",
+    "tags": ["green-vest", "quilted", "beanie", "white-trousers", "lifestyle"]
+  },
+  {
+    "id": "p2i201",
+    "brand": "Agatha",
+    "type": "editorial",
+    "description": "Woman in a black hat and denim vest layered with gold coin-medallion long necklaces poses outdoors in tall grass, with the AGATHA wordmark overlaid.",
+    "tags": ["agatha", "gold-necklace", "denim", "jewelry", "outdoor"]
+  },
+  {
+    "id": "p2i204",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Woman in a black long-sleeve top and grey tailored trousers with brown loafers and a black bag stands on stone steps in street-style.",
+    "tags": ["street-style", "grey-trousers", "black-top", "loafers", "minimal"]
+  },
+  {
+    "id": "p2i205",
+    "brand": "Marimekko",
+    "type": "product-on-model",
+    "description": "Two women on a sofa wear a black Unikko poppy-print dress and a pink poppy-print dress with matching floral cushions.",
+    "tags": ["marimekko", "unikko", "floral-print", "pink", "lifestyle"]
+  },
+  {
+    "id": "p2i207",
+    "brand": "Marimekko",
+    "type": "platform-ui",
+    "description": "Xiaohongshu video post showing a model in a Marimekko colorblock cape at a runway show on the pink-painted Shanghai apm stairs, with app UI overlay.",
+    "tags": ["xiaohongshu", "marimekko", "runway", "app-ui", "shanghai"]
+  },
+  {
+    "id": "p2i208",
+    "brand": "Marimekko",
+    "type": "platform-ui",
+    "description": "Xiaohongshu video post showing a giant fluffy pink Marimekko poppy installation in front of the Shanghai Oriental Pearl Tower skyline, with app UI overlay.",
+    "tags": ["xiaohongshu", "marimekko", "poppy", "shanghai", "installation"]
+  },
+  {
+    "id": "p2i209",
+    "brand": "Rouje",
+    "type": "editorial",
+    "description": "Woman with long wavy hair in a black floral dress and black boots sits at a bistro table in front of a floral backdrop with a large stylized R logo.",
+    "tags": ["rouje", "floral-dress", "bistro", "editorial", "parisian"]
+  },
+  {
+    "id": "p2i211",
+    "brand": "HEYTEA",
+    "type": "product",
+    "description": "Two HEYTEA x Marimekko co-branded paper drink cups in green and white with poppy-girl illustration, staged on moss among white gardenia flowers.",
+    "tags": ["heytea", "marimekko", "co-branding", "drink-cup", "flowers"]
+  },
+  {
+    "id": "p2i212",
+    "brand": "Marimekko",
+    "type": "content-cover",
+    "description": "Vertical poster of colorful Marimekko poppy flowers floating over the Shanghai Lujiazui skyline along the river.",
+    "tags": ["marimekko", "poppy", "shanghai", "skyline", "poster"]
+  },
+  {
+    "id": "p2i213",
+    "brand": "generic",
+    "type": "other",
+    "description": "Blank white smartphone mockup with a notch, no screen content.",
+    "tags": ["phone-mockup", "blank-screen", "device", "template"]
+  },
+  {
+    "id": "p2i214",
+    "brand": "Marimekko",
+    "type": "platform-ui",
+    "description": "Video still of a woman in an orange-striped shirt sitting on grass holding a drink, with a Marimekko shopping bag and account watermark.",
+    "tags": ["marimekko", "video-still", "lifestyle", "shopping-bag", "park"]
+  },
+  {
+    "id": "p2i215",
+    "brand": "generic",
+    "type": "other",
+    "description": "Blank white smartphone mockup with a notch, no screen content.",
+    "tags": ["phone-mockup", "blank-screen", "device", "template"]
+  },
+  {
+    "id": "p2i216",
+    "brand": "Mackage",
+    "type": "platform-ui",
+    "description": "Xiaohongshu note detail screen showing a male model in a blue Mackage spring jacket in a meadow, with like and comment counts.",
+    "tags": ["xiaohongshu", "mackage", "blue-jacket", "app-ui", "kol"]
+  },
+  {
+    "id": "p2i217",
+    "brand": "Mackage",
+    "type": "editorial",
+    "description": "Male celebrity in a blue Mackage hooded jacket stands in an alpine meadow for the 2024 spring/summer campaign with Chinese campaign text overlay.",
+    "tags": ["mackage", "blue-jacket", "campaign", "celebrity", "alpine"]
+  },
+  {
+    "id": "p2i218",
+    "brand": "Mackage",
+    "type": "brand-logo",
+    "description": "Black MACKAGE wordmark logo on a white background.",
+    "tags": ["mackage", "logo", "wordmark", "black", "fashion"]
+  },
+  {
+    "id": "p2i219",
+    "brand": "De'Longhi",
+    "type": "product",
+    "description": "De'Longhi EC9255 semi-automatic espresso machine with a yellow kettle, citrus and an iced coffee styled on a kitchen counter with Chinese text.",
+    "tags": ["delonghi", "espresso-machine", "kitchen", "coffee", "appliance"]
+  },
+  {
+    "id": "p2i220",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Yellow-orange Le Creuset pumpkin-shaped cocotte on a wooden table among autumn leaves in a Halloween-themed scene with Chinese promo text.",
+    "tags": ["le-creuset", "pumpkin-pot", "halloween", "cookware", "autumn"]
+  },
+  {
+    "id": "p2i222",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Le Creuset enameled cast-iron cookware in red and blue with cooked dishes, bread and tomatoes staged on a table against a red background.",
+    "tags": ["le-creuset", "cookware", "cast-iron", "red", "food-styling"]
+  },
+  {
+    "id": "p2i223",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Le Creuset red round casserole and cream plate styled with a Chinese lantern and wheat against a red grid backdrop, with logo at top.",
+    "tags": ["le-creuset", "cookware", "red", "lantern", "chinese-new-year"]
+  },
+  {
+    "id": "p2i224",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Le Creuset banner with a red casserole on a table set for tea by a window with a red Chinese-style courtyard view and logo at left.",
+    "tags": ["le-creuset", "cookware", "red", "chinese-new-year", "banner"]
+  },
+  {
+    "id": "p2i225",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Le Creuset banner showing a red round casserole held in a cloth with plated food, rosemary and ornaments on a red surface, with logo at left.",
+    "tags": ["le-creuset", "cookware", "red", "food-styling", "banner"]
+  },
+  {
+    "id": "p2i226",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Red Le Creuset oval enameled cast-iron Dutch oven with lid on a white background.",
+    "tags": ["le-creuset", "cookware", "cast-iron", "red", "dutch-oven"]
+  },
+  {
+    "id": "p2i227",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Yellow-orange Le Creuset pumpkin-shaped cocotte among gourds and leaves in a moody Halloween scene with logo and Chinese promo text.",
+    "tags": ["le-creuset", "pumpkin-pot", "halloween", "cookware", "autumn"]
+  },
+  {
+    "id": "p2i228",
+    "brand": "Allbirds",
+    "type": "product",
+    "description": "Pair of pale Allbirds knit sneakers floating on a swirling smoke background with the Allbirds wordmark.",
+    "tags": ["allbirds", "sneakers", "knit", "smoke", "footwear"]
+  },
+  {
+    "id": "p2i229",
+    "brand": "Allbirds",
+    "type": "product",
+    "description": "Grey Allbirds mid-top trail shoe on a mossy rock against a snowy mountain backdrop with the Allbirds wordmark.",
+    "tags": ["allbirds", "trail-shoe", "grey", "mountain", "footwear"]
+  },
+  {
+    "id": "p2i230",
+    "brand": "Le Creuset",
+    "type": "product",
+    "description": "Le Creuset cookware in red, blue and orange with cooked dishes, bread and tomatoes styled on a table against a deep red background.",
+    "tags": ["le-creuset", "cookware", "cast-iron", "red", "food-styling"]
+  },
+  {
+    "id": "p3i023",
+    "brand": "Tom Wood",
+    "type": "editorial",
+    "description": "Close-up of a woman in a black top biting layered black beaded necklaces, cropped at the nose.",
+    "tags": ["tom-wood", "black-beads", "jewelry", "editorial", "necklace"]
+  },
+  {
+    "id": "p3i024",
+    "brand": "Tom Wood",
+    "type": "editorial",
+    "description": "Profile of a woman in black with a sleek bun wearing layered black beaded necklaces against a grey concrete wall.",
+    "tags": ["tom-wood", "black-beads", "jewelry", "editorial", "profile"]
+  },
+  {
+    "id": "p3i025",
+    "brand": "generic",
+    "type": "other",
+    "description": "Beijing CBD skyline at golden hour featuring the China Zun, CCTV Headquarters and surrounding towers above low-rise housing.",
+    "tags": ["beijing", "skyline", "cityscape", "cbd", "sunset"]
+  },
+  {
+    "id": "p3i026",
+    "brand": "Xigua Video",
+    "type": "brand-logo",
+    "description": "Xigua Video app icon with a red play button on white and the Chinese name below.",
+    "tags": ["xigua-video", "app-icon", "logo", "red", "platform"]
+  },
+  {
+    "id": "p3i028",
+    "brand": "Fortnum & Mason",
+    "type": "brand-logo",
+    "description": "Black Fortnum & Mason wordmark logo with 'EST 1707' on a white background.",
+    "tags": ["fortnum-mason", "logo", "wordmark", "black", "heritage"]
+  },
+  {
+    "id": "p3i031",
+    "brand": "Louis Vuitton",
+    "type": "brand-logo",
+    "description": "Black Louis Vuitton LV monogram and wordmark logo on a white background.",
+    "tags": ["louis-vuitton", "logo", "monogram", "black", "luxury"]
+  },
+  {
+    "id": "p3i032",
+    "brand": "Chaumet",
+    "type": "brand-logo",
+    "description": "Navy Chaumet Paris wordmark logo with a crown emblem on a white background.",
+    "tags": ["chaumet", "logo", "wordmark", "navy", "jewelry"]
+  },
+  {
+    "id": "p3i034",
+    "brand": "Bauerfeind",
+    "type": "brand-logo",
+    "description": "Blue Bauerfeind wordmark logo with a stylized B icon on a white background.",
+    "tags": ["bauerfeind", "logo", "wordmark", "blue", "medical"]
+  },
+  {
+    "id": "p3i035",
+    "brand": "Bosch",
+    "type": "brand-logo",
+    "description": "Bosch logo with the circular anchor emblem and red wordmark on a white background.",
+    "tags": ["bosch", "logo", "wordmark", "red", "appliance"]
+  },
+  {
+    "id": "p3i039",
+    "brand": "Andros",
+    "type": "brand-logo",
+    "description": "Red Andros Asia wordmark logo in a red banner shape on a white background.",
+    "tags": ["andros", "logo", "wordmark", "red", "food"]
+  }
+]

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>WalktheChat — Contact end-slide template</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet" />
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "background": "#f9f9fb",
+          "surface-dim": "#d9dadc",
+          "outline-variant": "#c3c5d8",
+          "primary": "#003cc1",
+          "on-primary": "#ffffff",
+          "primary-fixed-dim": "#b7c4ff",
+          "ink-subtle": "#1C1C1E",
+          "ink": "#0A0A0A",
+          "border-light": "#E8E8EC",
+          "text-secondary": "#4A4A4F",
+          "text-metadata": "#8E8E93"
+        },
+        borderRadius: { DEFAULT: "0px", none: "0px" },
+        spacing: {
+          "gutter-y": "40px", "gutter-x": "56px", "section-gap": "48px",
+          "stack-sm": "8px", "stack-md": "16px", "stack-lg": "28px", "unit": "8px"
+        }
+      }
+    }
+  };
+</script>
+<style>
+  body {
+    font-family: "Geist", -apple-system, system-ui, sans-serif;
+    background: #d9dadc;
+    margin: 0;
+    padding: 24px 0;
+  }
+  .slide {
+    width: 100%; max-width: 1600px; aspect-ratio: 16 / 9;
+    margin: 24px auto; padding: 36px 56px;
+    position: relative; display: flex; flex-direction: column;
+    border: 1px solid #E8E8EC; overflow: hidden; background: #ffffff;
+  }
+  .slide.dark { background: #0A0A0A; color: #ffffff; border-color: #1C1C1E; }
+  .hanzi-bg {
+    position: absolute;
+    font-family: "Noto Sans SC"; font-weight: 900; line-height: 1;
+    pointer-events: none; user-select: none; z-index: 0;
+  }
+  .slide-inner {
+    position: relative; z-index: 2; flex: 1;
+    display: flex; flex-direction: column;
+    width: 100%; margin: 0 auto; min-height: 0;
+  }
+  .slide-meta {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    border-bottom: 2px solid #c3c5d8; padding-bottom: 14px; margin-bottom: 20px;
+    font-family: "Geist Mono"; font-size: 13px; letter-spacing: 0.05em; text-transform: uppercase;
+    font-weight: 600; color: #c3c5d8;
+  }
+  .slide-meta .num { color: #b7c4ff; }
+  .accent-rule { width: 48px; height: 3px; background: #b7c4ff; margin-bottom: 16px; }
+  .balance { text-wrap: balance; }
+</style>
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- TEMPLATE 06 — CONTACT END-SLIDE
+     Mirrors the closing slide every handwritten WalktheChat
+     proposal uses: "CONTACT US" + info@walkthechat.com. Nothing
+     more. No per-individual cards, no validity panel, no
+     engagement-lead line — the handwritten decks deliberately
+     close with a single address.
+     Pattern: dark canvas, decorative Hanzi watermark, eyebrow
+     mono label, giant "Contact us." headline, the email displayed
+     at the same scale as a hero numeral, one office-list line. -->
+<!-- ============================================================ -->
+<section class="slide dark">
+  <div class="hanzi-bg" aria-hidden="true" style="right: -10%; bottom: -22%; font-size: 820px; color: #b7c4ff; opacity: 0.08;">谢</div>
+  <div class="slide-meta">
+    <span><span class="num">END</span> · Contact us</span>
+    <span>Thank you</span>
+  </div>
+  <div class="slide-inner justify-center">
+    <div class="accent-rule"></div>
+    <span class="font-[Geist_Mono] text-[16px] tracking-[0.2em] uppercase text-primary-fixed-dim mb-stack-md inline-block">Contact us</span>
+    <h2 class="text-[140px] leading-[0.85] tracking-tighter font-extrabold mb-stack-lg balance">
+      Contact us.
+    </h2>
+    <a href="mailto:info@walkthechat.com" class="font-[Geist_Mono] text-[64px] font-medium leading-none tracking-tight text-primary-fixed-dim hover:text-white transition-colors inline-block mb-stack-lg">
+      info@walkthechat.com
+    </a>
+    <div class="font-[Geist_Mono] text-[16px] tracking-[0.15em] uppercase text-outline-variant border-t border-ink-subtle pt-stack-md inline-block">
+      Paris · Shanghai · Hangzhou
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

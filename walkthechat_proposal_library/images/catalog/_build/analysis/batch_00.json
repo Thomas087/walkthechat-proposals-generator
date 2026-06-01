@@ -1,0 +1,275 @@
+[
+  {
+    "id": "p1i023",
+    "brand": "Emanuele Bicocchi",
+    "type": "editorial",
+    "description": "Extreme close-up of a model's face holding a string of green-and-silver beaded jewelry between her lips.",
+    "tags": ["jewelry", "beads", "green", "silver", "close-up", "editorial"]
+  },
+  {
+    "id": "p1i024",
+    "brand": "Emanuele Bicocchi",
+    "type": "product-on-model",
+    "description": "Profile of a woman in black crouching outdoors wearing long black beaded necklaces and a silver earring.",
+    "tags": ["necklace", "black-beads", "earring", "silver", "moody", "lifestyle"]
+  },
+  {
+    "id": "p1i025",
+    "brand": "Emanuele Bicocchi",
+    "type": "editorial",
+    "description": "Close-up of a face biting a gold Maltese-cross signet ring held between the teeth.",
+    "tags": ["ring", "gold", "maltese-cross", "lips", "close-up", "editorial"]
+  },
+  {
+    "id": "p1i026",
+    "brand": "generic",
+    "type": "editorial",
+    "description": "Beijing CBD skyline at sunset with the CCTV Headquarters and CITIC Tower among high-rises.",
+    "tags": ["beijing", "skyline", "cityscape", "sunset", "china", "architecture"]
+  },
+  {
+    "id": "p1i027",
+    "brand": "Xigua Video",
+    "type": "brand-logo",
+    "description": "App icon and Chinese wordmark for Xigua Video (西瓜视频), a pink play-button logo.",
+    "tags": ["xigua-video", "app-icon", "logo", "pink", "video-platform"]
+  },
+  {
+    "id": "p1i029",
+    "brand": "Fortnum & Mason",
+    "type": "brand-logo",
+    "description": "Black serif wordmark logo for Fortnum & Mason, established 1707.",
+    "tags": ["fortnum-mason", "logo", "wordmark", "black", "luxury"]
+  },
+  {
+    "id": "p1i032",
+    "brand": "Louis Vuitton",
+    "type": "brand-logo",
+    "description": "Black Louis Vuitton LV monogram logo above the brand wordmark.",
+    "tags": ["louis-vuitton", "logo", "monogram", "black", "luxury"]
+  },
+  {
+    "id": "p1i033",
+    "brand": "Chaumet",
+    "type": "brand-logo",
+    "description": "Navy-blue Chaumet Paris logo with decorative crest above the wordmark.",
+    "tags": ["chaumet", "logo", "wordmark", "navy", "jewelry"]
+  },
+  {
+    "id": "p1i035",
+    "brand": "Bauerfeind",
+    "type": "brand-logo",
+    "description": "Blue Bauerfeind logo with stylized mark and wordmark.",
+    "tags": ["bauerfeind", "logo", "wordmark", "blue", "medical"]
+  },
+  {
+    "id": "p1i036",
+    "brand": "Bosch",
+    "type": "brand-logo",
+    "description": "Bosch logo with circular emblem and red wordmark.",
+    "tags": ["bosch", "logo", "wordmark", "red", "grey"]
+  },
+  {
+    "id": "p1i040",
+    "brand": "Andros",
+    "type": "brand-logo",
+    "description": "Red Andros Asia logo with white wordmark on a red banner.",
+    "tags": ["andros", "logo", "wordmark", "red", "food"]
+  },
+  {
+    "id": "p1i043",
+    "brand": "Agatha",
+    "type": "brand-logo",
+    "description": "Black Agatha Paris wordmark logo.",
+    "tags": ["agatha", "logo", "wordmark", "black", "jewelry"]
+  },
+  {
+    "id": "p1i044",
+    "brand": "generic",
+    "type": "other",
+    "description": "Pink line icon of two people, a man and a woman, side by side.",
+    "tags": ["icon", "people", "pink", "line-art", "couple"]
+  },
+  {
+    "id": "p1i052",
+    "brand": "Xiaohongshu/RED",
+    "type": "brand-logo",
+    "description": "Red Chinese wordmark logo for Xiaohongshu (小红书 / RED).",
+    "tags": ["xiaohongshu", "red", "logo", "wordmark", "platform"]
+  },
+  {
+    "id": "p1i054",
+    "brand": "Xiaohongshu/RED",
+    "type": "brand-logo",
+    "description": "Red Chinese wordmark logo for Xiaohongshu (小红书 / RED).",
+    "tags": ["xiaohongshu", "red", "logo", "wordmark", "platform"]
+  },
+  {
+    "id": "p1i056",
+    "brand": "Xiaohongshu/RED",
+    "type": "platform-ui",
+    "description": "Xiaohongshu app Explore feed screenshot showing fitness and shoe lifestyle note thumbnails.",
+    "tags": ["xiaohongshu", "red", "app-ui", "feed", "mobile", "shoes"]
+  },
+  {
+    "id": "p1i057",
+    "brand": "Xiaohongshu/RED",
+    "type": "platform-ui",
+    "description": "Xiaohongshu app discovery feed screenshot showing fashion and apparel note thumbnails including MANE atelier.",
+    "tags": ["xiaohongshu", "red", "app-ui", "feed", "mobile", "fashion"]
+  },
+  {
+    "id": "p1i058",
+    "brand": "Xiaohongshu/RED",
+    "type": "platform-ui",
+    "description": "Xiaohongshu app feed screenshot featuring a Chanel bag note and dessert/food note thumbnails.",
+    "tags": ["xiaohongshu", "red", "app-ui", "feed", "chanel", "dessert"]
+  },
+  {
+    "id": "p1i066",
+    "brand": "Xiaohongshu/RED",
+    "type": "brand-logo",
+    "description": "Xiaohongshu (小红书) app icon, a red rounded square with white Chinese characters.",
+    "tags": ["xiaohongshu", "red", "app-icon", "logo", "platform"]
+  },
+  {
+    "id": "p1i069",
+    "brand": "VOGUE",
+    "type": "content-cover",
+    "description": "Xiaohongshu note from VOGUE showing male celebrity Cai Xukun in a styled best-dressed weekly photo.",
+    "tags": ["vogue", "xiaohongshu", "kol", "menswear", "content-cover", "cai-xukun"]
+  },
+  {
+    "id": "p1i070",
+    "brand": "Emanuele Bicocchi",
+    "type": "content-cover",
+    "description": "Xiaohongshu note crediting Cai Xukun's styling with tagged Emanuele Bicocchi cross necklace and rings.",
+    "tags": ["emanuele-bicocchi", "xiaohongshu", "kol", "jewelry", "cai-xukun", "content-cover"]
+  },
+  {
+    "id": "p1i071",
+    "brand": "Emanuele Bicocchi",
+    "type": "content-cover",
+    "description": "Xiaohongshu get-the-look note for idol Heeseung listing tagged brands including Emanuele Bicocchi, Supreme and Prada.",
+    "tags": ["emanuele-bicocchi", "xiaohongshu", "kol", "heeseung", "get-the-look", "content-cover"]
+  },
+  {
+    "id": "p1i072",
+    "brand": "Xiaohongshu/RED",
+    "type": "platform-ui",
+    "description": "Xiaohongshu comment thread screenshot with a user photo of a beaded bracelet and replies.",
+    "tags": ["xiaohongshu", "red", "comments", "app-ui", "mobile", "bracelet"]
+  },
+  {
+    "id": "p1i073",
+    "brand": "Xiaohongshu/RED",
+    "type": "platform-ui",
+    "description": "Xiaohongshu comment thread screenshot showing several user replies and like counts.",
+    "tags": ["xiaohongshu", "red", "comments", "app-ui", "mobile", "engagement"]
+  },
+  {
+    "id": "p1i074",
+    "brand": "Xiaohongshu/RED",
+    "type": "platform-ui",
+    "description": "Xiaohongshu comment thread screenshot on a BELONGS designer note with end-of-thread marker.",
+    "tags": ["xiaohongshu", "red", "comments", "app-ui", "mobile", "belongs"]
+  },
+  {
+    "id": "p1i079",
+    "brand": "WeChat",
+    "type": "platform-ui",
+    "description": "WeChat search Account tab screenshot for 'emanuele bicocchi' showing no matching account results.",
+    "tags": ["wechat", "search", "app-ui", "mobile", "no-results", "account"]
+  },
+  {
+    "id": "p1i080",
+    "brand": "WeChat",
+    "type": "platform-ui",
+    "description": "WeChat search results screenshot for 'emanuele bicocchi' listing articles and videos about the jewelry brand.",
+    "tags": ["wechat", "search", "app-ui", "mobile", "articles", "results"]
+  },
+  {
+    "id": "p1i081",
+    "brand": "Xiaohongshu/RED",
+    "type": "platform-ui",
+    "description": "Xiaohongshu user search results for 'emanuele bicocchi' showing accounts with follower counts.",
+    "tags": ["xiaohongshu", "red", "search", "app-ui", "users", "followers"]
+  },
+  {
+    "id": "p1i082",
+    "brand": "Rouje",
+    "type": "platform-ui",
+    "description": "Xiaohongshu note analytics dashboard for a Rouje post showing views, likes, saves and comments metrics.",
+    "tags": ["xiaohongshu", "rouje", "analytics", "dashboard", "metrics", "app-ui"]
+  },
+  {
+    "id": "p1i083",
+    "brand": "Rouje",
+    "type": "platform-ui",
+    "description": "Xiaohongshu feed of Rouje brand notes showing women in dresses with like counts.",
+    "tags": ["xiaohongshu", "rouje", "feed", "app-ui", "fashion", "ootd"]
+  },
+  {
+    "id": "p1i084",
+    "brand": "generic",
+    "type": "chart",
+    "description": "Social media performance overview slide with follower, viewership and post-count stat blocks beside platform mockups.",
+    "tags": ["social-media", "metrics", "followers", "overview", "stats", "dashboard"]
+  },
+  {
+    "id": "p1i085",
+    "brand": "generic",
+    "type": "other",
+    "description": "Orange line icon of a document layout with an image-crop selection handle.",
+    "tags": ["icon", "document", "orange", "line-art", "layout"]
+  },
+  {
+    "id": "p1i087",
+    "brand": "generic",
+    "type": "other",
+    "description": "Yellow line icon of a pen-tool nib with bezier control points.",
+    "tags": ["icon", "pen-tool", "yellow", "line-art", "design"]
+  },
+  {
+    "id": "p1i089",
+    "brand": "generic",
+    "type": "other",
+    "description": "Dark-blue line icon of a document layout with an image-crop selection handle.",
+    "tags": ["icon", "document", "blue", "line-art", "layout"]
+  },
+  {
+    "id": "p1i091",
+    "brand": "generic",
+    "type": "other",
+    "description": "Dark-blue line icon of a pen-tool nib with bezier control points.",
+    "tags": ["icon", "pen-tool", "blue", "line-art", "design"]
+  },
+  {
+    "id": "p1i093",
+    "brand": "generic",
+    "type": "other",
+    "description": "Dark-blue line icon of a speech bubble with a heart above three people.",
+    "tags": ["icon", "speech-bubble", "people", "blue", "line-art", "community"]
+  },
+  {
+    "id": "p1i095",
+    "brand": "Agatha",
+    "type": "content-cover",
+    "description": "Xiaohongshu note cover for Agatha Paris showing a woman wearing tortoiseshell hair clips with product inset.",
+    "tags": ["agatha", "xiaohongshu", "hair-clips", "content-cover", "spring", "accessories"]
+  },
+  {
+    "id": "p1i096",
+    "brand": "Ganni",
+    "type": "content-cover",
+    "description": "Xiaohongshu note cover for Ganni showing a #TeamGANNI office OOTD interior shot.",
+    "tags": ["ganni", "xiaohongshu", "office", "ootd", "content-cover", "lifestyle"]
+  },
+  {
+    "id": "p1i097",
+    "brand": "Marimekko",
+    "type": "content-cover",
+    "description": "Xiaohongshu note cover featuring Marimekko's blue Unikko floral print pattern.",
+    "tags": ["marimekko", "xiaohongshu", "unikko", "floral", "blue", "content-cover"]
+  }
+]

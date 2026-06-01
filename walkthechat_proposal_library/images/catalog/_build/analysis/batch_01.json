@@ -1,0 +1,275 @@
+[
+  {
+    "id": "p1i098",
+    "brand": "Missoma",
+    "type": "content-cover",
+    "description": "RED/Xiaohongshu note cover showing five gold and silver hoop earrings on a grey background with the 'Lucy Williams: The Entwine Edit' campaign title.",
+    "tags": ["jewelry", "hoop-earrings", "gold", "silver", "xiaohongshu", "missoma"]
+  },
+  {
+    "id": "p1i099",
+    "brand": "generic",
+    "type": "content-cover",
+    "description": "RED/Xiaohongshu video note cover of a woman in a grey blazer with bold yellow 'SELF' text overlay reading 'I just want to be myself'.",
+    "tags": ["video-cover", "blazer", "self", "xiaohongshu", "portrait"]
+  },
+  {
+    "id": "p1i100",
+    "brand": "Rouje",
+    "type": "content-cover",
+    "description": "Magazine-style 'Rouje Summer Life' cover of a woman in a white dress and hat reclining on a green park chair by a fountain.",
+    "tags": ["rouje", "magazine-cover", "white-dress", "summer", "park"]
+  },
+  {
+    "id": "p1i101",
+    "brand": "Rouje",
+    "type": "platform-ui",
+    "description": "Xiaohongshu feed screenshot showing a grid of Rouje 'French Riviera' editorial note thumbnails with like counts.",
+    "tags": ["rouje", "xiaohongshu", "feed-grid", "editorial", "screenshot"]
+  },
+  {
+    "id": "p1i102",
+    "brand": "generic",
+    "type": "other",
+    "description": "Blank black smartphone mockup with an empty white screen on a white background.",
+    "tags": ["phone-mockup", "device-frame", "blank-screen", "template"]
+  },
+  {
+    "id": "p1i103",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Four-panel collage of women wearing layered gold chain necklaces, hoop earrings and a gold snake-chain necklace shown both worn and flat.",
+    "tags": ["jewelry", "gold-necklace", "earrings", "collage", "layering"]
+  },
+  {
+    "id": "p1i104",
+    "brand": "Rouje",
+    "type": "platform-ui",
+    "description": "Xiaohongshu note screenshot of a Rouje swimwear 'Ibiza Island' editorial showing a woman in a white crop top and striped bottoms by water.",
+    "tags": ["rouje", "xiaohongshu", "swimwear", "editorial", "screenshot"]
+  },
+  {
+    "id": "p1i105",
+    "brand": "Missoma",
+    "type": "platform-ui",
+    "description": "Xiaohongshu note screenshot of Missoma's pearl jewelry collection grid promoting 'must-have pearl pieces ready for summer'.",
+    "tags": ["missoma", "xiaohongshu", "pearl-jewelry", "product-grid", "screenshot"]
+  },
+  {
+    "id": "p1i106",
+    "brand": "Marimekko",
+    "type": "platform-ui",
+    "description": "Social post screenshot of Marimekko x National Day collaboration showing red-print tote, mug, sweatshirt and apparel merchandise.",
+    "tags": ["marimekko", "collaboration", "merchandise", "red-print", "screenshot"]
+  },
+  {
+    "id": "p1i107",
+    "brand": "Missoma",
+    "type": "content-cover",
+    "description": "RED/Xiaohongshu note cover of a Missoma pearl-and-gold knotted bracelet on a blue surface with 'Win Win Win' giveaway text.",
+    "tags": ["missoma", "bracelet", "pearl", "giveaway", "xiaohongshu"]
+  },
+  {
+    "id": "p1i108",
+    "brand": "generic",
+    "type": "other",
+    "description": "Line-drawn icon of a hand holding a wrapped gift box with a bow.",
+    "tags": ["icon", "gift", "line-art", "hand", "navy"]
+  },
+  {
+    "id": "p1i110",
+    "brand": "generic",
+    "type": "other",
+    "description": "Line-drawn icon of an open book with a graduation-cap lightbulb representing learning or education.",
+    "tags": ["icon", "book", "education", "line-art", "navy"]
+  },
+  {
+    "id": "p1i112",
+    "brand": "generic",
+    "type": "other",
+    "description": "Line-drawn icon of a screen labeled 'Ads' with a dollar-sign coin representing paid advertising.",
+    "tags": ["icon", "ads", "advertising", "line-art", "dollar"]
+  },
+  {
+    "id": "p1i114",
+    "brand": "generic",
+    "type": "other",
+    "description": "Line-drawn icon of a central person connected to surrounding nodes representing a network or influencer reach.",
+    "tags": ["icon", "network", "person", "line-art", "connections"]
+  },
+  {
+    "id": "p1i121",
+    "brand": "generic",
+    "type": "kol-koc",
+    "description": "Douyin app screenshot of a KOL in a striped shirt showing her layered gold necklace and earring, account 'Savislook'.",
+    "tags": ["douyin", "kol", "gold-necklace", "screenshot", "jewelry"]
+  },
+  {
+    "id": "p1i122",
+    "brand": "generic",
+    "type": "other",
+    "description": "Blank black smartphone mockup with an empty white screen on a white background.",
+    "tags": ["phone-mockup", "device-frame", "blank-screen", "template"]
+  },
+  {
+    "id": "p1i123",
+    "brand": "generic",
+    "type": "kol-koc",
+    "description": "Xiaohongshu note screenshot of a smiling woman in a white shirt resting her chin on her hand, wearing layered necklaces at a cafe.",
+    "tags": ["xiaohongshu", "kol", "white-shirt", "necklace", "screenshot"]
+  },
+  {
+    "id": "p1i124",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Editorial-style photo of a man reclining on a cream sofa holding a black leather top-handle bag.",
+    "tags": ["leather-bag", "black", "male-model", "lifestyle", "sofa"]
+  },
+  {
+    "id": "p1i125",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Moody portrait of a woman in a black knit vest and white shirt seated against a dark wall with a black leather bag.",
+    "tags": ["leather-bag", "black", "female-model", "lifestyle", "moody"]
+  },
+  {
+    "id": "p1i126",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Outdoor lifestyle photo of a woman in a white sleeveless top and black trousers seated under a tree holding a white bag.",
+    "tags": ["white-bag", "female-model", "outdoor", "lifestyle", "summer"]
+  },
+  {
+    "id": "p1i127",
+    "brand": "Agatha",
+    "type": "platform-ui",
+    "description": "Xiaohongshu profile notes-tab screenshot for brand Agatha showing a grid of women styled with jewelry in casual outfits.",
+    "tags": ["agatha", "xiaohongshu", "profile-grid", "jewelry", "screenshot"]
+  },
+  {
+    "id": "p1i128",
+    "brand": "Agatha",
+    "type": "platform-ui",
+    "description": "Xiaohongshu note screenshot of an Agatha post showing a woman in a white shirt and jeans in a 'French casual summer' styling.",
+    "tags": ["agatha", "xiaohongshu", "white-shirt", "jeans", "screenshot"]
+  },
+  {
+    "id": "p1i129",
+    "brand": "generic",
+    "type": "kol-koc",
+    "description": "Selfie of a young woman with bold blue-green eye makeup and a chunky silver chain necklace, timestamped camera-style.",
+    "tags": ["selfie", "koc", "makeup", "silver-chain", "portrait"]
+  },
+  {
+    "id": "p1i130",
+    "brand": "Urban Sophistication",
+    "type": "platform-ui",
+    "description": "RED/Xiaohongshu note screenshot of a woman holding up her hand to show stacked Urban Sophistication rings near her face.",
+    "tags": ["urban-sophistication", "xiaohongshu", "rings", "koc", "screenshot"]
+  },
+  {
+    "id": "p1i131",
+    "brand": "generic",
+    "type": "editorial",
+    "description": "Editorial photo of a woman in a green dress with sheer polka-dot gloves and statement crystal jewelry leaning in a red doorway, marked 'theBallroom'.",
+    "tags": ["editorial", "green-dress", "crystal-jewelry", "gloves", "moody"]
+  },
+  {
+    "id": "p1i132",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Lifestyle photo of a woman in a black leather jacket seated at a cafe window with a black handle bag on the table.",
+    "tags": ["leather-jacket", "black-bag", "female-model", "cafe", "lifestyle"]
+  },
+  {
+    "id": "p1i133",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Outdoor lifestyle photo of a woman in a black blazer, floral skirt and floral headpiece sitting with a brown suede bag.",
+    "tags": ["blazer", "floral-skirt", "suede-bag", "female-model", "outdoor"]
+  },
+  {
+    "id": "p1i134",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Travel lifestyle photo of a woman in a black top and white skirt standing in a green-shuttered colonial doorway holding a white clutch.",
+    "tags": ["white-skirt", "clutch", "female-model", "travel", "lifestyle"]
+  },
+  {
+    "id": "p1i138",
+    "brand": "generic",
+    "type": "product",
+    "description": "Product shot of a pink/mauve leather structured top-handle handbag on a white background.",
+    "tags": ["handbag", "leather", "pink", "product-shot", "top-handle"]
+  },
+  {
+    "id": "p1i139",
+    "brand": "generic",
+    "type": "product",
+    "description": "Product shot of a navy-blue leather duffel/boston bag on a white background.",
+    "tags": ["handbag", "leather", "navy", "product-shot", "duffel"]
+  },
+  {
+    "id": "p1i140",
+    "brand": "Motherhouse",
+    "type": "platform-ui",
+    "description": "Xiaohongshu note screenshot of a Motherhouse 'OOTD' post featuring a person in a camel coat carrying a tan leather boston bag.",
+    "tags": ["motherhouse", "xiaohongshu", "leather-bag", "camel-coat", "screenshot"]
+  },
+  {
+    "id": "p1i142",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Cutout full-body lookbook image of a woman in a green jacket and cream trousers carrying a brown crossbody bag.",
+    "tags": ["lookbook", "crossbody-bag", "brown", "female-model", "cutout"]
+  },
+  {
+    "id": "p1i143",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Cutout full-body lookbook image of a woman in a red and navy layered outfit with a beret holding a brown leather bag.",
+    "tags": ["lookbook", "leather-bag", "beret", "female-model", "cutout"]
+  },
+  {
+    "id": "p1i144",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Cutout full-body lookbook image of a woman in a white shirt and tiered skirt carrying a red top-handle bag.",
+    "tags": ["lookbook", "red-bag", "white-shirt", "female-model", "cutout"]
+  },
+  {
+    "id": "p1i145",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Cutout lookbook image of a woman seated cross-legged in a navy varsity sweatshirt and beret with a brown leather bag, using her phone.",
+    "tags": ["lookbook", "leather-bag", "varsity", "female-model", "cutout"]
+  },
+  {
+    "id": "p1i146",
+    "brand": "generic",
+    "type": "product-on-model",
+    "description": "Cutout full-body lookbook image of a woman in a tweed jacket and wide-leg jeans carrying a tan leather bag.",
+    "tags": ["lookbook", "leather-bag", "tweed", "wide-leg-jeans", "cutout"]
+  },
+  {
+    "id": "p1i147",
+    "brand": "generic",
+    "type": "other",
+    "description": "Line-drawn icon of a dollar-sign coin encircled by rotating arrows representing money flow or recurring revenue.",
+    "tags": ["icon", "money", "cycle", "line-art", "dollar"]
+  },
+  {
+    "id": "p1i149",
+    "brand": "WalktheChat",
+    "type": "platform-ui",
+    "description": "WalktheChat 'Social Listening Dashboard' screenshot showing brand search, analyzed-article and comment metrics, influencer list and pros/cons analysis.",
+    "tags": ["walkthechat", "dashboard", "social-listening", "analytics", "screenshot"]
+  },
+  {
+    "id": "p1i150",
+    "brand": "generic",
+    "type": "chart",
+    "description": "Competitor overview slide titled 'Y24 RED Livestreaming Performance' with a table comparing Monica Vinader and Kklue livestream GMV, sessions and bestsellers.",
+    "tags": ["chart", "competitor-analysis", "livestream", "red", "table"]
+  }
+]
